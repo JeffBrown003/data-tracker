@@ -113,7 +113,7 @@ th[aria-sort="ascending"]::after { content: " ▲"; } th[aria-sort="descending"]
 
 /* ---------- movers ---------- */
 .movers { list-style: none; margin: 0; padding: 0; }
-.movers li { display: grid; grid-template-columns: 28px 64px 1fr auto auto; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--hair); }
+.movers li { display: grid; grid-template-columns: 28px 64px 1fr 180px 84px; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--hair); }
 .movers li:last-child { border-bottom: 0; }
 .rank { color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .mbar { height: 8px; border-radius: 4px; background: var(--surface-2); position: relative; overflow: hidden; }
@@ -157,7 +157,7 @@ footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; color: var(--i
   h1 { font-size: 1.3rem; }
   .nav-in { gap: 8px; padding: 6px 16px; }
   .nav-right { margin-left: 0; width: 100%; justify-content: flex-end; }
-  .movers li { grid-template-columns: 22px 56px 1fr auto; }
+  .movers li { grid-template-columns: 22px 56px 1fr auto; } .movers li > .num.muted { display: none; }
   .movers li .mbar { display: none; }
   .multiples { grid-template-columns: 1fr; }
   .field input[type="search"] { width: 100%; }
