@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse · Tech Stock Tracker</title>
+<meta name="description" content="Filter, search, sort and shortlist the latest values of every tracked tech stock.">
+<meta name="theme-color" content="#1b64be">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main"><p class="muted">Loading…</p></main>
+<script src="assets/app.js"></script>
+<script>
+"use strict";
+renderNav("browse.html");
+
+// columns shown; every numeric one is sortable up and down
+const COLS = [
+  ["item_id", "Ticker", "text"], ["item", "Name", "text"], ["category", "Category", "text"],
+  ["price_usd", "Price", "n"], ["move_pct", "Since prev. run %", "n"], ["change_usd", "Day change $", "n"],
+  ["change_pct", "Day change %", "n"], ["day_low_usd", "Day low", "n"], ["day_high_usd", "Day high", "n"],
+  ["volume_shares", "Volume", "n"], ["week52_low_usd", "52-wk low", "n"], ["week52_high_usd", "52-wk high", "n"],
+  ["pct_below_52w_high", "Below 52-wk high", "n"], ["prev_close_usd", "Prev. close", "n"], ["source", "Source", "text"],
+];
+const state = Object.assign({ q: "", category: "", source: "", dir: "", min: "", max: "", onlyStar: false,
+  sort: "change_pct", desc: true }, store.get("dt-browse", {}), { q: "" });
+const save = () => store.set("dt-browse", { ...state, q: "" });
+
+function cell(col, v) {
+  if (col === "move_pct" || col === "change_pct") return pct(v);
+  if (col === "change_usd") return isNum(v) ? (v >= 0 ? "+" : "−") + usd(Math.abs(v)) : "—";
+  if (col === "pct_below_52w_high") return isNum(v) ? v.toFixed(2) + "%" : "—";
+  return fmtCol(col, v);
+}
+
+function render(data) {
+  const main = $("#main"); main.replaceChildren();
+  const ob = offlineBanner(data); if (ob) main.append(ob);
+  const items = data.items;
+  const cats = [...new Set(items.map((i) => i.category))].sort();
+  const srcs = [...new Set(items.map((i) => i.source))].sort();
+
+  main.append(el("div", { class: "hero" }, el("div", {}, el("h1", {}, "Browse"),
+    el("div", { class: "muted" }, `Latest values from the ${fmtDate(data.latest)} run · click ☆ to shortlist (saved on this device)`))));
+
+  const shortBox = el("section", { id: "shortlist" });
+  const field = (label, input) => el("label", { class: "field" }, label, input);
+  const opt = (v, t, cur) => el("option", { value: v, selected: v === cur }, t);
+  const q = el("input", { type: "search", placeholder: "Name or ticker…", "aria-label": "Search item names", oninput: (e) => { state.q = e.target.value; draw(); } });
+  const sortSel = el("select", { onchange: (e) => { const [c, d] = e.target.value.split(":"); state.sort = c; state.desc = d === "desc"; save(); draw(); } },
+    COLS.filter((c) => c[2] === "n").flatMap(([c, l]) => [opt(`${c}:desc`, `${l} — high to low`, `${state.sort}:${state.desc ? "desc" : "asc"}`), opt(`${c}:asc`, `${l} — low to high`, `${state.sort}:${state.desc ? "desc" : "asc"}`)]));
+  const onSel = (k) => (e) => { state[k] = e.target.value; save(); draw(); };
+  const controls = el("div", { class: "controls" },
+    field("Search", q),
+    field("Category", el("select", { onchange: onSel("category") }, opt("", "All categories", state.category), cats.map((c) => opt(c, c, state.category)))),
+    field("Source", el("select", { onchange: onSel("source") }, opt("", "All sources", state.source), srcs.map((c) => opt(c, c, state.source)))),
+    field("Direction (day)", el("select", { onchange: onSel("dir") }, opt("", "Up or down", state.dir), opt("up", "▲ Up", state.dir), opt("down", "▼ Down", state.dir))),
+    field("Min price $", el("input", { type: "number", min: 0, step: "any", value: state.min, oninput: onSel("min") })),
+    field("Max price $", el("input", { type: "number", min: 0, step: "any", value: state.max, oninput: onSel("max") })),
+    field("Sort", sortSel),
+    el("label", { class: "check" }, el("input", { type: "checkbox", checked: state.onlyStar, onchange: (e) => { state.onlyStar = e.target.checked; save(); draw(); } }), "★ Shortlist only"),
+    el("button", { class: "btn", onclick: () => { Object.assign(state, { q: "", category: "", source: "", dir: "", min: "", max: "", onlyStar: false }); save(); render(data); } }, "Reset"));
+  const countEl = el("p", { class: "muted", "aria-live": "polite" });
+  const thead = el("thead"), tbody = el("tbody");
+  main.append(shortBox, el("section", {}, controls, countEl, el("div", { class: "table-wrap" }, el("table", {}, thead, tbody))));
+
+  function drawShortlist() {
+    const s = shortlist.all();
+    const picked = items.filter((i) => s.has(i.item_id));
+    shortBox.replaceChildren(el("div", { class: "sec-head" }, el("h2", {}, `★ Your shortlist (${picked.length})`),
+      picked.length ? el("button", { class: "btn", onclick: () => { picked.forEach((i) => shortlist.toggle(i.item_id)); draw(); } }, "Clear") : null),
+      picked.length ? el("div", { class: "grid tiles" }, picked.map((i) => el("div", { class: "card tile" },
+        el("div", { class: "label" }, el("span", { class: "tick" }, i.item_id), " · ", i.item),
+        el("div", { class: "value" }, usd(i.price_usd)),
+        el("div", { class: "sub " + dirClass(i.change_pct) }, arrow(i.change_pct), " ", pct(i.change_pct), " day"))))
+        : el("p", { class: "muted" }, "Star items in the table below to keep them here. Your shortlist stays after you reload."));
+  }
+
+  function draw() {
+    const s = shortlist.all();
+    const ql = state.q.trim().toLowerCase();
+    const min = state.min === "" ? -Infinity : Number(state.min), max = state.max === "" ? Infinity : Number(state.max);
+    let list = items.filter((i) =>
+      (!ql || i.item.toLowerCase().includes(ql) || i.item_id.toLowerCase().includes(ql)) &&
+      (!state.category || i.category === state.category) && (!state.source || i.source === state.source) &&
+      (!state.dir || (state.dir === "up" ? i.change_pct > 0 : i.change_pct < 0)) &&
+      i.price_usd >= min && i.price_usd <= max && (!state.onlyStar || s.has(i.item_id)));
+    const k = state.sort, sign = state.desc ? -1 : 1;
+    list.sort((a, b) => {
+      const x = a[k], y = b[k];
+      if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+      return (typeof x === "string" ? x.localeCompare(y) : x - y) * sign || a.item_id.localeCompare(b.item_id);
+    });
+    countEl.textContent = `Showing ${list.length} of ${items.length} items · sorted by ${COLS.find((c) => c[0] === k)?.[1]} ${state.desc ? "high → low" : "low → high"}`;
+    thead.replaceChildren(el("tr", {}, el("th", {}, "★"), COLS.map(([c, l, t]) => el("th", {
+      class: "sortable" + (t === "n" ? " n" : ""), tabindex: 0, "aria-sort": k === c ? (state.desc ? "descending" : "ascending") : null,
+      onclick: () => { state.desc = state.sort === c ? !state.desc : t === "n"; state.sort = c; save(); syncSort(); draw(); },
+      onkeydown: (e) => { if (e.key === "Enter") e.target.click(); } }, l))));
+    tbody.replaceChildren(...list.map((i) => el("tr", {},
+      el("td", {}, el("button", { class: "star", "aria-pressed": String(s.has(i.item_id)), "aria-label": `Shortlist ${i.item}`, title: "Add to shortlist",
+        onclick: () => { shortlist.toggle(i.item_id); draw(); } }, s.has(i.item_id) ? "★" : "☆")),
+      COLS.map(([c, , t]) => el("td", { class: (t === "n" ? "n " : "") + (c === "item_id" ? "tick" : "") + (["move_pct", "change_pct", "change_usd"].includes(c) ? " " + dirClass(i[c]) : "") },
+        c === "category" ? el("span", { class: "cat" }, i[c]) : t === "n" ? cell(c, i[c]) : i[c])))));
+    if (!list.length) tbody.append(el("tr", {}, el("td", { colspan: COLS.length + 1, class: "muted" }, "No items match these filters.")));
+    drawShortlist();
+  }
+  function syncSort() { sortSel.value = `${state.sort}:${state.desc ? "desc" : "asc"}`; }
+  draw();
+}
+
+loadData().then(render).catch((e) => $("#main").replaceChildren(errorBox(e)));
+</script>
+</body>
+</html>
