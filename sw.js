@@ -1,14 +1,17 @@
 /* Service worker: the app opens offline and shows the last data it loaded.
    Online: every request goes to the network first (fresh data), and the copy
    is saved. Offline: the saved copy is served. */
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = `tracker-${VERSION}`;
-const SHELL = ["./", "index.html", "browse.html", "trends.html", "assets/style.css", "assets/app.js",
+const SHELL = ["./", "index.html", "browse.html", "trends.html", "news.html", "assets/style.css", "assets/app.js",
   "assets/vendor/chart.umd.min.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
-  "icons/maskable-512.png", "data/history.csv", "data/status.json"];
+  "icons/maskable-512.png"];
+const DATA = ["data/history.csv", "data/status.json", "data/news.json", "data/sparks.json"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE)
+    .then((c) => c.addAll(SHELL).then(() => Promise.all(DATA.map((u) => c.add(u).catch(() => {})))))
+    .then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys()

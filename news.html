@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News · Tech Stock Tracker</title>
+<meta name="description" content="Latest headlines for every tracked tech stock, with the stock's move and a keyword tone tag.">
+<meta name="theme-color" content="#1b64be">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main"><p class="muted">Loading headlines…</p></main>
+<script src="assets/vendor/chart.umd.min.js"></script>
+<script src="assets/app.js"></script>
+<script>
+"use strict";
+renderNav("news.html");
+let chart = null, DATA = null;
+
+function render(data) {
+  DATA = data;
+  chartDefaults();
+  applyAura(computeMood(data));
+  const main = $("#main"); main.replaceChildren();
+  const ob = offlineBanner(data); if (ob) main.append(ob);
+  const byId = new Map(data.items.map((i) => [i.item_id, i]));
+  const news = data.news;
+  main.append(el("div", { class: "hero" }, el("div", {}, el("div", { class: "eyebrow" }, "Yahoo Finance news · saved by the daily run"),
+    el("h1", {}, "📰 News coming out"),
+    el("div", { class: "muted" }, news.length ? `${news.length} headlines about the ${data.items.length} tracked tickers, from the ${fmtDate(data.newsDate)} run. Each one shows how its stocks moved in the last session.`
+      : "No headlines yet. They are downloaded on the next daily run."))));
+  if (!news.length) return;
+
+  // tone summary
+  const tones = news.map((n) => tone(n.title));
+  const pos = tones.filter((t) => t.cls === "pos").length, neg = tones.filter((t) => t.cls === "neg").length;
+  const counts = new Map();
+  news.forEach((n) => n.tickers.forEach((t) => counts.set(t, (counts.get(t) || 0) + 1)));
+  const buzz = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const tile = (label, value, sub) => el("div", { class: "card tile" }, el("div", { class: "label" }, label), el("div", { class: "value" }, value), el("div", { class: "sub" }, sub));
+  main.append(el("section", {}, el("div", { class: "grid tiles" },
+    tile("Headlines", news.length, `from ${new Set(news.map((n) => n.publisher)).size} publishers`),
+    tile("Bullish tone", pos, `${Math.round(pos / news.length * 100)}% of headlines`),
+    tile("Bearish tone", neg, `${Math.round(neg / news.length * 100)}% of headlines`),
+    tile("Most mentioned", buzz[0]?.[0] ?? "—", buzz[0] ? `${buzz[0][1]} headlines` : ""))));
+
+  // buzz chart
+  const box = el("div", { class: "chart-box" }, el("canvas", { "aria-label": "Headlines per ticker" }));
+  main.append(el("section", { class: "card" }, el("h2", {}, `${buzz[0][0]} is the most talked-about ticker right now`),
+    el("p", { class: "muted" }, "Headlines in the latest news file that mention each ticker (a headline can mention several). Tone is a simple keyword score of the headline: bullish words (beat, surge, upgrade…) minus bearish words (falls, cut, lawsuit…)."), box));
+  chart?.destroy();
+  chart = new Chart($("canvas", box), {
+    type: "bar",
+    data: { labels: buzz.map((b) => b[0]), datasets: [{ label: "Headlines", data: buzz.map((b) => b[1]), backgroundColor: css("--s7"), borderRadius: 4, borderSkipped: "start", maxBarThickness: 26 }] },
+    options: { plugins: { legend: { display: false } }, scales: scales("headlines", { x: { ticks: { autoSkip: false, maxRotation: 60 } } }) },
+  });
+
+  // filters + list
+  const state = { q: "", ticker: "", tone: "" };
+  const list = el("div", { class: "news-grid" }), count = el("p", { class: "muted", "aria-live": "polite" });
+  const field = (label, input) => el("label", { class: "field" }, label, input);
+  main.append(el("section", {}, el("div", { class: "controls" },
+    field("Search headlines", el("input", { type: "search", placeholder: "e.g. AI, earnings, chips…", oninput: (e) => { state.q = e.target.value; draw(); } })),
+    field("Ticker", el("select", { onchange: (e) => { state.ticker = e.target.value; draw(); } }, el("option", { value: "" }, "All tickers"),
+      buzz.map(([t, c]) => el("option", { value: t }, `${t} (${c})`)))),
+    field("Tone", el("select", { onchange: (e) => { state.tone = e.target.value; draw(); } }, el("option", { value: "" }, "Any tone"),
+      el("option", { value: "pos" }, "Bullish"), el("option", { value: "neg" }, "Bearish"), el("option", { value: "neu" }, "Neutral"))),
+    el("label", { class: "check" }, el("input", { type: "checkbox", onchange: (e) => { state.star = e.target.checked; draw(); } }), "★ My shortlist only")),
+    count, list));
+  function draw() {
+    const s = shortlist.all(), q = state.q.trim().toLowerCase();
+    const shown = news.filter((n) => (!q || n.title.toLowerCase().includes(q) || n.publisher.toLowerCase().includes(q)) &&
+      (!state.ticker || n.tickers.includes(state.ticker)) && (!state.tone || tone(n.title).cls === state.tone) &&
+      (!state.star || n.tickers.some((t) => s.has(t))));
+    count.textContent = `Showing ${shown.length} of ${news.length} headlines, newest first`;
+    list.replaceChildren(...shown.map((n) => newsCard(n, byId)));
+    if (!shown.length) list.append(el("p", { class: "muted" }, "No headlines match."));
+  }
+  draw();
+}
+onTheme(() => DATA && render(DATA));
+loadData().then(render).catch((e) => $("#main").replaceChildren(errorBox(e)));
+</script>
+</body>
+</html>
