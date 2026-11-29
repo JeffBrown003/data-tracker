@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Today · Tech Stock Tracker</title>
-<meta name="description" content="Daily tracker of 25 tech stocks and ETFs: latest prices, moves since the previous run, and source status.">
+<meta name="description" content="Daily tracker of 25 tech stocks and ETFs: market mood, winners and losers, trends, headlines and the latest run.">
 <meta name="theme-color" content="#1b64be">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
@@ -18,13 +18,35 @@
 "use strict";
 renderNav("index.html");
 
-function moverList(moves, valueKey = "pct") {
-  const max = Math.max(...moves.map((m) => Math.abs(m[valueKey])), 0.0001);
+function gauge(score, word) {
+  const ns = "http://www.w3.org/2000/svg", r = 80, cx = 100, cy = 100;
+  const a = Math.PI * (1 - score / 100), x = cx + r * Math.cos(a), y = cy - r * Math.sin(a);
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 200 134"); svg.setAttribute("class", "gauge"); svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", `Mood score ${Math.round(score)} out of 100: ${word}`);
+  svg.innerHTML = `<defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#ff4d5e"/><stop offset=".5" stop-color="#a06bff"/><stop offset="1" stop-color="#2f7bff"/></linearGradient></defs>
+    <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="url(#gg)" stroke-width="14" stroke-linecap="round" opacity=".9"/>
+    <circle cx="${x}" cy="${y}" r="11" fill="var(--surface)" stroke="var(--ink)" stroke-width="3"/>
+    <text x="100" y="92" text-anchor="middle" font-size="34" font-weight="800">${Math.round(score)}</text>
+    <text x="100" y="114" text-anchor="middle" font-size="10" style="fill:var(--ink-2)">MOOD SCORE / 100</text>
+    <text x="20" y="130" text-anchor="middle" font-size="9" style="fill:var(--ink-2)">Bearish</text><text x="180" y="130" text-anchor="middle" font-size="9" style="fill:var(--ink-2)">Bullish</text>`;
+  return svg;
+}
+
+function wlRow(it, i, key, sparks) {
+  return el("div", { class: "wl-row" },
+    el("span", { class: "rank" }, i + 1), logo(it.item_id, it.category),
+    el("div", { class: "nm" }, el("b", {}, it.item_id), el("small", {}, it.item)),
+    el("div", { class: "sp" }, sparkline(sparks[it.item_id], { w: 92, h: 30, label: it.item_id })),
+    el("div", { class: "px" }, el("div", {}, usd(it.price_usd)), el("small", {}, chgPill(it[key]))));
+}
+
+function moverList(moves) {
+  const max = Math.max(...moves.map((m) => Math.abs(m.pct)), 0.0001);
   return el("ol", { class: "movers" }, moves.map((m, i) => {
-    const v = m[valueKey], w = Math.abs(v) / max * 50;
+    const v = m.pct, w = Math.abs(v) / max * 50;
     return el("li", {},
-      el("span", { class: "rank" }, i + 1),
-      el("span", { class: "tick" }, m.item_id),
+      el("span", { class: "rank" }, i + 1), el("span", { class: "tick" }, m.item_id),
       el("div", {}, el("div", {}, m.item),
         el("div", { class: "mbar", "aria-hidden": "true" }, el("span", { style: {
           left: v >= 0 ? "50%" : (50 - w) + "%", width: w + "%", background: v >= 0 ? "var(--up)" : "var(--down)" } }))),
@@ -34,87 +56,148 @@ function moverList(moves, valueKey = "pct") {
 }
 
 function render(data) {
-  const { status, items, prev, latest, byDate } = data;
+  const { status, items, prev, latest, byDate, sparks } = data;
   const main = $("#main"); main.replaceChildren();
+  $(".tape")?.remove();
+  main.before(tickerTape(items));
   const ob = offlineBanner(data); if (ob) main.append(ob);
+  const byId = new Map(items.map((i) => [i.item_id, i]));
   const marketDate = items.map((i) => i.market_date).filter(Boolean).sort().at(-1);
   const moves = prev ? computeMoves(byDate.get(prev), byDate.get(latest)) : null;
   const sessionMoves = () => items.filter((i) => isNum(i.change_pct))
     .map((i) => ({ item_id: i.item_id, item: i.item, old: i.prev_close_usd, new: i.price_usd, pct: i.change_pct }))
     .sort((a, b) => Math.abs(b.pct) - Math.abs(a.pct) || (a.item_id < b.item_id ? -1 : 1)).slice(0, TOP_MOVES);
+  const mood = computeMood(data); applyAura(mood);
+  const qqq = byId.get("QQQ"), spy = byId.get("SPY");
 
-  main.append(el("div", { class: "hero" },
-    el("div", {}, el("h1", {}, "Today in tech stocks"),
-      el("div", { class: "muted" }, "Last run ", el("strong", {}, fmtTime(status.run_time)), ` (${ago(status.run_time)}) · `,
-        `prices as of the ${fmtDate(marketDate)} market close`)),
-    el("a", { class: "btn", href: "trends.html" }, "See trends →")));
+  // ---- hero: market mood
+  const tot = Math.max(1, mood.up + mood.down + mood.flat);
+  main.append(el("div", { class: "card mood" },
+    el("div", {},
+      el("div", { class: "eyebrow" }, `Market mood · ${mood.label} · ${fmtDate(marketDate)} close`),
+      el("div", { class: "mood-word" }, mood.word),
+      el("div", { class: "muted" }, `${mood.up} of ${mood.n} tracked tech stocks rose and ${mood.down} fell, with an average move of ${pct(mood.avg)}. `,
+        "Last run ", el("strong", {}, fmtTime(status.run_time)), ` (${ago(status.run_time)}).`),
+      el("div", { class: "breadth", role: "img", "aria-label": `${mood.up} up, ${mood.down} down, ${mood.flat} unchanged` },
+        el("span", { style: { width: mood.up / tot * 100 + "%", background: "var(--up)" } }),
+        el("span", { style: { width: mood.flat / tot * 100 + "%", background: "var(--flat)" } }),
+        el("span", { style: { width: mood.down / tot * 100 + "%", background: "var(--down)" } })),
+      el("div", { class: "mood-stats" },
+        el("span", {}, "▲ Up ", el("b", { class: "up" }, mood.up)), el("span", {}, "▼ Down ", el("b", { class: "down" }, mood.down)),
+        qqq ? el("span", {}, "Nasdaq-100 (QQQ) ", el("b", { class: dirClass(qqq[mood.key]) }, pct(qqq[mood.key]))) : null,
+        spy ? el("span", {}, "S&P 500 (SPY) ", el("b", { class: dirClass(spy[mood.key]) }, pct(spy[mood.key]))) : null)),
+    gauge(mood.score, mood.word)));
 
-  // ---- counts from the status file
-  const tile = (label, value, sub) => el("div", { class: "card tile" }, el("div", { class: "label" }, label),
-    el("div", { class: "value" }, value), sub ? el("div", { class: "sub" }, sub) : null);
-  main.append(el("section", {}, el("div", { class: "grid tiles" },
-    tile("Items tracked", status.items, `${items.filter((i) => i.category !== "ETF").length} stocks + ${items.filter((i) => i.category === "ETF").length} ETFs`),
-    tile("Days with data", status.days_with_success, "distinct dates with a raw file"),
-    tile("First run", fmtDate(status.first_run_date), status.first_run_date),
-    tile("New today", status.new_today.length, status.new_today.join(", ") || "none appeared"),
-    tile("Gone today", status.gone_today.length, status.gone_today.join(", ") || "none disappeared"),
-    tile("Up / down", moves ? `${moves.up} / ${moves.down}` : "—", prev ? `since ${fmtDate(prev)}` : "after the 2nd run"))));
+  // ---- winners & losers
+  const key = mood.key;
+  const ranked = items.filter((i) => isNum(i[key])).sort((a, b) => b[key] - a[key]);
+  const winners = ranked.filter((i) => i[key] > 0).slice(0, 5);
+  const fell = ranked.filter((i) => i[key] < 0);
+  // if fewer than 5 fell, the right card shows the weakest performers instead
+  const losers = (fell.length >= 5 ? fell : ranked).slice().reverse().slice(0, 5);
+  const loserTitle = fell.length ? "📉 Top losers" : "🐢 Weakest performers (nothing fell)";
+  main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Biggest winners & losers"),
+    el("span", { class: "muted" }, `% change ${mood.label} · sparkline = last month`)),
+    el("div", { class: "grid two" },
+      el("div", { class: "card wl" }, el("h2", {}, "🏆 Top winners"), winners.length ? winners.map((it, i) => wlRow(it, i, key, sparks)) : el("p", { class: "muted" }, "No item rose.")),
+      el("div", { class: "card wl" }, el("h2", {}, fell.length && fell.length < 5 ? "📉 Losers & weakest" : loserTitle), losers.map((it, i) => wlRow(it, i, key, sparks))))));
 
-  // ---- sources
-  main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Sources"),
-    el("span", { class: "muted" }, "Yahoo is used first; Nasdaq fills any ticker Yahoo misses")),
-    el("div", { class: "grid two" }, status.sources.map((s) => el("div", { class: "card src" },
-      el("span", { class: "badge " + (s.ok ? "ok" : "fail"), "aria-hidden": "true" }, s.ok ? "✓" : "✕"),
-      el("div", {}, el("strong", {}, s.name), " ", el("span", { class: "cat" }, s.format.toUpperCase()), " ",
-        el("span", { class: s.ok ? "" : "down" }, s.ok ? "OK" : "FAILED"),
-        el("div", { class: "muted" }, `${s.count} items returned · used for ${s.used_for} of ${status.items}`),
-        s.error ? el("div", { class: "down" }, s.error) : null))))));
+  // ---- best trends (1 month)
+  const withTrend = items.map((i) => ({ it: i, st: trendStats(sparks[i.item_id]), r: isNum(i.return_1mo_pct) ? i.return_1mo_pct : trendStats(sparks[i.item_id])?.ret }))
+    .filter((x) => isNum(x.r));
+  const trendBox = el("div", { class: "grid three" });
+  const tabs = el("div", { class: "tabs", role: "tablist" });
+  const showTrends = (mode) => {
+    tabs.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.m === mode)));
+    const list = [...withTrend].sort((a, b) => mode === "strong" ? b.r - a.r : a.r - b.r).slice(0, 6);
+    trendBox.replaceChildren(...list.map(({ it, st, r }) => el("div", { class: "card trend" },
+      el("div", { class: "trend-top" }, logo(it.item_id, it.category),
+        el("div", { class: "nm" }, el("b", {}, it.item_id), el("small", {}, it.item)),
+        el("div", { class: "trend-big " + dirClass(r) }, pct(r, 1))),
+      sparkline(sparks[it.item_id], { w: 300, h: 56, label: it.item_id, fluid: true }),
+      el("div", { class: "kv" },
+        el("span", {}, "5-day ", el("b", { class: dirClass(it.return_5d_pct) }, pct(it.return_5d_pct, 1))),
+        st ? el("span", {}, "Up days ", el("b", {}, `${st.upDays}/${st.sessions}`)) : null,
+        st ? el("span", {}, st.aboveMA ? "✅ above" : "⚠️ below", " 20-day avg") : null,
+        st && st.streak > 1 ? el("span", {}, "🔥 ", el("b", {}, st.streak), "-day win streak") : null,
+        isNum(it.pct_below_52w_high) ? el("span", {}, it.pct_below_52w_high <= 2 ? "🚀 at 52-wk high" : `${num(it.pct_below_52w_high, 1)}% below 52-wk high`) : null))));
+  };
+  tabs.append(el("button", { role: "tab", "data-m": "strong", onclick: () => showTrends("strong") }, "🔥 Strongest"),
+    el("button", { role: "tab", "data-m": "weak", onclick: () => showTrends("weak") }, "🧊 Weakest"));
+  if (withTrend.length) {
+    main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Best trends: one-month momentum"), tabs), trendBox,
+      el("p", { class: "muted", style: { fontSize: "13px" } }, "1-month return = latest price vs. the first close in the source's one-month window (return_1mo_pct). Up days and the 20-day average are computed from those daily closes.")));
+    showTrends("strong");
+  }
 
-  // ---- biggest moves
+  // ---- news
+  if (data.news.length) {
+    main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "📰 News coming out"),
+      el("a", { class: "btn", href: "news.html" }, `All ${data.news.length} headlines →`)),
+      el("div", { class: "news-grid" }, data.news.slice(0, 6).map((n) => newsCard(n, byId)))));
+  }
+
+  // ---- biggest moves since the previous run (the issue's rule)
   const mv = el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Biggest moves since the previous run"),
     el("span", { class: "muted" }, prev ? `${fmtDate(prev)} → ${fmtDate(latest)} · top ${TOP_MOVES} by |% change in price|` : "")));
   const card = el("div", { class: "card" });
   if (!prev) {
-    card.append(el("p", { class: "muted" }, "This is the first run, so there is no previous run to compare with yet. " +
-      "Until the next run, here are the biggest moves on the last trading day as reported by the source (change_pct)."));
-    card.append(moverList(sessionMoves()));
+    card.append(el("p", { class: "muted" }, "This is the first run, so there is no previous run to compare with yet. Until the next run, here are the biggest moves of the last trading session as reported by the source:"), moverList(sessionMoves()));
   } else if (!moves.top.length) {
-    card.append(el("p", {}, "No price moved since the previous run — the market was closed (weekend or holiday). " +
-      `For reference, here are the biggest moves of the last trading session (${fmtDate(marketDate)}) as reported by the source:`));
-    card.append(moverList(sessionMoves()));
+    card.append(el("p", {}, `No price moved since the previous run — the market was closed (weekend or holiday). For reference, the biggest moves of the last trading session (${fmtDate(marketDate)}):`), moverList(sessionMoves()));
   } else card.append(moverList(moves.top));
   if (moves && (moves.appeared.length || moves.disappeared.length))
     card.append(el("p", {}, `Appeared: ${moves.appeared.join(", ") || "none"} · Disappeared: ${moves.disappeared.join(", ") || "none"}`));
   mv.append(card); main.append(mv);
 
+  // ---- pipeline status
+  const tile = (label, value, sub) => el("div", { class: "card tile" }, el("div", { class: "label" }, label),
+    el("div", { class: "value" }, value), sub ? el("div", { class: "sub" }, sub) : null);
+  main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Pipeline status"),
+    el("span", { class: "muted" }, "from status.json")),
+    el("div", { class: "grid tiles" },
+      tile("Items tracked", status.items, `${items.filter((i) => i.category !== "ETF").length} stocks + ${items.filter((i) => i.category === "ETF").length} ETFs`),
+      tile("Days with data", status.days_with_success, "distinct dates with a raw file"),
+      tile("First run", fmtDate(status.first_run_date), status.first_run_date),
+      tile("New today", status.new_today.length, status.new_today.join(", ") || "none appeared"),
+      tile("Gone today", status.gone_today.length, status.gone_today.join(", ") || "none disappeared"),
+      tile("Up / down", moves ? `${moves.up} / ${moves.down}` : "—", prev ? `since ${fmtDate(prev)}` : "after the 2nd run")),
+    el("div", { class: "grid three", style: { marginTop: "16px" } }, status.sources.map((s) => el("div", { class: "card src" },
+      el("span", { class: "badge " + (s.ok ? "ok" : "fail"), "aria-hidden": "true" }, s.ok ? "✓" : "✕"),
+      el("div", {}, el("strong", {}, s.name), " ", el("span", { class: "cat" }, s.format.toUpperCase()), " ",
+        el("span", { class: s.ok ? "" : "down" }, s.ok ? "OK" : "FAILED"),
+        el("div", { class: "muted" }, s.kind === "news" ? `headlines for ${s.count} tickers` : `${s.count} items returned · used for ${s.used_for} of ${status.items}`),
+        s.error ? el("div", { class: "down" }, s.error) : null))))));
+
   // ---- heat tiles by category
-  const key = prev && moves.top.length ? "move_pct" : "change_pct";
   const maxAbs = Math.max(...items.map((i) => Math.abs(i[key] ?? 0)), 1);
   const cats = [...new Set(items.map((i) => i.category))];
   main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Every item at a glance"),
-    el("span", { class: "muted" }, key === "move_pct" ? "change since the previous run" : `last session's change (${fmtDate(marketDate)}) reported by the source`)),
+    el("span", { class: "muted" }, `% change ${mood.label}`)),
     el("div", { class: "card" }, cats.map((c) => el("div", { class: "heat-group" }, el("h3", {}, c),
       el("div", { class: "heat" }, items.filter((i) => i.category === c).map((i) => {
         const v = i[key]; const a = Math.min(1, Math.abs(v ?? 0) / maxAbs);
-        const color = !isNum(v) || Math.abs(v) < 0.005 ? "var(--flat)" : `color-mix(in srgb, ${v > 0 ? "var(--up)" : "var(--down)"} ${Math.round(35 + 65 * a)}%, var(--surface))`;
+        const color = !isNum(v) || Math.abs(v) < 0.005 ? "transparent" : `color-mix(in srgb, ${v > 0 ? "var(--up)" : "var(--down)"} ${Math.round(18 + 50 * a)}%, transparent)`;
         return el("div", { class: "h", style: { "--c": color }, title: `${i.item}: ${pct(v)}` },
-          el("b", {}, i.item_id), el("span", { class: "num" }, usd(i.price_usd)), " ",
+          el("b", {}, i.item_id), el("span", { class: "num" }, usd(i.price_usd)),
           el("small", { class: dirClass(v) }, arrow(v) + " " + pct(v)));
       })))))));
 
   // ---- latest values of every item
-  const head = ["", "Ticker", "Name", "Category", "Price", "Since prev. run", "Since prev. run %", "Day change %", "Volume", "Source"];
+  const head = ["", "Ticker", "Name", "1-month", "Price", "Since prev. run", "Since prev. run %", "Day change %", "1-month %", "Volume", "Source"];
   main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Latest values"),
     el("a", { href: "browse.html" }, "Filter & sort in Browse →")),
     el("div", { class: "table-wrap" }, el("table", {},
-      el("thead", {}, el("tr", {}, head.map((h, i) => el("th", { class: i >= 4 && i <= 8 ? "n" : null }, h)))),
-      el("tbody", {}, [...items].sort((a, b) => (b.move_pct ?? b.change_pct ?? 0) - (a.move_pct ?? a.change_pct ?? 0)).map((i) => el("tr", {},
+      el("thead", {}, el("tr", {}, head.map((h, i) => el("th", { class: i >= 4 && i <= 9 ? "n" : null }, h)))),
+      el("tbody", {}, [...items].sort((a, b) => (b[key] ?? 0) - (a[key] ?? 0)).map((i) => el("tr", {},
         el("td", {}, shortlist.has(i.item_id) ? "★" : ""),
-        el("td", { class: "tick" }, i.item_id), el("td", {}, i.item), el("td", {}, el("span", { class: "cat" }, i.category)),
+        el("td", { class: "tick" }, i.item_id), el("td", {}, i.item),
+        el("td", {}, sparkline(sparks[i.item_id], { w: 90, h: 26, label: i.item_id })),
         el("td", { class: "n" }, usd(i.price_usd)),
         el("td", { class: "n " + dirClass(i.move_usd) }, isNum(i.move_usd) ? (i.move_usd >= 0 ? "+" : "−") + usd(Math.abs(i.move_usd)) : "—"),
         el("td", { class: "n " + dirClass(i.move_pct) }, pct(i.move_pct)),
         el("td", { class: "n " + dirClass(i.change_pct) }, pct(i.change_pct)),
+        el("td", { class: "n " + dirClass(i.return_1mo_pct) }, pct(i.return_1mo_pct)),
         el("td", { class: "n" }, compact(i.volume_shares)),
         el("td", {}, i.source))))))));
 }
