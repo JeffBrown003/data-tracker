@@ -3,12 +3,14 @@
 "use strict";
 
 const NUMERIC = ["price_usd", "prev_close_usd", "change_usd", "change_pct", "day_high_usd",
-  "day_low_usd", "volume_shares", "week52_high_usd", "week52_low_usd", "pct_below_52w_high"];
+  "day_low_usd", "volume_shares", "week52_high_usd", "week52_low_usd", "pct_below_52w_high",
+  "return_5d_pct", "return_1mo_pct", "news_count"];
 const LABELS = {
   price_usd: "Price ($)", prev_close_usd: "Prev. close ($)", change_usd: "Day change ($)",
   change_pct: "Day change (%)", day_high_usd: "Day high ($)", day_low_usd: "Day low ($)",
   volume_shares: "Volume (shares)", week52_high_usd: "52-wk high ($)", week52_low_usd: "52-wk low ($)",
-  pct_below_52w_high: "Below 52-wk high (%)",
+  pct_below_52w_high: "Below 52-wk high (%)", return_5d_pct: "5-day return (%)", return_1mo_pct: "1-month return (%)",
+  news_count: "Headlines (2 days)",
 };
 const TOP_MOVES = 10; // same rule as the daily GitHub Issue (tracker/moves.py)
 
@@ -70,6 +72,8 @@ const dirClass = (v) => !isNum(v) || Math.abs(v) < 0.005 ? "flat" : v > 0 ? "up"
 const arrow = (v) => !isNum(v) || Math.abs(v) < 0.005 ? "■" : v > 0 ? "▲" : "▼";
 function fmtCol(col, v) {
   if (col === "volume_shares") return compact(v);
+  if (col === "news_count") return isNum(v) ? String(v) : "—";
+  if (col === "return_5d_pct" || col === "return_1mo_pct") return pct(v);
   if (col === "change_pct" || col === "pct_below_52w_high") return isNum(v) ? v.toFixed(2) + "%" : "—";
   return usd(v);
 }
@@ -125,7 +129,9 @@ async function fetchText(url) {
   return { text: await r.text(), cached: r.headers.get("x-sw-cache") === "1" };
 }
 async function loadData() {
-  const [h, s] = await Promise.all([fetchText("data/history.csv"), fetchText("data/status.json")]);
+  const optional = (u) => fetchText(u).then((r) => JSON.parse(r.text)).catch(() => null);
+  const [h, s, news, sparks] = await Promise.all([fetchText("data/history.csv"), fetchText("data/status.json"),
+    optional("data/news.json"), optional("data/sparks.json")]);
   const rows = parseCSV(h.text);
   const status = JSON.parse(s.text);
   const byDate = new Map();
@@ -136,7 +142,8 @@ async function loadData() {
   const dates = [...byDate.keys()].sort();
   const latest = dates.at(-1), prev = dates.at(-2) ?? null;
   const items = [...(byDate.get(latest)?.values() ?? [])];
-  const data = { rows, status, byDate, dates, latest, prev, items, fromCache: h.cached || s.cached };
+  const data = { rows, status, byDate, dates, latest, prev, items, fromCache: h.cached || s.cached,
+    news: news?.items ?? [], newsDate: news?.date ?? null, sparks: sparks?.closes ?? {} };
   // change since previous run, per item (the move rule)
   for (const it of items) {
     const p = prev ? byDate.get(prev).get(it.item_id) : null;
@@ -170,7 +177,8 @@ function computeMoves(prevMap, curMap, top = TOP_MOVES) {
 /* ---------------- nav + shell ---------------- */
 let deferredInstall = null;
 function renderNav(active) {
-  const pages = [["index.html", "Today"], ["browse.html", "Browse"], ["trends.html", "Trends"]];
+  const pages = [["index.html", "Today"], ["browse.html", "Browse"], ["trends.html", "Trends"], ["news.html", "News"]];
+  document.body.prepend(el("div", { class: "aura", "aria-hidden": "true" }, el("i"), el("i"), el("i")));
   const installBtn = el("button", { class: "btn primary", id: "install", hidden: true, onclick: async () => {
     if (!deferredInstall) return;
     deferredInstall.prompt(); await deferredInstall.userChoice; deferredInstall = null; installBtn.hidden = true;
@@ -187,7 +195,7 @@ function renderNav(active) {
   setNet(); addEventListener("online", setNet); addEventListener("offline", setNet);
   if (deferredInstall) installBtn.hidden = false;
   document.body.append(el("footer", {},
-    "Data: Yahoo Finance (primary) and Nasdaq (fallback), downloaded daily by GitHub Actions. ",
+    "Data: Yahoo Finance quotes (primary), Nasdaq (fallback) and Yahoo Finance news, downloaded daily by GitHub Actions. ",
     el("a", { href: "data/history.csv" }, "history.csv"), " · ",
     el("a", { href: "data/status.json" }, "status.json"), " · Not investment advice."));
 }
@@ -240,4 +248,100 @@ function dataTable(head, rows, summary = "Show the numbers") {
   return el("details", {}, el("summary", {}, summary), el("div", { class: "table-wrap" },
     el("table", {}, el("thead", {}, el("tr", {}, head.map((h, i) => el("th", { class: i ? "n" : null }, h)))),
       el("tbody", {}, rows.map((r) => el("tr", {}, r.map((c, i) => el("td", { class: i ? "n" : null }, c))))))));
+}
+
+
+/* ---------------- market mood + aura ---------------- */
+/** The value each item is judged by: the change since the previous run, or,
+    when nothing moved (first run, weekend), the last session's change_pct. */
+function moveBasis(data) {
+  const anyMove = data.prev && data.items.some((i) => isNum(i.move_pct) && Math.abs(i.move_pct) >= 0.00005);
+  return { key: anyMove ? "move_pct" : "change_pct", label: anyMove ? `since ${fmtDate(data.prev)}` : "last session" };
+}
+/** Mood score 0-100: 50 + 60 × (share of items up − 0.5) + 8 × average % move, clamped. */
+function computeMood(data) {
+  const { key, label } = moveBasis(data);
+  const vals = data.items.filter((i) => i.category !== "ETF").map((i) => i[key]).filter(isNum);
+  const up = vals.filter((v) => v > 0).length, down = vals.filter((v) => v < 0).length;
+  const avg = mean0(vals);
+  const score = Math.max(0, Math.min(100, 50 + 60 * ((up / Math.max(1, up + down)) - 0.5) + 8 * avg));
+  const word = score >= 70 ? "Bullish" : score >= 56 ? "Leaning bullish" : score > 44 ? "Mixed" : score > 30 ? "Leaning bearish" : "Bearish";
+  return { score, word, up, down, flat: vals.length - up - down, avg, key, label, n: vals.length };
+}
+function mean0(a) { return a.length ? a.reduce((s, x) => s + x, 0) / a.length : 0; }
+const AURAS = {
+  bull: ["#2f7bff", "#22c3a6", "#8f6bff"],
+  mixed: ["#5b8cff", "#a06bff", "#f2a600"],
+  bear: ["#ff4d5e", "#ff8a3d", "#c04dff"],
+};
+function applyAura(mood) {
+  const set = mood.score >= 56 ? AURAS.bull : mood.score > 44 ? AURAS.mixed : AURAS.bear;
+  set.forEach((c, i) => document.documentElement.style.setProperty(`--aura-${i + 1}`, c));
+}
+
+/* ---------------- small visual helpers ---------------- */
+const CAT_SLOT = { "Mega-cap": "--s1", Semiconductors: "--s2", Software: "--s3", Internet: "--s7", ETF: "--s6" };
+function logo(id, category) {
+  return el("span", { class: "logo", style: { "--c": `var(${CAT_SLOT[category] || "--s1"})` }, "aria-hidden": "true" }, id.length > 4 ? id.slice(0, 4) : id);
+}
+function chgPill(v, d = 2) { return el("span", { class: "chg " + dirClass(v) }, arrow(v) + " " + pct(v, d)); }
+/** Inline SVG sparkline of [[date, close], ...]; colored by direction over the window. */
+function sparkline(points, { w = 110, h = 34, label = "", fluid = false } = {}) {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", `0 0 ${w} ${h}`); svg.setAttribute("height", h);
+  if (fluid) { svg.setAttribute("width", "100%"); svg.setAttribute("preserveAspectRatio", "none"); } else svg.setAttribute("width", w);
+  svg.setAttribute("class", "spark"); svg.setAttribute("role", "img");
+  if (!points || points.length < 2) { svg.setAttribute("aria-label", "no price history"); return svg; }
+  const ys = points.map((p) => p[1]), lo = Math.min(...ys), hi = Math.max(...ys), span = hi - lo || 1;
+  const xy = ys.map((y, i) => [i / (ys.length - 1) * (w - 4) + 2, h - 3 - (y - lo) / span * (h - 6)]);
+  const chg = (ys.at(-1) - ys[0]) / ys[0] * 100;
+  const color = chg >= 0 ? "var(--up)" : "var(--down)";
+  svg.setAttribute("aria-label", `${label} ${points.length}-day trend ${pct(chg)}`.trim());
+  const id = "g" + Math.random().toString(36).slice(2, 8);
+  svg.innerHTML = `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${chg >= 0 ? "#2f7bff" : "#ff4d5e"}" stop-opacity=".28"/><stop offset="1" stop-opacity="0" stop-color="${chg >= 0 ? "#2f7bff" : "#ff4d5e"}"/></linearGradient></defs>` +
+    `<path d="M${xy.map((p) => p.join(",")).join("L")}L${w - 2},${h}L2,${h}Z" fill="url(#${id})"/>` +
+    `<polyline points="${xy.map((p) => p.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>` +
+    (fluid ? "" : `<circle cx="${xy.at(-1)[0]}" cy="${xy.at(-1)[1]}" r="3" fill="${color}"/>`);
+  return svg;
+}
+/** Up-days and above-20-day-average flags from a closes series. */
+function trendStats(points) {
+  if (!points || points.length < 2) return null;
+  const c = points.map((p) => p[1]);
+  let upDays = 0; for (let i = 1; i < c.length; i++) if (c[i] > c[i - 1]) upDays++;
+  const last20 = c.slice(-20), ma = mean0(last20);
+  let streak = 0; for (let i = c.length - 1; i > 0 && c[i] > c[i - 1]; i--) streak++;
+  return { upDays, sessions: c.length - 1, aboveMA: c.at(-1) > ma, ma, streak, ret: (c.at(-1) - c[0]) / c[0] * 100 };
+}
+
+/* ---------------- headline tone (keyword based) ---------------- */
+const POS = ["beat", "beats", "surge", "surges", "soar", "soars", "rally", "rallies", "record", "upgrade", "upgrades", "upgraded", "buy",
+  "gain", "gains", "jump", "jumps", "rise", "rises", "rising", "growth", "strong", "bullish", "outperform", "boost", "boosts", "wins", "win",
+  "higher", "top", "best", "breakout", "rebound", "rebounds", "raise", "raises", "opportunity", "winner", "winners", "upside"];
+const NEG = ["fall", "falls", "falling", "drop", "drops", "plunge", "plunges", "slump", "slumps", "cut", "cuts", "downgrade", "downgrades",
+  "sell", "selloff", "sell-off", "lawsuit", "probe", "miss", "misses", "weak", "bearish", "loss", "losses", "lower", "risk", "risks", "fear",
+  "fears", "crash", "warning", "warns", "tumble", "tumbles", "decline", "declines", "slide", "slides", "worst", "bubble", "layoffs", "sinks", "sink"];
+function tone(title) {
+  const words = title.toLowerCase().match(/[a-z-]+/g) || [];
+  const score = words.filter((w) => POS.includes(w)).length - words.filter((w) => NEG.includes(w)).length;
+  return score > 0 ? { cls: "pos", label: "Bullish tone", score } : score < 0 ? { cls: "neg", label: "Bearish tone", score } : { cls: "neu", label: "Neutral", score };
+}
+function newsCard(n, itemsById) {
+  const t = tone(n.title);
+  return el("a", { class: "card news", href: n.link, target: "_blank", rel: "noopener" },
+    n.thumbnail ? el("img", { src: n.thumbnail, alt: "", loading: "lazy", referrerpolicy: "no-referrer", onerror: (e) => e.target.replaceWith(el("span", { class: "ph" }, "📰")) }) : el("span", { class: "ph" }, "📰"),
+    el("div", { style: { minWidth: "0" } }, el("div", { class: "t" }, n.title),
+      el("div", { class: "meta" }, el("span", {}, `${n.publisher} · ${ago(n.time)}`), el("span", { class: "tone " + t.cls }, t.label)),
+      el("div", { class: "meta" }, n.tickers.slice(0, 5).map((id) => {
+        const it = itemsById?.get(id);
+        return el("span", { class: "tk" }, id, it && isNum(it.change_pct) ? el("span", { class: dirClass(it.change_pct) }, " " + pct(it.change_pct, 1)) : null);
+      }))));
+}
+
+/* ---------------- ticker tape ---------------- */
+function tickerTape(items) {
+  const one = () => items.map((i) => el("span", { class: "tape-item" }, el("b", {}, i.item_id), el("span", { class: "num" }, usd(i.price_usd)),
+    el("span", { class: dirClass(i.change_pct) }, arrow(i.change_pct) + " " + pct(i.change_pct))));
+  return el("div", { class: "tape", role: "marquee", "aria-label": "Latest prices" }, el("div", { class: "tape-track" }, one(), one()));
 }
