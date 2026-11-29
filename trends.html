@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trends · Tech Stock Tracker</title>
+<meta name="description" content="A report on the tech stock history the pipeline has built, computed in the browser from history.csv.">
+<meta name="theme-color" content="#1b64be">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main"><p class="muted">Loading the history…</p></main>
+<script src="assets/vendor/chart.umd.min.js"></script>
+<script src="assets/app.js"></script>
+<script>
+"use strict";
+renderNav("trends.html");
+
+const MAX_PICK = 8;
+const DEFAULT_PICK = ["NVDA", "AAPL", "MSFT", "AMD", "QQQ"];
+let charts = [];
+let DATA = null;
+
+/* ---------- pure computations on history.csv (all numbers come from here) ---------- */
+function seriesOf(data, id, col) { return data.dates.map((d) => data.byDate.get(d).get(id)?.[col] ?? null); }
+const mean = (a) => a.length ? a.reduce((s, x) => s + x, 0) / a.length : null;
+const sd = (a) => { if (a.length < 2) return null; const m = mean(a); return Math.sqrt(a.reduce((s, x) => s + (x - m) ** 2, 0) / (a.length - 1)); };
+
+function sinceFirst(data) { // % change in price_usd from each item's first row to its latest row
+  return data.items.map((it) => {
+    const s = seriesOf(data, it.item_id, "price_usd");
+    const i0 = s.findIndex(isNum);
+    const first = s[i0], last = it.price_usd;
+    return { id: it.item_id, item: it.item, category: it.category, firstDate: data.dates[i0], first, last, ret: (last - first) / first * 100 };
+  });
+}
+function runMoves(data) { // every item's % change in price_usd between consecutive dates in the history
+  const out = [];
+  for (let k = 1; k < data.dates.length; k++) {
+    const a = data.byDate.get(data.dates[k - 1]), b = data.byDate.get(data.dates[k]);
+    for (const [id, r] of b) {
+      const p = a.get(id);
+      if (p && isNum(p.price_usd) && p.price_usd && isNum(r.price_usd))
+        out.push({ id, item: r.item, category: r.category, from: data.dates[k - 1], date: data.dates[k], old: p.price_usd, new: r.price_usd,
+          pct: (r.price_usd - p.price_usd) / p.price_usd * 100, trading: p.market_date !== r.market_date });
+    }
+  }
+  return out;
+}
+
+/* ---------- chart helpers ---------- */
+function mkChart(canvas, cfg) { const c = new Chart(canvas, cfg); charts.push(c); return c; }
+const pointR = () => (DATA.dates.length <= 40 ? 4 : 0);
+const signColor = (v) => (v >= 0 ? css("--up") : css("--down"));
+function barCfg(labels, values, { yTitle, colors, fmt = (v) => pct(v), horizontal = false, label = yTitle } = {}) {
+  return {
+    type: "bar",
+    data: { labels, datasets: [{ label, data: values, backgroundColor: colors || css("--s1"), borderRadius: 4, borderSkipped: "start",
+      maxBarThickness: 28, categoryPercentage: 0.9, barPercentage: 0.9 }] },
+    options: { indexAxis: horizontal ? "y" : "x", plugins: { legend: { display: false },
+      tooltip: { callbacks: { label: (c) => ` ${fmt(c.parsed[horizontal ? "x" : "y"])}` } } },
+      scales: horizontal ? { y: { grid: { display: false }, border: { color: css("--axis") }, ticks: { autoSkip: false } },
+        x: { grid: { color: css("--hair") }, border: { display: false }, title: { display: !!yTitle, text: yTitle }, ticks: { callback: (v) => fmt(v) } } }
+        : scales(yTitle, { yfmt: (v) => fmt(v), x: { ticks: { autoSkip: false, maxRotation: 60 } } }) },
+  };
+}
+
+/* ---------- item picker (color follows the item: a slot sticks while it is picked) ---------- */
+function loadPick(data) {
+  const ids = new Set(data.items.map((i) => i.item_id));
+  let p = store.get("dt-pick", null);
+  if (!Array.isArray(p)) p = DEFAULT_PICK.map((id, i) => [id, i]);
+  return new Map(p.filter(([id, s]) => ids.has(id) && s >= 0 && s < MAX_PICK).slice(0, MAX_PICK));
+}
+function savePick(pick) { store.set("dt-pick", [...pick]); }
+function freeSlot(pick) { const used = new Set(pick.values()); for (let i = 0; i < MAX_PICK; i++) if (!used.has(i)) return i; return -1; }
+
+/* ---------- render ---------- */
+function render(data) {
+  DATA = data;
+  charts.forEach((c) => c.destroy()); charts = [];
+  chartDefaults();
+  const main = $("#main"); main.replaceChildren();
+  const ob = offlineBanner(data); if (ob) main.append(ob);
+  const nDays = data.dates.length;
+  main.append(el("div", { class: "hero" }, el("div", {}, el("h1", {}, "Trends"),
+    el("div", { class: "muted" }, `A report on ${data.rows.length.toLocaleString()} rows of history: ${data.items.length} items over ${nDays} day${nDays === 1 ? "" : "s"} ` +
+      `(${fmtDate(data.dates[0])} → ${fmtDate(data.latest)}). Every number below is computed in your browser from `, el("a", { href: "data/history.csv" }, "history.csv"),
+      ", so this page grows as the pipeline runs."))));
+  if (nDays < 3) main.append(el("div", { class: "banner" }, `ℹ️ The history has ${nDays} day${nDays === 1 ? "" : "s"} so far. ` +
+    "Findings that compare days need at least two; they fill in automatically after each daily run."));
+
+  /* ----- 1. values over the days, with an item picker ----- */
+  const pick = loadPick(data);
+  const sec = el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Every value over the days"),
+    el("span", { class: "muted" }, `pick up to ${MAX_PICK} items`)));
+  const chips = el("div", { class: "chips", role: "group", "aria-label": "Items shown in the charts" });
+  const presets = el("div", { class: "controls" },
+    el("button", { class: "btn", onclick: () => setPick(DEFAULT_PICK) }, "Default"),
+    el("button", { class: "btn", onclick: () => setPick([...shortlist.all()]) }, "★ My shortlist"),
+    ...["Mega-cap", "Semiconductors", "Software", "ETF"].map((c) => el("button", { class: "btn", onclick: () => setPick(data.items.filter((i) => i.category === c).map((i) => i.item_id)) }, c)),
+    el("button", { class: "btn", onclick: () => { const top = sinceFirst(data).sort((a, b) => Math.abs(b.ret) - Math.abs(a.ret)).map((r) => r.id); setPick(top); } }, "Biggest movers"),
+    el("button", { class: "btn", onclick: () => setPick([]) }, "Clear"));
+  const mainBox = el("div", { class: "card" }, el("h3", {}, "Price, indexed to each item's first day = 100"),
+    el("p", { class: "muted" }, "Indexing puts a $30 stock and a $900 stock on one scale: 105 means 5% above its first recorded price."),
+    el("div", { class: "chart-box tall" }, el("canvas", { "aria-label": "Indexed price chart" })));
+  const multiples = el("div", { class: "multiples" });
+  sec.append(el("div", { class: "card" }, presets, chips), el("div", { style: { height: "16px" } }), mainBox, el("div", { style: { height: "16px" } }), multiples);
+  main.append(sec);
+
+  const labels = data.dates.map(fmtDate);
+  const lineCfg = (datasets, yTitle, fmt) => ({
+    type: "line", data: { labels, datasets },
+    options: { interaction: { mode: "index", intersect: false }, spanGaps: false,
+      plugins: { legend: { position: "bottom" }, tooltip: { itemSort: (a, b) => b.parsed.y - a.parsed.y, callbacks: { label: (c) => ` ${c.dataset.label}: ${fmt(c.parsed.y)}` } } },
+      scales: scales(yTitle, { yfmt: fmt }) },
+  });
+  const ds = (id, slot, values) => ({ label: id, data: values, borderColor: css(SLOTS[slot]), backgroundColor: css(SLOTS[slot]),
+    borderWidth: 2, pointRadius: pointR(), pointHoverRadius: 6, pointBorderColor: css("--surface"), pointBorderWidth: 2, tension: 0.15 });
+  const mainChart = mkChart($("canvas", mainBox), lineCfg([], "Index (first day = 100)", (v) => num(v, 1)));
+  const small = NUMERIC.map((col) => {
+    const card = el("div", { class: "card" }, el("h3", {}, LABELS[col]), el("div", { class: "chart-box" }, el("canvas", { "aria-label": LABELS[col] + " chart" })));
+    multiples.append(card);
+    const fmt = col === "volume_shares" ? compact : col.endsWith("pct") || col === "pct_below_52w_high" ? (v) => num(v, 2) + "%" : (v) => usd(v);
+    const c = mkChart($("canvas", card), lineCfg([], "", fmt));
+    c.options.plugins.legend.display = false;
+    return [col, c];
+  });
+
+  function setPick(ids) {
+    pick.clear();
+    [...new Set(ids)].slice(0, MAX_PICK).forEach((id, i) => pick.set(id, i));
+    savePick(pick); drawPicked();
+  }
+  function drawPicked() {
+    chips.replaceChildren(...data.items.map((it) => {
+      const on = pick.has(it.item_id);
+      return el("button", { class: "chip", "aria-pressed": String(on), title: it.item, style: on ? { "--c": css(SLOTS[pick.get(it.item_id)]) } : null,
+        onclick: () => {
+          if (on) pick.delete(it.item_id);
+          else { const s = freeSlot(pick); if (s < 0) { alert(`Pick at most ${MAX_PICK} items — remove one first.`); return; } pick.set(it.item_id, s); }
+          savePick(pick); drawPicked();
+        } }, el("span", { class: "dot" }), it.item_id);
+    }));
+    const ids = [...pick.keys()];
+    mainChart.data.datasets = ids.map((id) => {
+      const s = seriesOf(data, id, "price_usd"); const base = s.find(isNum);
+      return ds(id, pick.get(id), s.map((v) => (isNum(v) ? v / base * 100 : null)));
+    });
+    mainChart.update();
+    for (const [col, c] of small) { c.data.datasets = ids.map((id) => ds(id, pick.get(id), seriesOf(data, id, col))); c.update(); }
+  }
+  drawPicked();
+
+  /* ----- 2. findings ----- */
+  main.append(el("h2", { style: { marginTop: "36px" } }, "Findings"));
+  const sf = sinceFirst(data);
+  const mv = runMoves(data);
+  const finding = (heading, paras, method, canvasCfg, table, tall) => {
+    const box = el("div", { class: "chart-box" + (tall ? " tall" : "") }, el("canvas", { "aria-label": heading }));
+    main.append(el("section", { class: "card finding" }, el("h2", {}, heading), paras.map((p) => el("p", {}, p)),
+      el("p", { class: "method" }, "How it's computed: ", method), box, table));
+    mkChart($("canvas", box), canvasCfg);
+  };
+
+  // F1 best / worst since first run
+  {
+    const s = [...sf].sort((a, b) => b.ret - a.ret), best = s[0], worst = s.at(-1);
+    const up = s.filter((r) => r.ret > 0).length;
+    const heading = nDays < 2 ? `Performance since the first run starts here, at ${fmtDate(data.dates[0])}`
+      : `${best.item} gained the most since the first run (${pct(best.ret)}); ${worst.item} lost the most (${pct(worst.ret)})`;
+    finding(heading,
+      [nDays < 2 ? "With one day of history every item is at 0%. From the next run, this chart ranks every item by how far its price has moved since it was first recorded."
+        : `Between ${fmtDate(data.dates[0])} and ${fmtDate(data.latest)}, ${up} of ${s.length} items are up. ${best.id} went from ${usd(best.first)} to ${usd(best.last)}; ` +
+          `${worst.id} went from ${usd(worst.first)} to ${usd(worst.last)}. The gap between the best and worst item is ${num(best.ret - worst.ret)} percentage points.`],
+      "for each item_id, (price_usd on the latest date − price_usd on the item's first date) ÷ price_usd on its first date × 100.",
+      barCfg(s.map((r) => r.id), s.map((r) => r.ret), { yTitle: "% change since first run", colors: s.map((r) => signColor(r.ret)) }),
+      dataTable(["Ticker", "First date", "First price", "Latest price", "Change"], s.map((r) => [r.id, r.firstDate, usd(r.first), usd(r.last), pct(r.ret)])));
+  }
+
+  // F2 biggest single-run move, and the day with the biggest average move
+  {
+    const top = [...mv].sort((a, b) => Math.abs(b.pct) - Math.abs(a.pct)).slice(0, 12);
+    const perDay = new Map();
+    for (const m of mv) { if (!perDay.has(m.date)) perDay.set(m.date, []); perDay.get(m.date).push(Math.abs(m.pct)); }
+    const days = [...perDay].map(([d, a]) => ({ d, avg: mean(a) })).sort((a, b) => b.avg - a.avg);
+    const t = top[0];
+    finding(t ? `The biggest one-day move: ${t.item} ${pct(t.pct)} on ${fmtDate(t.date)}` : "The biggest one-day move appears after the second run",
+      [t ? `${t.id} moved from ${usd(t.old)} on ${fmtDate(t.from)} to ${usd(t.new)} on ${fmtDate(t.date)}. Across all items, the most active day was ${fmtDate(days[0].d)}, ` +
+        `when the average item moved ${num(days[0].avg)}% (in either direction). ${mv.filter((m) => !m.trading).length} item-days had no trading (weekends/holidays) and show 0%.`
+        : "A move needs two dates. After the next run this section will name the largest single-day change across every item and every day."],
+      "for every item and every pair of consecutive dates in history.csv, (price_usd today − price_usd previous date) ÷ price_usd previous date × 100; the chart shows the 12 largest by absolute value. The most active day is the date with the highest mean absolute move.",
+      barCfg(top.map((m) => `${m.id} · ${fmtDate(m.date).replace(/^\w+, /, "")}`), top.map((m) => m.pct), { yTitle: "% move vs previous run", colors: top.map((m) => signColor(m.pct)) }),
+      dataTable(["Item · date", "Before", "After", "Move"], top.map((m) => [`${m.id} ${m.date}`, usd(m.old), usd(m.new), pct(m.pct)])));
+  }
+
+  // F3 intraday trading range
+  {
+    const r = data.items.map((it) => {
+      const vals = data.dates.map((d) => data.byDate.get(d).get(it.item_id)).filter((x) => x && isNum(x.day_high_usd) && isNum(x.day_low_usd) && x.price_usd)
+        .map((x) => (x.day_high_usd - x.day_low_usd) / x.price_usd * 100);
+      return { id: it.item_id, item: it.item, avg: mean(vals), n: vals.length };
+    }).filter((x) => x.avg != null).sort((a, b) => b.avg - a.avg);
+    if (r.length) {
+      const etf = r.filter((x) => data.items.find((i) => i.item_id === x.id).category === "ETF");
+      finding(`${r[0].item} swings the most within a day: its high-to-low range averages ${num(r[0].avg)}% of its price`,
+        [`${r[0].id}'s daily range is ${num(r[0].avg / r.at(-1).avg, 1)}× that of the calmest item, ${r.at(-1).item} (${num(r.at(-1).avg)}%). ` +
+          (etf.length ? (() => { const e = mean(etf.map((x) => x.avg)), st = mean(r.filter((x) => !etf.includes(x)).map((x) => x.avg));
+            return `The ETFs average ${num(e)}%, versus ${num(st)}% for single stocks` + (e < st ? " — holding many stocks at once damps the swings." : "."); })() : "")],
+        "for each item and each date, (day_high_usd − day_low_usd) ÷ price_usd × 100, then the mean over all dates where both are reported. Weekend rows repeat Friday's range.",
+        barCfg(r.map((x) => x.id), r.map((x) => x.avg), { yTitle: "average daily range, % of price", fmt: (v) => num(v) + "%" }),
+        dataTable(["Ticker", "Avg range", "Days"], r.map((x) => [x.id, num(x.avg) + "%", x.n])));
+    }
+  }
+
+  // F4 distance from 52-week high: how far apart the items are
+  {
+    const r = data.items.filter((i) => isNum(i.pct_below_52w_high)).map((i) => ({ id: i.item_id, item: i.item, v: i.pct_below_52w_high, hi: i.week52_high_usd, p: i.price_usd }))
+      .sort((a, b) => a.v - b.v);
+    if (r.length) {
+      const near = r.filter((x) => x.v <= 5).length;
+      finding(`${near} of ${r.length} items trade within 5% of their 52-week high; ${r.at(-1).item} is ${num(r.at(-1).v, 1)}% below its peak`,
+        [`On ${fmtDate(data.latest)}, the closest to its high is ${r[0].id} (${r[0].v <= 0 ? "at or above its 52-week high of " + usd(r[0].hi) : num(r[0].v, 1) + "% below " + usd(r[0].hi)}). The median item is ${num(r[Math.floor(r.length / 2)].v, 1)}% below. ` +
+          `The items are ${num(r.at(-1).v - r[0].v, 1)} points apart on this measure, which shows how unevenly the past year's rally has been shared.`],
+        "the latest row's pct_below_52w_high = (week52_high_usd − price_usd) ÷ week52_high_usd × 100, per item (week52_high_usd is reported by the source).",
+        barCfg(r.map((x) => x.id), r.map((x) => x.v), { yTitle: "% below 52-week high", fmt: (v) => num(v, 1) + "%" }),
+        dataTable(["Ticker", "Price", "52-wk high", "Below high"], r.map((x) => [x.id, usd(x.p), usd(x.hi), num(x.v, 2) + "%"])));
+    }
+  }
+
+  // F5 category performance over time
+  {
+    const cats = [...new Set(data.items.map((i) => i.category))];
+    const series = cats.map((c) => {
+      const ids = data.items.filter((i) => i.category === c).map((i) => i.item_id);
+      const bases = Object.fromEntries(ids.map((id) => [id, seriesOf(data, id, "price_usd").find(isNum)]));
+      return { c, vals: data.dates.map((d) => mean(ids.map((id) => data.byDate.get(d).get(id)).filter((r) => r && isNum(r.price_usd)).map((r) => (r.price_usd - bases[r.item_id]) / bases[r.item_id] * 100))) };
+    });
+    const last = series.map((s) => ({ c: s.c, v: s.vals.at(-1) })).sort((a, b) => b.v - a.v);
+    finding(nDays < 2 ? "Category performance will be tracked from the first run" : `${last[0].c} is the strongest group since the first run (average ${pct(last[0].v)}); ${last.at(-1).c} is weakest (${pct(last.at(-1).v)})`,
+      [`Each line is the average change of the items in a category since their first day. Latest: ${last.map((x) => `${x.c} ${pct(x.v)}`).join(", ")}.`],
+      "for each category and date, the mean over its items of (price_usd that date − price_usd on the item's first date) ÷ first-date price × 100 (equal-weighted).",
+      { type: "line", data: { labels, datasets: series.map((s, i) => ({ label: s.c, data: s.vals, borderColor: css(SLOTS[i]), backgroundColor: css(SLOTS[i]), borderWidth: 2, pointRadius: pointR(), pointBorderColor: css("--surface"), pointBorderWidth: 2, tension: 0.15 })) },
+        options: { interaction: { mode: "index", intersect: false }, plugins: { legend: { position: "bottom" }, tooltip: { itemSort: (a, b) => b.parsed.y - a.parsed.y, callbacks: { label: (c) => ` ${c.dataset.label}: ${pct(c.parsed.y)}` } } },
+          scales: scales("avg % change since first run", { yfmt: (v) => pct(v, 1) }) } },
+      dataTable(["Date", ...cats], data.dates.map((d, k) => [d, ...series.map((s) => pct(s.vals[k]))])));
+  }
+
+  // F6 market breadth per run
+  {
+    const runs = data.dates.slice(1).map((d) => {
+      const day = mv.filter((m) => m.date === d);
+      return { d, up: day.filter((m) => m.pct > 0).length, down: day.filter((m) => m.pct < 0).length, flat: day.filter((m) => m.pct === 0).length };
+    });
+    const broad = [...runs].sort((a, b) => b.up - a.up)[0], weak = [...runs].sort((a, b) => b.down - a.down)[0];
+    const gap = { borderColor: css("--surface"), borderWidth: { top: 2 }, borderSkipped: false, borderRadius: 4, maxBarThickness: 36 };
+    finding(broad ? `The broadest rally: ${broad.up} of ${broad.up + broad.down + broad.flat} items rose on ${fmtDate(broad.d)}` : "Market breadth: how many items rose or fell each run",
+      [broad ? `The weakest run was ${fmtDate(weak.d)}, when ${weak.down} items fell. On average ${num(mean(runs.map((r) => r.up)), 1)} items rose and ${num(mean(runs.map((r) => r.down)), 1)} fell per run; runs where everything is unchanged are weekends and holidays, when the market is closed.`
+        : "Breadth counts how many items moved up, down, or not at all between consecutive runs. It appears after the second run."],
+      "for each date after the first, count the items whose price_usd rose, fell, or stayed the same versus the previous date in history.csv.",
+      { type: "bar", data: { labels: runs.map((r) => fmtDate(r.d)), datasets: [
+          { label: "Up", data: runs.map((r) => r.up), backgroundColor: css("--up"), ...gap },
+          { label: "Down", data: runs.map((r) => r.down), backgroundColor: css("--down"), ...gap },
+          { label: "Unchanged", data: runs.map((r) => r.flat), backgroundColor: css("--flat"), ...gap }] },
+        options: { plugins: { legend: { position: "bottom" } }, interaction: { mode: "index", intersect: false },
+          scales: { x: { stacked: true, grid: { display: false }, border: { color: css("--axis") } }, y: { stacked: true, grid: { color: css("--hair") }, border: { display: false }, title: { display: true, text: "items" } } } } },
+      dataTable(["Date", "Up", "Down", "Unchanged"], runs.map((r) => [r.d, r.up, r.down, r.flat])));
+  }
+
+  // F7 stocks vs benchmarks
+  {
+    const stocks = sf.filter((r) => r.category !== "ETF"), etfs = sf.filter((r) => r.category === "ETF");
+    const avg = mean(stocks.map((r) => r.ret));
+    const rows = [{ id: "Avg of 21 stocks", ret: avg }, ...etfs.map((r) => ({ id: r.id, ret: r.ret }))];
+    const spy = etfs.find((r) => r.id === "SPY");
+    const beat = spy ? stocks.filter((r) => r.ret > spy.ret).length : 0;
+    finding(nDays < 2 ? "Stocks vs. the market benchmarks, from the first run" : `The average tracked stock ${avg >= (spy?.ret ?? 0) ? "beat" : "lagged"} the S&P 500: ${pct(avg)} vs SPY ${pct(spy?.ret)}`,
+      [nDays < 2 ? "Once there are two days, this compares the equal-weighted average of the 21 stocks with four ETFs: QQQ (Nasdaq-100), SPY (S&P 500), SOXX (semiconductors) and XLK (tech sector)."
+        : `${beat} of ${stocks.length} stocks outperformed SPY since ${fmtDate(data.dates[0])}. ` + etfs.map((r) => `${r.id} ${pct(r.ret)}`).join(", ") + "."],
+      "the mean of the since-first-run % change (as in the first finding) over the 21 non-ETF items, next to each ETF's own since-first-run % change.",
+      barCfg(rows.map((r) => r.id), rows.map((r) => r.ret), { yTitle: "% change since first run", colors: rows.map((r) => signColor(r.ret)) }),
+      dataTable(["Group", "Change"], rows.map((r) => [r.id, pct(r.ret)])));
+  }
+
+  // F8 volatility of daily moves (trading days only)
+  {
+    const by = new Map();
+    for (const m of mv) if (m.trading) { if (!by.has(m.id)) by.set(m.id, []); by.get(m.id).push(m.pct); }
+    const r = [...by].map(([id, a]) => ({ id, v: sd(a), n: a.length })).filter((x) => x.v != null).sort((a, b) => b.v - a.v);
+    finding(r.length ? `${r[0].id} has the most volatile day-to-day moves (σ ${num(r[0].v)}%); ${r.at(-1).id} the steadiest (σ ${num(r.at(-1).v)}%)`
+      : "Day-to-day volatility needs three trading days of history",
+      [r.length ? `Standard deviation of each item's run-to-run % moves on trading days (n = ${r[0].n}). A higher σ means bigger, less predictable daily swings.`
+        : "Volatility is the standard deviation of daily moves, which needs at least two moves on trading days. It fills in as the history grows."],
+      "for each item, the sample standard deviation of its % moves between consecutive dates in history.csv, keeping only pairs where market_date changed (so weekends and holidays are excluded).",
+      barCfg(r.map((x) => x.id), r.map((x) => x.v), { yTitle: "σ of daily % move", fmt: (v) => num(v) + "%" }),
+      dataTable(["Ticker", "σ", "Moves"], r.map((x) => [x.id, num(x.v) + "%", x.n])));
+  }
+}
+
+onTheme(() => DATA && render(DATA));
+loadData().then(render).catch((e) => $("#main").replaceChildren(errorBox(e)));
+</script>
+</body>
+</html>
