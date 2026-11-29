@@ -1,0 +1,49 @@
+name: Daily run
+
+on:
+  schedule:
+    - cron: "45 21 * * *"   # 21:45 UTC, after the US market close
+    - cron: "30 23 * * *"   # backup run; a second run the same day replaces that day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-run
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run pipeline (fetch, build, status, issue)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m tracker.run
+      - name: Check the history rebuilds identically from raw files
+        run: |
+          cp data/history.csv /tmp/history.before.csv
+          python -m tracker.build
+          cmp -s /tmp/history.before.csv data/history.csv && echo "history.csv reproduced" || echo "::warning::rebuild differed"
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -m "Daily data $(date -u +%F) ($(date -u +%H:%M) UTC)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+
+  deploy:
+    needs: run
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
