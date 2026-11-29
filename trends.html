@@ -82,6 +82,7 @@ function freeSlot(pick) { const used = new Set(pick.values()); for (let i = 0; i
 function render(data) {
   DATA = data;
   charts.forEach((c) => c.destroy()); charts = [];
+  applyAura(computeMood(data));
   chartDefaults();
   const main = $("#main"); main.replaceChildren();
   const ob = offlineBanner(data); if (ob) main.append(ob);
@@ -124,7 +125,7 @@ function render(data) {
   const small = NUMERIC.map((col) => {
     const card = el("div", { class: "card" }, el("h3", {}, LABELS[col]), el("div", { class: "chart-box" }, el("canvas", { "aria-label": LABELS[col] + " chart" })));
     multiples.append(card);
-    const fmt = col === "volume_shares" ? compact : col.endsWith("pct") || col === "pct_below_52w_high" ? (v) => num(v, 2) + "%" : (v) => usd(v);
+    const fmt = col === "volume_shares" ? compact : col === "news_count" ? (v) => num(v, 0) : col.endsWith("pct") || col === "pct_below_52w_high" ? (v) => num(v, 2) + "%" : (v) => usd(v);
     const c = mkChart($("canvas", card), lineCfg([], "", fmt));
     c.options.plugins.legend.display = false;
     return [col, c];
@@ -297,6 +298,45 @@ function render(data) {
       "for each item, the sample standard deviation of its % moves between consecutive dates in history.csv, keeping only pairs where market_date changed (so weekends and holidays are excluded).",
       barCfg(r.map((x) => x.id), r.map((x) => x.v), { yTitle: "σ of daily % move", fmt: (v) => num(v) + "%" }),
       dataTable(["Ticker", "σ", "Moves"], r.map((x) => [x.id, num(x.v) + "%", x.n])));
+  }
+
+  // F9 one-month momentum (return_1mo_pct column of the latest rows)
+  {
+    const r = data.items.filter((i) => isNum(i.return_1mo_pct)).map((i) => ({ id: i.item_id, item: i.item, v: i.return_1mo_pct, d5: i.return_5d_pct }))
+      .sort((a, b) => b.v - a.v);
+    if (r.length) {
+      const pos = r.filter((x) => x.v > 0).length;
+      const turning = r.filter((x) => isNum(x.d5) && Math.sign(x.d5) !== Math.sign(x.v) && Math.abs(x.d5) > 1);
+      finding(`${r[0].item} has the strongest one-month trend (${pct(r[0].v)}); ${r.at(-1).item} the weakest (${pct(r.at(-1).v)})`,
+        [`${pos} of ${r.length} items are higher than a month ago. ` + (turning.length
+          ? `${turning.length} item${turning.length > 1 ? "s are" : " is"} turning against the monthly trend over the last 5 days: ${turning.map((x) => `${x.id} (1M ${pct(x.v, 1)}, 5D ${pct(x.d5, 1)})`).join(", ")}.`
+          : "Every item's last five days point the same way as its monthly trend.")],
+        "the latest row's return_1mo_pct per item, where return_1mo_pct = (price_usd − first close in the source's one-month window) ÷ that close × 100; return_5d_pct uses the close five sessions back.",
+        barCfg(r.map((x) => x.id), r.map((x) => x.v), { yTitle: "1-month return (%)", colors: r.map((x) => signColor(x.v)) }),
+        dataTable(["Ticker", "1-month", "5-day"], r.map((x) => [x.id, pct(x.v), pct(x.d5)])));
+    }
+  }
+
+  // F10 news attention vs. price moves
+  {
+    const pairs = data.rows.filter((r) => isNum(r.news_count) && isNum(r.change_pct));
+    const per = data.items.map((it) => {
+      const rs = pairs.filter((r) => r.item_id === it.item_id);
+      return { id: it.item_id, item: it.item, news: mean(rs.map((r) => r.news_count)), move: mean(rs.map((r) => Math.abs(r.change_pct))), n: rs.length };
+    }).filter((x) => x.n).sort((a, b) => b.news - a.news);
+    if (per.length) {
+      const xs = pairs.map((r) => r.news_count), ys = pairs.map((r) => Math.abs(r.change_pct));
+      const mx = mean(xs), my = mean(ys);
+      const cov = xs.reduce((s, x, i) => s + (x - mx) * (ys[i] - my), 0);
+      const corr = cov / Math.sqrt(xs.reduce((s, x) => s + (x - mx) ** 2, 0) * ys.reduce((s, y) => s + (y - my) ** 2, 0) || 1);
+      const strength = Math.abs(corr) < 0.2 ? "almost no" : Math.abs(corr) < 0.5 ? "a weak" : "a strong";
+      finding(`${per[0].item} gets the most news coverage: ${num(per[0].news, 1)} headlines per day on average`,
+        [`Across ${pairs.length} item-days, the correlation between a stock's headline count and the size of its move is ${num(corr, 2)} — ${strength} ${corr >= 0 ? "positive" : "negative"} link: ` +
+          (corr > 0.2 ? "busier news days tend to be bigger move days." : "how much a stock is in the news says little about how far it moves that day.")],
+        "news_count = headlines for the ticker published on the run date or the day before (the news source returns up to 8 per ticker). Per item: the mean of news_count over all rows. The correlation is Pearson's r between news_count and |change_pct| over every row that has both.",
+        barCfg(per.map((x) => x.id), per.map((x) => x.news), { yTitle: "average headlines per day", fmt: (v) => num(v, 1) }),
+        dataTable(["Ticker", "Avg headlines", "Avg |day move|", "Days"], per.map((x) => [x.id, num(x.news, 1), num(x.move) + "%", x.n])));
+    }
   }
 }
 
