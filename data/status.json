@@ -1,0 +1,26 @@
+{
+  "run_time": "2026-11-29T17:33:22Z",
+  "latest_date": "2026-11-29",
+  "previous_date": null,
+  "first_run_date": "2026-11-29",
+  "days_with_success": 1,
+  "items": 25,
+  "new_today": [],
+  "gone_today": [],
+  "sources": [
+    {
+      "name": "yahoo",
+      "ok": true,
+      "count": 25,
+      "format": "json",
+      "used_for": 25
+    },
+    {
+      "name": "nasdaq",
+      "ok": true,
+      "count": 25,
+      "format": "json",
+      "used_for": 0
+    }
+  ]
+}
