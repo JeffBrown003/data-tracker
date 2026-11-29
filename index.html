@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today · Tech Stock Tracker</title>
+<meta name="description" content="Daily tracker of 25 tech stocks and ETFs: latest prices, moves since the previous run, and source status.">
+<meta name="theme-color" content="#1b64be">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main"><p class="muted">Loading the latest run…</p></main>
+<script src="assets/app.js"></script>
+<script>
+"use strict";
+renderNav("index.html");
+
+function moverList(moves, valueKey = "pct") {
+  const max = Math.max(...moves.map((m) => Math.abs(m[valueKey])), 0.0001);
+  return el("ol", { class: "movers" }, moves.map((m, i) => {
+    const v = m[valueKey], w = Math.abs(v) / max * 50;
+    return el("li", {},
+      el("span", { class: "rank" }, i + 1),
+      el("span", { class: "tick" }, m.item_id),
+      el("div", {}, el("div", {}, m.item),
+        el("div", { class: "mbar", "aria-hidden": "true" }, el("span", { style: {
+          left: v >= 0 ? "50%" : (50 - w) + "%", width: w + "%", background: v >= 0 ? "var(--up)" : "var(--down)" } }))),
+      el("span", { class: "num muted" }, m.old != null ? `${usd(m.old)} → ${usd(m.new)}` : usd(m.new)),
+      el("span", { class: "num " + dirClass(v) }, arrow(v) + " " + pct(v)));
+  }));
+}
+
+function render(data) {
+  const { status, items, prev, latest, byDate } = data;
+  const main = $("#main"); main.replaceChildren();
+  const ob = offlineBanner(data); if (ob) main.append(ob);
+  const marketDate = items.map((i) => i.market_date).filter(Boolean).sort().at(-1);
+  const moves = prev ? computeMoves(byDate.get(prev), byDate.get(latest)) : null;
+  const sessionMoves = () => items.filter((i) => isNum(i.change_pct))
+    .map((i) => ({ item_id: i.item_id, item: i.item, old: i.prev_close_usd, new: i.price_usd, pct: i.change_pct }))
+    .sort((a, b) => Math.abs(b.pct) - Math.abs(a.pct) || (a.item_id < b.item_id ? -1 : 1)).slice(0, TOP_MOVES);
+
+  main.append(el("div", { class: "hero" },
+    el("div", {}, el("h1", {}, "Today in tech stocks"),
+      el("div", { class: "muted" }, "Last run ", el("strong", {}, fmtTime(status.run_time)), ` (${ago(status.run_time)}) · `,
+        `prices as of the ${fmtDate(marketDate)} market close`)),
+    el("a", { class: "btn", href: "trends.html" }, "See trends →")));
+
+  // ---- counts from the status file
+  const tile = (label, value, sub) => el("div", { class: "card tile" }, el("div", { class: "label" }, label),
+    el("div", { class: "value" }, value), sub ? el("div", { class: "sub" }, sub) : null);
+  main.append(el("section", {}, el("div", { class: "grid tiles" },
+    tile("Items tracked", status.items, `${items.filter((i) => i.category !== "ETF").length} stocks + ${items.filter((i) => i.category === "ETF").length} ETFs`),
+    tile("Days with data", status.days_with_success, "distinct dates with a raw file"),
+    tile("First run", fmtDate(status.first_run_date), status.first_run_date),
+    tile("New today", status.new_today.length, status.new_today.join(", ") || "none appeared"),
+    tile("Gone today", status.gone_today.length, status.gone_today.join(", ") || "none disappeared"),
+    tile("Up / down", moves ? `${moves.up} / ${moves.down}` : "—", prev ? `since ${fmtDate(prev)}` : "after the 2nd run"))));
+
+  // ---- sources
+  main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Sources"),
+    el("span", { class: "muted" }, "Yahoo is used first; Nasdaq fills any ticker Yahoo misses")),
+    el("div", { class: "grid two" }, status.sources.map((s) => el("div", { class: "card src" },
+      el("span", { class: "badge " + (s.ok ? "ok" : "fail"), "aria-hidden": "true" }, s.ok ? "✓" : "✕"),
+      el("div", {}, el("strong", {}, s.name), " ", el("span", { class: "cat" }, s.format.toUpperCase()), " ",
+        el("span", { class: s.ok ? "" : "down" }, s.ok ? "OK" : "FAILED"),
+        el("div", { class: "muted" }, `${s.count} items returned · used for ${s.used_for} of ${status.items}`),
+        s.error ? el("div", { class: "down" }, s.error) : null))))));
+
+  // ---- biggest moves
+  const mv = el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Biggest moves since the previous run"),
+    el("span", { class: "muted" }, prev ? `${fmtDate(prev)} → ${fmtDate(latest)} · top ${TOP_MOVES} by |% change in price|` : "")));
+  const card = el("div", { class: "card" });
+  if (!prev) {
+    card.append(el("p", { class: "muted" }, "This is the first run, so there is no previous run to compare with yet. " +
+      "Until the next run, here are the biggest moves on the last trading day as reported by the source (change_pct)."));
+    card.append(moverList(sessionMoves()));
+  } else if (!moves.top.length) {
+    card.append(el("p", {}, "No price moved since the previous run — the market was closed (weekend or holiday). " +
+      `For reference, here are the biggest moves of the last trading session (${fmtDate(marketDate)}) as reported by the source:`));
+    card.append(moverList(sessionMoves()));
+  } else card.append(moverList(moves.top));
+  if (moves && (moves.appeared.length || moves.disappeared.length))
+    card.append(el("p", {}, `Appeared: ${moves.appeared.join(", ") || "none"} · Disappeared: ${moves.disappeared.join(", ") || "none"}`));
+  mv.append(card); main.append(mv);
+
+  // ---- heat tiles by category
+  const key = prev && moves.top.length ? "move_pct" : "change_pct";
+  const maxAbs = Math.max(...items.map((i) => Math.abs(i[key] ?? 0)), 1);
+  const cats = [...new Set(items.map((i) => i.category))];
+  main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Every item at a glance"),
+    el("span", { class: "muted" }, key === "move_pct" ? "change since the previous run" : `last session's change (${fmtDate(marketDate)}) reported by the source`)),
+    el("div", { class: "card" }, cats.map((c) => el("div", { class: "heat-group" }, el("h3", {}, c),
+      el("div", { class: "heat" }, items.filter((i) => i.category === c).map((i) => {
+        const v = i[key]; const a = Math.min(1, Math.abs(v ?? 0) / maxAbs);
+        const color = !isNum(v) || Math.abs(v) < 0.005 ? "var(--flat)" : `color-mix(in srgb, ${v > 0 ? "var(--up)" : "var(--down)"} ${Math.round(35 + 65 * a)}%, var(--surface))`;
+        return el("div", { class: "h", style: { "--c": color }, title: `${i.item}: ${pct(v)}` },
+          el("b", {}, i.item_id), el("span", { class: "num" }, usd(i.price_usd)), " ",
+          el("small", { class: dirClass(v) }, arrow(v) + " " + pct(v)));
+      })))))));
+
+  // ---- latest values of every item
+  const head = ["", "Ticker", "Name", "Category", "Price", "Since prev. run", "Since prev. run %", "Day change %", "Volume", "Source"];
+  main.append(el("section", {}, el("div", { class: "sec-head" }, el("h2", {}, "Latest values"),
+    el("a", { href: "browse.html" }, "Filter & sort in Browse →")),
+    el("div", { class: "table-wrap" }, el("table", {},
+      el("thead", {}, el("tr", {}, head.map((h, i) => el("th", { class: i >= 4 && i <= 8 ? "n" : null }, h)))),
+      el("tbody", {}, [...items].sort((a, b) => (b.move_pct ?? b.change_pct ?? 0) - (a.move_pct ?? a.change_pct ?? 0)).map((i) => el("tr", {},
+        el("td", {}, shortlist.has(i.item_id) ? "★" : ""),
+        el("td", { class: "tick" }, i.item_id), el("td", {}, i.item), el("td", {}, el("span", { class: "cat" }, i.category)),
+        el("td", { class: "n" }, usd(i.price_usd)),
+        el("td", { class: "n " + dirClass(i.move_usd) }, isNum(i.move_usd) ? (i.move_usd >= 0 ? "+" : "−") + usd(Math.abs(i.move_usd)) : "—"),
+        el("td", { class: "n " + dirClass(i.move_pct) }, pct(i.move_pct)),
+        el("td", { class: "n " + dirClass(i.change_pct) }, pct(i.change_pct)),
+        el("td", { class: "n" }, compact(i.volume_shares)),
+        el("td", {}, i.source))))))));
+}
+
+loadData().then(render).catch((e) => $("#main").replaceChildren(errorBox(e)));
+</script>
+</body>
+</html>
