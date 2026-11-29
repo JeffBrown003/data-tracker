@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-11-29T17:33:22Z",
+  "run_time": "2026-11-29T17:58:21Z",
   "latest_date": "2026-11-29",
   "previous_date": null,
   "first_run_date": "2026-11-29",
@@ -13,6 +13,7 @@
       "ok": true,
       "count": 25,
       "format": "json",
+      "kind": "quotes",
       "used_for": 25
     },
     {
@@ -20,7 +21,16 @@
       "ok": true,
       "count": 25,
       "format": "json",
+      "kind": "quotes",
       "used_for": 0
+    },
+    {
+      "name": "yahoo_news",
+      "ok": true,
+      "count": 25,
+      "format": "json",
+      "kind": "news",
+      "used_for": 25
     }
   ]
 }
