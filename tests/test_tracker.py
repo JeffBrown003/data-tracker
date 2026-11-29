@@ -148,11 +148,11 @@ def test_status_counts_new_and_gone(tmp_path):
     assert st["first_run_date"] == "2026-11-29" and st["days_with_success"] == 2
     assert st["items"] == 2 and st["new_today"] == ["NVDA"] and st["gone_today"] == ["MSFT"]
     yahoo = next(s for s in st["sources"] if s["name"] == "yahoo")
-    assert yahoo == {"name": "yahoo", "ok": True, "count": 2, "format": "json", "used_for": 2}
+    assert yahoo == {"name": "yahoo", "ok": True, "count": 2, "format": "json", "kind": "quotes", "used_for": 2}
 
 
 # -------------------------------------------------------- pipeline run -------
-def fake_fetchers(monkeypatch, yahoo=None, nasdaq=None):
+def fake_fetchers(monkeypatch, yahoo=None, nasdaq=None, news=RuntimeError("off")):
     def make(payload):
         def f(symbols):
             if isinstance(payload, Exception):
@@ -161,6 +161,7 @@ def fake_fetchers(monkeypatch, yahoo=None, nasdaq=None):
         return f
     monkeypatch.setitem(sources.FETCHERS, "yahoo", make(yahoo))
     monkeypatch.setitem(sources.FETCHERS, "nasdaq", make(nasdaq))
+    monkeypatch.setitem(sources.FETCHERS, "yahoo_news", make(news))
 
 
 def test_failed_source_does_not_stop_run(tmp_path, monkeypatch):
@@ -232,3 +233,88 @@ def test_issue_body_on_day_with_no_changes():
           "run_time": "t", "days_with_success": 2}
     body = issue_body("2026-11-29", "2026-11-28", compute_moves(day({"A": 1}), day({"A": 1})), st)
     assert "No price moved" in body and "Disappeared:** none" in body
+
+
+# ------------------------------------------------------ returns & news -------
+def test_yahoo_one_month_returns():
+    rows = sources.parse_yahoo(raw("yahoo"))
+    closes = sources.yahoo_closes(raw("yahoo"))
+    for sym, r in rows.items():
+        c = [x[1] for x in closes[sym]]
+        assert len(c) >= 15
+        assert r["return_1mo_pct"] == pytest.approx((r["price_usd"] - c[0]) / c[0] * 100, abs=1e-3)
+        assert r["return_5d_pct"] == pytest.approx((r["price_usd"] - c[-6]) / c[-6] * 100, abs=1e-3)
+        assert closes[sym][-1][0] == r["market_date"]
+
+
+def test_short_window_leaves_returns_empty():
+    r = sources.parse_yahoo(yahoo_payload({"AAPL": 10}))["AAPL"]
+    assert "return_1mo_pct" not in r and "return_5d_pct" not in r
+
+
+def news_payload(entries):
+    """{symbol: [(uuid, unix_time, related_tickers)]}"""
+    return json.dumps({s: {"news": [{"uuid": u, "title": f"t-{u}", "publisher": "P", "link": "L",
+                                     "providerPublishTime": t, "relatedTickers": rel} for u, t, rel in items]}
+                       for s, items in entries.items()}).encode()
+
+
+NOV29 = 1795910400  # 2026-11-29 00:00 UTC
+
+
+def test_news_count_uses_two_day_window():
+    payload = news_payload({"AAPL": [("a", NOV29 + 100, []), ("b", NOV29 - 3600, []), ("c", NOV29 - 3 * 86400, [])],
+                            "MSFT": [("old", NOV29 - 5 * 86400, [])]})
+    parsed = sources.parse_yahoo_news(payload, "2026-11-29")
+    assert parsed["AAPL"]["news_count"] == 2  # a (Nov 29) and b (Nov 28); c is too old
+    assert parsed["MSFT"]["news_count"] == 0  # reported, but nothing recent -> 0, not empty
+
+
+def test_news_items_deduplicated_newest_first():
+    payload = news_payload({"AAPL": [("x", NOV29, ["MSFT", "ZZZ"])], "MSFT": [("x", NOV29, []), ("y", NOV29 + 5, [])]})
+    items = sources.news_items(payload)
+    assert [i["id"] for i in items] == ["y", "x"]
+    assert items[1]["tickers"] == ["AAPL", "MSFT"]  # untracked ZZZ dropped
+
+
+def test_news_fixture_parses():
+    parsed = sources.parse_yahoo_news(raw("yahoo_news"), "2026-11-29")
+    assert set(parsed) == set(ITEMS)
+    assert all(0 <= v["news_count"] <= 8 for v in parsed.values())
+    assert len(sources.news_items(raw("yahoo_news"))) > 25
+
+
+def test_news_adds_column_but_never_creates_rows(tmp_path):
+    put(tmp_path, "2026-11-29", "yahoo", yahoo_payload({"AAPL": 1}))
+    put(tmp_path, "2026-11-29", "yahoo_news", news_payload({"AAPL": [("a", NOV29, [])], "MSFT": [("b", NOV29, [])]}))
+    rows = build.build_history(tmp_path)
+    assert [(r["item_id"], r["news_count"]) for r in rows] == [("AAPL", 1.0)]
+
+
+def test_failed_news_source_leaves_count_empty(tmp_path, monkeypatch):
+    fake_fetchers(monkeypatch, yahoo=yahoo_payload({"AAPL": 1}), nasdaq=RuntimeError("x"), news=RuntimeError("down"))
+    res = run.fetch_all(tmp_path, "2026-11-29")
+    assert res["yahoo_news"]["ok"] is False
+    build.write_history(tmp_path)
+    row = next(csv.DictReader(open(tmp_path / "history.csv")))
+    assert row["news_count"] == "" and row["price_usd"] == "1"
+
+
+def test_extras_written_from_raw(tmp_path):
+    put(tmp_path, "2026-11-29", "yahoo", raw("yahoo"))
+    put(tmp_path, "2026-11-29", "yahoo_news", raw("yahoo_news"))
+    build.write_extras(tmp_path)
+    news = json.loads((tmp_path / "news.json").read_text())
+    sparks = json.loads((tmp_path / "sparks.json").read_text())
+    assert news["date"] == "2026-11-29" and news["items"][0]["time"] >= news["items"][-1]["time"]
+    assert set(sparks["closes"]) == set(ITEMS)
+
+
+def test_issue_lists_winners_losers_and_headlines():
+    m = compute_moves(day({"A": 100, "B": 100, "C": 100}), day({"A": 110, "B": 95, "C": 101}))
+    assert [x["item_id"] for x in m["winners"]] == ["A", "C"] and [x["item_id"] for x in m["losers"]] == ["B"]
+    st = {"sources": [], "run_time": "t", "days_with_success": 2}
+    body = issue_body("2026-11-30", "2026-11-29", m, st,
+                      news=[{"title": "Hello", "link": "u", "publisher": "P", "tickers": ["A"]}])
+    assert "Top winners:** A +10.00%, C +1.00%" in body and "Top losers:** B -5.00%" in body
+    assert "[Hello](u)" in body

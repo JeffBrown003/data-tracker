@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import COLUMNS, ITEMS, SOURCES
-from .sources import PARSERS
+from .sources import PARSERS, news_items, yahoo_closes
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -48,19 +48,36 @@ def fmt(v) -> str:
     return str(v)
 
 
+def read_raw(data_dir: Path, date: str, src: dict) -> bytes | None:
+    path = raw_path(data_dir, date, src)
+    if not path.exists():
+        return None
+    try:
+        return gzip.decompress(path.read_bytes())
+    except Exception:
+        return None
+
+
+def parse_raw(data_dir: Path, date: str, src: dict) -> dict | None:
+    raw = read_raw(data_dir, date, src)
+    if raw is None:
+        return None
+    try:
+        return PARSERS[src["name"]](raw, date)
+    except Exception:
+        return None  # an unreadable raw file contributes nothing
+
+
 def rows_for_day(data_dir: Path, date: str) -> list[dict]:
     """Step 1: one row per item for a day, from that day's raw files.
-    Sources are tried in priority order; an item takes the first source that
-    reported it. A day with no raw file for a source has no rows from it."""
+    Quote sources are tried in priority order; an item takes the first source
+    that reported it. News sources then add news_count to those rows.
+    A day with no raw file for a source has nothing from that source."""
     chosen: dict[str, dict] = {}
-    for src in SOURCES:
-        path = raw_path(data_dir, date, src)
-        if not path.exists():
+    for src in [s for s in SOURCES if s["kind"] == "quotes"]:
+        parsed = parse_raw(data_dir, date, src)
+        if parsed is None:
             continue
-        try:
-            parsed = PARSERS[src["name"]](gzip.decompress(path.read_bytes()))
-        except Exception:
-            continue  # an unreadable raw file contributes no rows
         for item_id, vals in parsed.items():
             if item_id in chosen or item_id not in ITEMS:
                 continue
@@ -69,6 +86,10 @@ def rows_for_day(data_dir: Path, date: str) -> list[dict]:
                    "source": src["name"], "category": category}
             row.update(vals)
             chosen[item_id] = row
+    for src in [s for s in SOURCES if s["kind"] == "news"]:
+        for item_id, vals in (parse_raw(data_dir, date, src) or {}).items():
+            if item_id in chosen:
+                chosen[item_id].update(vals)
     return [chosen[k] for k in sorted(chosen)]
 
 
@@ -121,16 +142,15 @@ def make_status(rows: list[dict], data_dir: Path = DATA, fetch_results: dict | N
             if fr.get("error"):
                 entry["error"] = fr["error"]
         else:  # rebuild without fetching: judge from the latest raw file
-            path = raw_path(data_dir, latest, src) if latest else None
-            count = 0
-            if path and path.exists():
-                try:
-                    count = len(PARSERS[name](gzip.decompress(path.read_bytes())))
-                except Exception:
-                    count = 0
+            parsed = parse_raw(data_dir, latest, src) if latest else None
+            count = len(parsed or {})
             entry = {"name": name, "ok": count > 0, "count": count}
         entry["format"] = src["format"]
-        entry["used_for"] = sum(1 for r in days.get(latest, {}).values() if r["source"] == name)
+        entry["kind"] = src["kind"]
+        if src["kind"] == "news":
+            entry["used_for"] = sum(1 for r in days.get(latest, {}).values() if r.get("news_count") is not None)
+        else:
+            entry["used_for"] = sum(1 for r in days.get(latest, {}).values() if r["source"] == name)
         sources.append(entry)
     return {
         "run_time": run_time or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -149,8 +169,30 @@ def write_status(status: dict, data_dir: Path = DATA) -> None:
     (data_dir / "status.json").write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
 
 
+def _latest_raw(data_dir: Path, name: str):
+    src = next(s for s in SOURCES if s["name"] == name)
+    for date in reversed(raw_dates(data_dir)):
+        raw = read_raw(data_dir, date, src)
+        if raw is not None:
+            return date, raw
+    return None, None
+
+
+def write_extras(data_dir: Path = DATA) -> None:
+    """Derived files for the site, also built from raw files alone:
+    data/news.json   - headlines from the latest news raw file
+    data/sparks.json - about one month of daily closes per item (latest Yahoo raw file)"""
+    date, raw = _latest_raw(data_dir, "yahoo_news")
+    news = {"date": date, "items": news_items(raw) if raw else []}
+    (data_dir / "news.json").write_text(json.dumps(news, indent=1) + "\n", encoding="utf-8")
+    date, raw = _latest_raw(data_dir, "yahoo")
+    sparks = {"date": date, "closes": yahoo_closes(raw) if raw else {}}
+    (data_dir / "sparks.json").write_text(json.dumps(sparks, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     rows = write_history(DATA)
+    write_extras(DATA)
     status = make_status(rows, DATA)
     write_status(status, DATA)
     print(f"history.csv: {len(rows)} rows over {len(by_date(rows))} days; "

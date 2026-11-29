@@ -2,7 +2,8 @@
 
 Every source has two functions:
   fetch_<name>(symbols) -> bytes   the raw response, saved as-is (gzipped)
-  parse_<name>(raw: bytes) -> {item_id: {column: value}}
+  parse_<name>(raw: bytes, date) -> {item_id: {column: value}}
+(date is the UTC run date of the raw file; only the news parser uses it.)
 
 Parsers keep only the tracked tickers and convert values to the common
 columns. A value a source does not report is left out (empty in the CSV).
@@ -15,7 +16,7 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 
-from .config import ITEMS
+from .config import ITEMS, NEWS_PER_TICKER, NEWS_WINDOW_DAYS
 
 UA = "Mozilla/5.0 (compatible; data-tracker/1.0; student project)"
 NY_OFFSET_FALLBACK = -5 * 3600
@@ -61,7 +62,7 @@ def _derive(row: dict) -> dict:
 
 
 # ---------------------------------------------------------------- Yahoo ----
-YAHOO_URL = "https://query1.finance.yahoo.com/v7/finance/spark?symbols={}&range=5d&interval=1d"
+YAHOO_URL = "https://query1.finance.yahoo.com/v7/finance/spark?symbols={}&range=1mo&interval=1d"
 
 
 def fetch_yahoo(symbols: list[str]) -> bytes:
@@ -74,7 +75,29 @@ def fetch_yahoo(symbols: list[str]) -> bytes:
     return json.dumps(parts).encode()
 
 
-def parse_yahoo(raw: bytes) -> dict:
+def _yahoo_results(raw: bytes):
+    for part in json.loads(raw):
+        for res in (part.get("spark") or {}).get("result") or []:
+            if res.get("symbol") in ITEMS and res.get("response"):
+                yield res["symbol"], res["response"][0]
+
+
+def yahoo_closes(raw: bytes) -> dict:
+    """{item_id: [[YYYY-MM-DD, close], ...]} - the daily closes in the response
+    (about one month), for sparklines."""
+    out = {}
+    for sym, r in _yahoo_results(raw):
+        meta = r.get("meta") or {}
+        off = meta.get("gmtoffset", NY_OFFSET_FALLBACK)
+        closes = (((r.get("indicators") or {}).get("quote") or [{}])[0].get("close") or [])
+        pts = [[datetime.fromtimestamp(t + off, timezone.utc).strftime("%Y-%m-%d"), round(c, 4)]
+               for t, c in zip(r.get("timestamp") or [], closes) if c is not None]
+        if pts:
+            out[sym] = pts
+    return out
+
+
+def parse_yahoo(raw: bytes, date: str | None = None) -> dict:
     out = {}
     for part in json.loads(raw):
         for res in (part.get("spark") or {}).get("result") or []:
@@ -96,6 +119,11 @@ def parse_yahoo(raw: bytes) -> dict:
             }
             if len(closes) >= 2:
                 row["prev_close_usd"] = float(closes[-2])
+            price = row["price_usd"]
+            if price is not None and len(closes) >= 6 and closes[-6]:
+                row["return_5d_pct"] = (price - closes[-6]) / closes[-6] * 100
+            if price is not None and len(closes) >= 15 and closes[0]:
+                row["return_1mo_pct"] = (price - closes[0]) / closes[0] * 100
             t = meta.get("regularMarketTime")
             if t:
                 off = meta.get("gmtoffset", NY_OFFSET_FALLBACK)
@@ -128,7 +156,7 @@ def fetch_nasdaq(symbols: list[str]) -> bytes:
     return json.dumps(parts).encode()
 
 
-def parse_nasdaq(raw: bytes) -> dict:
+def parse_nasdaq(raw: bytes, date: str | None = None) -> dict:
     out = {}
     for sym, resp in json.loads(raw).items():
         if sym not in ITEMS:
@@ -156,5 +184,72 @@ def parse_nasdaq(raw: bytes) -> dict:
     return out
 
 
-FETCHERS = {"yahoo": fetch_yahoo, "nasdaq": fetch_nasdaq}
-PARSERS = {"yahoo": parse_yahoo, "nasdaq": parse_nasdaq}
+# ----------------------------------------------------------- Yahoo news ----
+NEWS_URL = ("https://query1.finance.yahoo.com/v1/finance/search?q={}&newsCount={}"
+            "&quotesCount=0&enableFuzzyQuery=false")
+
+
+def fetch_yahoo_news(symbols: list[str]) -> bytes:
+    """One news search per tracked ticker; the raw file is {symbol: response}."""
+    parts, errors = {}, 0
+    for sym in symbols:
+        try:
+            parts[sym] = json.loads(_get(NEWS_URL.format(sym, NEWS_PER_TICKER), timeout=20))
+        except Exception as e:
+            errors += 1
+            parts[sym] = {"error": str(e)}
+        time.sleep(0.2)
+    if errors == len(symbols):
+        raise RuntimeError("every news request failed")
+    return json.dumps(parts).encode()
+
+
+def _in_window(ts: int, date: str | None) -> bool:
+    if date is None:
+        return True
+    end = datetime.strptime(date, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp() + 86400
+    return end - NEWS_WINDOW_DAYS * 86400 <= ts < end
+
+
+def parse_yahoo_news(raw: bytes, date: str | None = None) -> dict:
+    """news_count = headlines for the ticker published in the window ending on
+    the run date (0 when there were none). Tickers whose request failed are left out."""
+    out = {}
+    for sym, resp in json.loads(raw).items():
+        if sym not in ITEMS or not isinstance(resp, dict) or "news" not in resp:
+            continue
+        seen = {n.get("uuid") for n in resp["news"] or []
+                if isinstance(n.get("providerPublishTime"), int) and _in_window(n["providerPublishTime"], date)}
+        out[sym] = {"news_count": float(len(seen))}
+    return out
+
+
+def news_items(raw: bytes) -> list[dict]:
+    """All headlines in a news raw file, de-duplicated, newest first."""
+    by_id = {}
+    for sym, resp in json.loads(raw).items():
+        if sym not in ITEMS or not isinstance(resp, dict):
+            continue
+        for n in resp.get("news") or []:
+            uid, title = n.get("uuid"), n.get("title")
+            if not uid or not title or not isinstance(n.get("providerPublishTime"), int):
+                continue
+            item = by_id.setdefault(uid, {
+                "id": uid, "title": title, "publisher": n.get("publisher", ""), "link": n.get("link", ""),
+                "time": datetime.fromtimestamp(n["providerPublishTime"], timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "tickers": [], "thumbnail": None})
+            related = [t for t in (n.get("relatedTickers") or []) if t in ITEMS]
+            for t in [sym] + related:
+                if t not in item["tickers"]:
+                    item["tickers"].append(t)
+            res = ((n.get("thumbnail") or {}).get("resolutions") or [])
+            small = next((r["url"] for r in res if r.get("tag") == "140x140"), None)
+            if small and not item["thumbnail"]:
+                item["thumbnail"] = small
+    for item in by_id.values():
+        item["tickers"].sort()
+    return sorted(by_id.values(), key=lambda x: (x["time"], x["id"]), reverse=True)
+
+
+FETCHERS = {"yahoo": fetch_yahoo, "nasdaq": fetch_nasdaq, "yahoo_news": fetch_yahoo_news}
+PARSERS = {"yahoo": parse_yahoo, "nasdaq": parse_nasdaq, "yahoo_news": parse_yahoo_news}

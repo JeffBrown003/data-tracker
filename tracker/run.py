@@ -19,7 +19,7 @@ import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .build import DATA, by_date, make_status, raw_path, write_history, write_status
+from .build import DATA, by_date, make_status, raw_path, write_extras, write_history, write_status
 from .config import ITEMS, SOURCES
 from .issues import publish_issue
 from .moves import compute_moves, issue_body
@@ -36,7 +36,7 @@ def fetch_all(data_dir: Path, date: str) -> dict:
         name = src["name"]
         try:
             raw = FETCHERS[name](symbols)
-            count = len(PARSERS[name](raw))
+            count = len(PARSERS[name](raw, date))
             if count == 0:
                 raise RuntimeError("response had none of the tracked items")
             path = raw_path(data_dir, date, src)
@@ -65,6 +65,7 @@ def main(argv=None) -> int:
     results = fetch_all(DATA, date)
     append_log(DATA, run_time, date, results)
     rows = write_history(DATA)
+    write_extras(DATA)
     status = make_status(rows, DATA, fetch_results=results, run_time=run_time)
     write_status(status, DATA)
 
@@ -74,7 +75,8 @@ def main(argv=None) -> int:
     moves = compute_moves(prev, cur)
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     site = f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else ""
-    body = issue_body(date, status["previous_date"], moves, status, site)
+    news = json.loads((DATA / "news.json").read_text())["items"]
+    body = issue_body(date, status["previous_date"], moves, status, site, news=news)
     if "--no-issue" not in argv:
         try:
             print("issue:", publish_issue(date, body))

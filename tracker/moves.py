@@ -31,6 +31,8 @@ def compute_moves(prev: dict[str, dict], cur: dict[str, dict], top: int = TOP_MO
     nonzero = [m for m in moves if abs(m["pct"]) >= 0.00005]
     return {
         "top": nonzero[:top],
+        "winners": sorted([m for m in nonzero if m["pct"] > 0], key=lambda m: (-m["pct"], m["item_id"]))[:3],
+        "losers": sorted([m for m in nonzero if m["pct"] < 0], key=lambda m: (m["pct"], m["item_id"]))[:3],
         "compared": len(moves),
         "up": sum(1 for m in moves if m["pct"] > 0),
         "down": sum(1 for m in moves if m["pct"] < 0),
@@ -39,7 +41,8 @@ def compute_moves(prev: dict[str, dict], cur: dict[str, dict], top: int = TOP_MO
     }
 
 
-def issue_body(date: str, prev_date: str | None, moves: dict, status: dict, site_url: str = "") -> str:
+def issue_body(date: str, prev_date: str | None, moves: dict, status: dict, site_url: str = "",
+               news: list | None = None) -> str:
     lines = [f"## Tech stock tracker — {date}", ""]
     if prev_date is None:
         lines += ["First run: there is no previous run to compare with yet.", ""]
@@ -56,8 +59,16 @@ def issue_body(date: str, prev_date: str | None, moves: dict, status: dict, site
         else:
             lines.append("No price moved since the previous run (the market was likely closed).")
         lines.append("")
+        if moves.get("winners") or moves.get("losers"):
+            fmt = lambda ms: ", ".join(f"{m['item_id']} {m['pct']:+.2f}%" for m in ms) or "none"
+            lines += [f"🏆 **Top winners:** {fmt(moves.get('winners', []))}  ",
+                      f"📉 **Top losers:** {fmt(moves.get('losers', []))}", ""]
     lines.append("**Appeared:** " + (", ".join(moves["appeared"]) if prev_date and moves["appeared"] else "none"))
     lines.append("**Disappeared:** " + (", ".join(moves["disappeared"]) if moves["disappeared"] else "none"))
+    if news:
+        lines += ["", "### Latest headlines"]
+        for n in news[:5]:
+            lines.append(f"- [{n['title']}]({n['link']}) — {n['publisher']} ({', '.join(n['tickers'])})")
     lines += ["", "### Sources"]
     for s in status["sources"]:
         mark = "✅" if s["ok"] else "❌"
