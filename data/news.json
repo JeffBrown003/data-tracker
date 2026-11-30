@@ -2,6 +2,87 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "5b917298-e5b5-3d87-b1fa-f7cad345af64",
+   "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+   "publisher": "Investor's Business Daily",
+   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html",
+   "time": "2026-11-30T04:06:27Z",
+   "tickers": [
+    "CRM",
+    "NVDA",
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/BDD34E8FEDE0F81F1BA56478075FD661B0632A9E65FC11C750E2104603346DB6/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F630529e8a1faf673467f584d5c177982.jpg_up.jpg"
+  },
+  {
+   "id": "03ebdfc2-c8bf-3599-aa06-9ebcf341320b",
+   "title": "Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ai-stock-meltdown-035002443.html",
+   "time": "2026-11-30T03:50:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/EE38B418BC10F46659B5A6088B211BCF498B0238C9BB55E865420188023AF733/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F308454f59c29f4f261189d8ef723e624.png"
+  },
+  {
+   "id": "692cd01a-961c-3a1a-a80f-e62c410c50ea",
+   "title": "Samsung takes on Tesla over a 2-hour daily household problem",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/technology/ai/articles/samsung-takes-tesla-over-2-034700258.html",
+   "time": "2026-11-30T03:47:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/1E08C5BCDBB897F678D9AF1125E0CB6F021DC53BA5C13E5E1221BB9A3BF61994/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F4cc935c8b1dbb1af3ed3c8e959c10858.jpg"
+  },
+  {
+   "id": "2fcf99d2-e2d4-30af-a33f-4ef9a6edc011",
+   "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+   "publisher": "Investing.com",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html",
+   "time": "2026-11-30T03:32:30Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "19ad2c55-4447-34b0-9aca-1e20d0baef64",
+   "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/invested-1-000-anthropic-ipo-032002500.html",
+   "time": "2026-11-30T03:20:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/646C7FB763E65152814544F8B40529C8C740C27FF074DF222D00E1AC751E262C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F84a35c4e8e3229316cc7c73b1553bdf6.jpg"
+  },
+  {
+   "id": "3c76ecc2-0f7a-3fb4-ad53-6e77556074b1",
+   "title": "Amazon Prepares To Sell Its AI Chips To External Customers \u2013 Here\u2019s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/technology/ai/articles/amazon-prepares-sell-ai-chips-031419537.html",
+   "time": "2026-11-30T03:14:19Z",
+   "tickers": [
+    "AMZN",
+    "GOOGL",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0CD85E8F034EC1AFCA282055266DDAB7D4064B15C4BAB477009D2CEF7777CDB1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fe4afb127310d674e1c13ef3d7e0f7a56"
+  },
+  {
+   "id": "7555106e-750b-3581-8016-c43dad3484e9",
+   "title": "Why One Billionaire Tech Investor Was Loading Up on These \"Magnificent Seven\" Stocks",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-one-billionaire-tech-investor-030502265.html",
+   "time": "2026-11-30T03:05:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/B8561E42E04747D3693BFADB35BF9E9C39DF3535D39603209229927DD52B3DEE/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7118077c2f80e3c660b7218e25a5a8b8.jpg"
+  },
+  {
    "id": "35115fdb-b064-36e0-8dcf-5c597b7e2ef7",
    "title": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
    "publisher": "24/7 Wall St.",
@@ -22,19 +103,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/5CD04383496563DF29EC1508F7EE009D359E33B62B237E2ED79EA4934C762C78/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F586bfcf887370bc891d83149d135602a.jpg"
-  },
-  {
-   "id": "5b917298-e5b5-3d87-b1fa-f7cad345af64",
-   "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html",
-   "time": "2026-11-30T02:46:36Z",
-   "tickers": [
-    "CRM",
-    "NVDA",
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/BDD34E8FEDE0F81F1BA56478075FD661B0632A9E65FC11C750E2104603346DB6/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F630529e8a1faf673467f584d5c177982.jpg_up.jpg"
   },
   {
    "id": "ae96ec6c-825b-3a86-9cad-968acfd7e088",
@@ -70,6 +138,17 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2051C0E768BA7045467C889216F4653DA0DDAE489398153C454F3575C07548EC/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd3120b337c8f9f2bd8bf8902742315dc.png_up.jpg"
   },
   {
+   "id": "297b1c1f-313a-3c25-b1f5-d3d12912f74b",
+   "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+   "publisher": "Bloomberg",
+   "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html",
+   "time": "2026-11-30T02:20:00Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/AA2BED2F478FFBEEA8F8FFD1E914E6D6FF53E406B0A34EE58D52C279A8745572/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F0a5ba913016c56d6ff6cb962ba39a912.jpg"
+  },
+  {
    "id": "58a86bfe-a154-34b0-8d42-4b79c9d1ff56",
    "title": "Tesla (TSLA) Plans 2027 Satellite Connected FSD Rollout Outside China",
    "publisher": "Simply Wall St.",
@@ -91,17 +170,6 @@
     "PLTR"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/16B6818129E6C3355EF622FB480CBB1DB48A44DC9CB82D4E47FC8260DFA2550B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F878f6b97fb1deccf59a754658cab3e6e.png"
-  },
-  {
-   "id": "66cc40ca-96a1-3834-98b9-fcc999c677ef",
-   "title": "Nebius, CoreWeave Risk Being Booted Out Of Nasdaq-100 As Neocloud Selloff Deepens",
-   "publisher": "Stocktwits",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-risk-being-booted-015213535.html",
-   "time": "2026-11-30T01:52:13Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/8C3D19D82A40FFCBE4FA51796C4C52563F25B2C796489810C33C2B1251BDD546/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Feec421f99595a984bbeea34350e8436b.jpg"
   },
   {
    "id": "cebb8b54-224b-3cdd-87cb-8b392205d8c9",
@@ -198,18 +266,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/B2A4D438B56D9B6453DA66F4D406F6D49DBDC37CA8FC1C2E10ECD479C467F9FC/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F4354e6ba7d7a3813f16a1c78bdb855d2.jpg"
   },
   {
-   "id": "f9ffcb75-f2fb-372a-8508-081f00954846",
-   "title": "After a big rebound, tech stocks face \u2018another moment of truth\u2019 as Jensen Huang heads to Capitol Hill while SpaceX and Tesla reportedly near merger",
-   "publisher": "Fortune",
-   "link": "https://finance.yahoo.com/technology/articles/big-rebound-tech-stocks-face-001044830.html",
-   "time": "2026-11-30T00:10:44Z",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/46924D3398776336C17E56C16137826616C612F64403E164D1CF752F36AAAEE8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2F1ab152f41724be6884eb5ad827870d01.jpg"
-  },
-  {
    "id": "8aac3dec-f044-3183-a015-8aec6bcef896",
    "title": "AI Stocks Look Cheap, But Skeptics Say It\u2019s a Mirage",
    "publisher": "The Wall Street Journal",
@@ -291,17 +347,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/37DCE0D630F89620E2C36F47894653C3C29D8115EA5FCB749FE92B97DD774276/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F9e40f597277507681c7c12d292912987.jpg"
-  },
-  {
-   "id": "4ae15cf0-0e22-3d4c-b508-604f9feafd56",
-   "title": "Tesla makes surprising move beyond electric cars",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/technology/ai/articles/tesla-makes-surprising-move-beyond-221700542.html",
-   "time": "2026-11-29T22:17:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/56E178B8BD97A98F1C00250FCC3ABE0CC12B05D5CEE860CB7660033867087BF3/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F2e7a817bfd7d303d23fe230b9272aa43.jpg"
   },
   {
    "id": "06a2377b-e55b-3ef4-947d-651607f1225e",
@@ -493,7 +538,6 @@
    "time": "2026-11-29T18:06:23Z",
    "tickers": [
     "AMZN",
-    "GOOGL",
     "MSFT",
     "ORCL"
    ],
