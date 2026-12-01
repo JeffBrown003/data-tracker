@@ -17,7 +17,7 @@ It then publishes everything to an installable website that works offline.
 | Key (`item_id`) | the ticker symbol, e.g. `NVDA` |
 | Numeric values | 13 per item (price, previous close, change $, change %, day high/low, volume, 52-week high/low, % below 52-week high, 5-day and 1-month return, headline count) |
 | Sources | 3 (Yahoo Finance quotes primary, Nasdaq quotes fallback, Yahoo Finance news), no login or API key |
-| Schedule | GitHub Actions, daily at 21:45 UTC (after the 4 pm ET close), with a backup run at 23:30 UTC |
+| Schedule | GitHub Actions, daily at 21:45 UTC (after the 4 pm ET close), with backup runs at 23:30 and 14:15 UTC (GitHub can delay scheduled runs by hours; a later run the same day replaces that day) |
 
 ## Items tracked
 

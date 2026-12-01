@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "45 21 * * *"   # 21:45 UTC, after the US market close
     - cron: "30 23 * * *"   # backup run; a second run the same day replaces that day
+    - cron: "15 14 * * *"   # extra backup; GitHub can delay scheduled runs by hours
   workflow_dispatch:
 
 permissions:
