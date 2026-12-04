@@ -2,6 +2,356 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "efed5da5-0a61-3c28-b0f3-42ca1bd67437",
+   "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+   "publisher": "Investor's Business Daily",
+   "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html",
+   "time": "2026-12-04T11:35:59Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2CC7A97799477233DE14DFE0CB31826D685BA112F28C93A72E1A14DF0521B400/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F44892cb8220c12848179d7e5dcf9e584.jpg_up.jpg"
+  },
+  {
+   "id": "aacaec66-6d06-3ce9-a280-c5b892a34199",
+   "title": "Social Buzz: Wallstreetbets Stocks Down Pre-Bell Friday; AMD, Nebius to Open Lower",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-down-113524441.html",
+   "time": "2026-12-04T11:35:24Z",
+   "tickers": [
+    "AMD",
+    "MU",
+    "NVDA",
+    "TSLA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "5f57383d-d872-3c97-b1dd-a5bcf9a1aa43",
+   "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+   "publisher": "Investor's Business Daily",
+   "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html",
+   "time": "2026-12-04T11:33:05Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/D5CF87F2F485006697EF1D2581186A7CAC0B0F848E8FCE97C0DA406A7A3FC247/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2Fdf29b6176d7553eecff0ac80582003e4.jpg_up.jpg"
+  },
+  {
+   "id": "c99a54d3-8e55-4abd-b81f-bcb3e523bfdd",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck",
+   "publisher": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+   "time": "2026-12-04T11:32:59Z",
+   "tickers": [
+    "AMD",
+    "MSFT",
+    "MU",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2314240AF8271B800069B2C2AE05C476AE8C97034AFEAA3C72B25A5F08E58AA2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fce6abe1f-80c7-499d-aa85-c5da3234376e"
+  },
+  {
+   "id": "72792fcc-2385-389f-be8b-43f23502d910",
+   "title": "Surf Air Mobility Provides Commercial Progress Update and Highlights SurfOS Efficiencies For On Demand and Airline Businesses",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/technology/articles/surf-air-mobility-provides-commercial-113000600.html",
+   "time": "2026-12-04T11:30:00Z",
+   "tickers": [
+    "PLTR"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/79B01B8A483ED39CA301990578186F9F2E8A6ABF02036D85054C8221878256B5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Fe5a6ab88544e3a31d7f31fc9a5332cbc.jpg_up.jpg"
+  },
+  {
+   "id": "b36003d9-7d60-3b00-af2a-d4f94ca20cdf",
+   "title": "Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)",
+   "publisher": "GuruFocus.com",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html",
+   "time": "2026-12-04T11:29:25Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "29409249-b629-3859-9457-ecdd3e4191ad",
+   "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+   "publisher": "GuruFocus.com",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html",
+   "time": "2026-12-04T11:25:16Z",
+   "tickers": [
+    "AMD",
+    "MU",
+    "NVDA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "2eb7300d-f462-36de-a625-573101015362",
+   "title": "Tesla Reportedly Removes Enhanced Autopilot Purchase Option From China Website",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/technology/articles/tesla-reportedly-removes-enhanced-autopilot-112350210.html",
+   "time": "2026-12-04T11:23:50Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "603fc9a7-ffbb-342a-8134-52bf450f0c77",
+   "title": "AI Shopping Agents Took Black Friday by Storm but Few Shoppers Let Them Buy Anything",
+   "publisher": "International Business Times",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-shopping-agents-took-black-112201087.html",
+   "time": "2026-12-04T11:22:01Z",
+   "tickers": [
+    "ADBE",
+    "CRM"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F49FD3EE4F8A110D016A678158C3BD45179C44863C41909BE1CD124D92721535/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2Ffb4c2d17466c1d199fbc5487b9ba0a14.jpg"
+  },
+  {
+   "id": "500781aa-307a-366b-89e9-b8b0f1ac2c2e",
+   "title": "Fubon Securities Adjusts Price Target on Broadcom to $450 From $600",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fubon-securities-adjusts-price-target-112113110.html",
+   "time": "2026-12-04T11:21:13Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "8a82949c-698b-35f1-8178-1a82ef2507d8",
+   "title": "Nvidia makes a surprising move after brutal 30% stock sell-off",
+   "publisher": "GuruFocus.com",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-makes-surprising-move-brutal-112045024.html",
+   "time": "2026-12-04T11:20:45Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "200ff94e-104d-38c7-a5a0-eabd4b5f00d1",
+   "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/fed-could-hike-interest-rates-112002329.html",
+   "time": "2026-12-04T11:20:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/99ADDE27116B28F0892FF7B48EA80EE80B68EE0BF3DEBA45E2CD3DB89BA7DF0A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3dbd9602aa74cf14e97f366b487103eb.jpg"
+  },
+  {
+   "id": "539839c4-e37d-30f7-98d0-2a9df4d59657",
+   "title": "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html",
+   "time": "2026-12-04T11:19:13Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "691cf6fd-8455-3366-a336-8320bdf0572d",
+   "title": "Intel CFO reveals a surprising development in its chipmaking business",
+   "publisher": "GuruFocus.com",
+   "link": "https://finance.yahoo.com/technology/articles/intel-cfo-reveals-surprising-development-111832693.html",
+   "time": "2026-12-04T11:18:32Z",
+   "tickers": [
+    "INTC"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "16df398e-f43c-373a-a3d3-f4afede22550",
+   "title": "QQQ's Quick Recoveries Hide One 16-Year Wait",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/qqqs-quick-recoveries-hide-one-111729944.html",
+   "time": "2026-12-04T11:17:29Z",
+   "tickers": [
+    "QQQ"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/E9724987B29806DE9952C0E09CD8A06CCAB76416C73F2344BE59E0142A17726D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F0fc60528043b265116c4d14896022d8b.jpg"
+  },
+  {
+   "id": "db6fb473-7c6f-3ba5-886c-dfe786ea5c89",
+   "title": "Tesla stock flashes a bullish signal investors haven't seen in over a year",
+   "publisher": "GuruFocus.com",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-bullish-signal-111601129.html",
+   "time": "2026-12-04T11:16:01Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "8ad2f939-1708-32a4-af02-44dadc2476da",
+   "title": "Palo Alto Up 31% In 6 Days. Too Late?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-31-6-days-111524954.html",
+   "time": "2026-12-04T11:15:24Z",
+   "tickers": [
+    "AAPL",
+    "GOOGL",
+    "NVDA",
+    "ORCL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/8544D9A7084BE1B5ABAF4BABB2439AE3348FC550FAE67956FFFC46468A324063/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F0beaa3634c8e7b98212b70c1da4b2d97.jpg"
+  },
+  {
+   "id": "8eb58cd8-19ba-31b3-9353-9d9eb426d435",
+   "title": "\u2018Water or power might be next\u2019: Doomsday preppers finalize plans as outages worsen \u2014 Generac CEO warns \u2018plan ahead\u2019",
+   "publisher": "Moneywise",
+   "link": "https://finance.yahoo.com/markets/articles/water-power-might-next-doomsday-111500701.html",
+   "time": "2026-12-04T11:15:00Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4A5A0B8F0770E1BAAEC2ACC2605AFEBCB3AFAD02CFB6183DECBAE412E26AD377/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_ecomm_711%2F5e9bb44bf28d73a94c472cf7dbb97953.jpg"
+  },
+  {
+   "id": "ee92b230-239d-36fd-81a5-7446c516e04c",
+   "title": "Morgan Stanley Adjusts Price Target on Tesla to $440 From $410",
+   "publisher": "MT Newswires",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-110752588.html",
+   "time": "2026-12-04T11:07:52Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "262d2040-2e4d-371b-9d83-9a424257d894",
+   "title": "Can Apple Turn $10,000 Into $11 Million Again?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-turn-10-000-11-110702524.html",
+   "time": "2026-12-04T11:07:02Z",
+   "tickers": [
+    "AAPL",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/16681B7371E96CC9EAF2C96D55FAC9E6743374DA73D8955A7C09A3EF4968B2F2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F9ac5f99fe721fa813c98bb244e913f36.jpg"
+  },
+  {
+   "id": "fe48517c-298e-3225-b255-78e0309f454a",
+   "title": "Nasdaq Futures Sink 2% Today After OpenAI Report. What It Costs a 66-Year-Old Retiree With $1 Million in QQQ, and Why All 20 of the Fund\u2019s Best Days Since 2000 Came Within Days of a Drop Like This",
+   "publisher": "24/7 Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-sink-2-today-110700178.html",
+   "time": "2026-12-04T11:07:00Z",
+   "tickers": [
+    "QQQ"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0A344481BF6A1B4C3653FB1A6681C6D84494265321D2138F5DB528DA2F645345/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F18f2bab77eb579158ff5c6bef9fa391c.jpg"
+  },
+  {
+   "id": "3eb4e09d-59f1-3b09-b4f1-f3209f4f8af8",
+   "title": "Buy Gold Now? What $1 Million In GLD Became",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/buy-gold-now-1-million-110457216.html",
+   "time": "2026-12-04T11:04:57Z",
+   "tickers": [
+    "SPY"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DA724ABDE4AAB537A0140BCD5F30D66F2F880CF5A889546F59A11B261B8DF084/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F0f23c72b7307cf6e599013c12bc05b02.jpg"
+  },
+  {
+   "id": "8e98c297-fcae-3b97-b1f6-5be34b16365c",
+   "title": "Why Salesforce Stock Looks Cheap After The Drop",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-stock-looks-cheap-110246804.html",
+   "time": "2026-12-04T11:02:46Z",
+   "tickers": [
+    "CRM"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/8A3406960445CACCCE362914D0F961013F6912317CE2BAB5F4C85E7C1BF9D79E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Fd1b20d83da82851caecb391399684fa2.jpg_up.jpg"
+  },
+  {
+   "id": "400c92f1-425f-3931-91f1-351b58d435bc",
+   "title": "Own Microsoft? Falls This Deep Usually End Within Months",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/own-microsoft-falls-deep-usually-110246932.html",
+   "time": "2026-12-04T11:02:46Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/626CC36730E228060235FB8E6390C3A3659BD5CEE938C595AAE06EFDC3574530/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F819c7c9a1e17ab2ee1c33e599bcc2465.jpg"
+  },
+  {
+   "id": "7b20e1b6-dcb1-30ca-9d3a-863d2ff50509",
+   "title": "Is The Stock Market Fall Over?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-fall-over-110040785.html",
+   "time": "2026-12-04T11:00:40Z",
+   "tickers": [
+    "NVDA",
+    "SPY"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/085EF2B2BBE2301AF49261B6BC811DC65DDD7AFA589F7DB322458603BD5A1E51/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F596daeb3b6f125225823741930ba5df4.jpg"
+  },
+  {
+   "id": "bf89e446-b1cb-3893-b9e6-676053c2ed69",
+   "title": "From Amazon's Early Days to Building Brands in America",
+   "publisher": "ACCESS Newswire",
+   "link": "https://finance.yahoo.com/small-business/articles/amazons-early-days-building-brands-110000577.html",
+   "time": "2026-12-04T11:00:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F92855EEA18A9FB9770F68E3A9EEAA83499D884139D699498FEA587EF69BDB50/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2F2a819440f0d650c43016a2d7afb0364b.png"
+  },
+  {
+   "id": "d2163eef-3c4e-3df9-ae1b-29db39c92c22",
+   "title": "Is Palantir Still a Millionaire-Maker Stock?",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-still-millionaire-maker-stock-105302858.html",
+   "time": "2026-12-04T10:53:02Z",
+   "tickers": [
+    "NVDA",
+    "PLTR"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/3A66DF80548E0205F3E89C96750D7410C7861AF2565F9D8840721D9004637459/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fdb1a827efd55132e4c5fee0a38fbb1a5.png"
+  },
+  {
+   "id": "2d83ee68-4abe-37c1-8d93-5a5ab403d5d3",
+   "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI\u2019s Revenue Stalled at $50 Billion",
+   "publisher": "24/7 Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-105300115.html",
+   "time": "2026-12-04T10:53:00Z",
+   "tickers": [
+    "AMD",
+    "AVGO",
+    "MSFT",
+    "NVDA",
+    "ORCL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A4F1A6805DEAFC8F9A465116067E10FAA057525CA45C8CCD28E838C7F5AC7086/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F002247c0ee6af7ca568b3002076d2944"
+  },
+  {
+   "id": "d7c2b675-7753-4d17-a77f-3165e0553e4e",
+   "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
+   "publisher": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html",
+   "time": "2026-12-04T10:52:28Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A962FC2D16B71A6BB4BD29DA87B281F738A51C5EE0C93A0B9C05E2806CCC42D4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2021-03%2F0f6a6390-86e7-11eb-bffb-88ba8f15a9cd"
+  },
+  {
+   "id": "582bc851-5657-392e-a09f-906135987329",
+   "title": "Stock Futures Slide As AI Fears Rattle Tech \u2014 NVDA, S, AMZN In Focus, While Jobs Data Looms",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
+   "time": "2026-12-04T10:49:30Z",
+   "tickers": [
+    "AMZN",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A878516EF7576BCD1FFBBABDDDF53F3C687A8650A77B60E9AE1465E3F1D0E7EC/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F2163259cfc8129547adbb82f899db9c9.jpg"
+  },
+  {
    "id": "263b0f37-b250-30f4-bd8e-8cb302cf47c2",
    "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
    "publisher": "Investing.com",
@@ -17,15 +367,15 @@
    "thumbnail": null
   },
   {
-   "id": "5f57383d-d872-3c97-b1dd-a5bcf9a1aa43",
-   "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html",
-   "time": "2026-12-04T10:38:23Z",
+   "id": "6d10d1c2-1d09-3ba9-b551-9afd132aa560",
+   "title": "This Week In Electric Vehicles - Battery Boom Fuels Global Material Demand Expansion",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-battery-boom-103922120.html",
+   "time": "2026-12-04T10:39:22Z",
    "tickers": [
-    "NVDA"
+    "TSLA"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/D5CF87F2F485006697EF1D2581186A7CAC0B0F848E8FCE97C0DA406A7A3FC247/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2Fdf29b6176d7553eecff0ac80582003e4.jpg_up.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7DFD2C4BF8CFE6EA80CB92B2CAFCE91F69EA690CB323D2031A97AE5FC132E3E2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff1bd86af8d23c0cf0576ac0995e70122.jpg"
   },
   {
    "id": "79bc4e17-c529-37b8-9655-94f91c297d7a",
@@ -41,26 +391,19 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2366514BDDB34ECDDE551C2D65559475435394553AAF5F4EB363A1BC6E895670/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F32bf8e36bfe0763594957b18b392e942.jpg_up.jpg"
   },
   {
-   "id": "58950524-898d-320a-89f7-6324f29de500",
-   "title": "Alibaba Stock Is Still Near a 52-Week Low. Here's Why I'd Buy Before the End of This Year.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-still-near-52-103502408.html",
-   "time": "2026-12-04T10:35:02Z",
+   "id": "4edec85d-a7d9-37e1-b2de-f6a955f50897",
+   "title": "Stocks to Watch: Nvidia, Sandisk, CoreWeave, Strategy",
+   "publisher": "The Wall Street Journal",
+   "link": "https://finance.yahoo.com/m/4edec85d-a7d9-37e1-b2de-f6a955f50897/stocks-to-watch%3A-nvidia%2C.html",
+   "time": "2026-12-04T10:35:49Z",
    "tickers": [
-    "NVDA"
+    "AMD",
+    "INTC",
+    "MU",
+    "NVDA",
+    "ORCL"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9327DBF4DC74253DBE863FF5336C386656B3B08E58DB71D7CD3003D025886154/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F6d4eedc412aaad724bf30fadbcec8a0e.jpg"
-  },
-  {
-   "id": "efed5da5-0a61-3c28-b0f3-42ca1bd67437",
-   "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html",
-   "time": "2026-12-04T10:29:51Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2CC7A97799477233DE14DFE0CB31826D685BA112F28C93A72E1A14DF0521B400/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F44892cb8220c12848179d7e5dcf9e584.jpg_up.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9BEF2D49067EBCCCD15F07FDCACDDE4AAD2DC1F9A5F3C8DDBC80D64ACF08433B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2F7da7d3e20d4cea5f27f5ec91fc810707.jpg_up.jpg"
   },
   {
    "id": "5a72c05e-d23f-4640-a9a8-d17433215f0f",
@@ -72,17 +415,6 @@
     "TSLA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/EB89ED81767E3CE7D962D4E9FEE93C8146CC6D79CB7A6940DFE0ACF5A09D2762/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F08cce520-9fde-4b23-a821-0894aad48e9b"
-  },
-  {
-   "id": "f4de41ce-1436-346c-8753-a20e178c5248",
-   "title": "1 Top Cryptocurrency to Buy Before January 2027",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/1-top-cryptocurrency-buy-january-102002192.html",
-   "time": "2026-12-04T10:20:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/D5B71363FBEF427B7570329A1E59EE3B5F32782C20972592FD7A113B51D27725/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fdc08d33be6b5acfd2708aa00f982d9e8.jpg"
   },
   {
    "id": "d83bc0f9-f7b6-39fb-a390-06884d83e340",
@@ -120,28 +452,6 @@
     "MU"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2357362DB740578C25E8402369B52CFB10B0F232B800DB83073DE9C885B26956/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fe061088a815fec539d6c5923e5314700.jpg"
-  },
-  {
-   "id": "459fbbf1-6738-3075-92a6-80d3857dfce9",
-   "title": "Tesla, SpaceX Yet to Reach Agreement on Potential Combination",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-yet-reach-agreement-101018889.html",
-   "time": "2026-12-04T10:10:18Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": null
-  },
-  {
-   "id": "3db9da96-5c26-342d-9d95-c61864a0ce74",
-   "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/were-30s-id-buy-1-101002196.html",
-   "time": "2026-12-04T10:10:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/EDAEB81FC5E7EF3E1F67EE5B7E70DE88D3DF77BAD9B637BD0B7E8C9BA6F0A5A5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fa86e8d0d031213a6f9c69a3a32208edd.jpg"
   },
   {
    "id": "40d5d254-d112-4cb3-aa68-d81f9eb6c55b",
@@ -191,31 +501,6 @@
    "thumbnail": null
   },
   {
-   "id": "ebb47e74-9200-3f5f-9f87-5f989b5bf35b",
-   "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC \u2018Extremely Good Engineered Scarcity\u2019",
-   "publisher": "Unchained",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/asked-buy-bitcoin-dip-elon-100050827.html",
-   "time": "2026-12-04T10:00:50Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C3C3A73F5CF63325A752098626D808B10D4F2A2539993DF6A8D604D53AEBD2D9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F8da09bc212561bee4ba62a5db86750b3.png"
-  },
-  {
-   "id": "c99a54d3-8e55-4abd-b81f-bcb3e523bfdd",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
-   "publisher": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
-   "time": "2026-12-04T10:00:32Z",
-   "tickers": [
-    "AMD",
-    "MSFT",
-    "MU",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2314240AF8271B800069B2C2AE05C476AE8C97034AFEAA3C72B25A5F08E58AA2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fce6abe1f-80c7-499d-aa85-c5da3234376e"
-  },
-  {
    "id": "849a20ca-e0b5-39f2-b0b2-3b68b7b1f4ee",
    "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
    "publisher": "MT Newswires",
@@ -227,15 +512,16 @@
    "thumbnail": null
   },
   {
-   "id": "4b4f1617-e39c-4564-9656-66d154ded499",
-   "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
-   "publisher": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
-   "time": "2026-12-04T09:44:14Z",
+   "id": "81512350-bcf5-36f6-a1ac-f2ef63356d6b",
+   "title": "Jensen Huang\u2019s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-grilling-congress-ai-094208155.html",
+   "time": "2026-12-04T09:42:08Z",
    "tickers": [
-    "TSLA"
+    "CRM",
+    "NVDA"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/CF5A0E4815491EFCC5B1040CAEB0284EEAB2EE5D29FB0A4F1AB836CA8D83767B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F51ee6e1f-855a-4606-a12d-6997b20d84f1"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/023D53FDFA1855CF65F86D055F83CDDD9C938C912C1838F9DFB6DFF838ABD567/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fc133121ea0cfc3982e5b323d39173cd3.jpg"
   },
   {
    "id": "54d00b01-74d5-3c30-b991-a8991d5e47c8",
@@ -373,17 +659,6 @@
    "thumbnail": null
   },
   {
-   "id": "05811c32-71cc-3b83-b2a9-1311af77434d",
-   "title": "Bytes Technology Group (LSE:BYIT) Stock Looks Discounted Despite Its 24% One Year Run",
-   "publisher": "Simply Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bytes-technology-group-lse-byit-061540565.html",
-   "time": "2026-12-04T06:15:40Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/8D3A8F54B3DB97746D99C57B9C684100476054420132FABE9E945185714D10FF/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff9563a7ba9d7550a7453b52641b98e31.jpg"
-  },
-  {
    "id": "fa069dff-8bb5-36ec-b225-bde16f543de2",
    "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
    "publisher": "Simply Wall St.",
@@ -393,17 +668,6 @@
     "AAPL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/96A3C6FF47D768996D205EA7CDD6DF4E359579AE582AD39245B352E27D7D1546/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe310d00bc0394cb83a4f9bd140ba5422.jpg"
-  },
-  {
-   "id": "16f5fa62-e7dd-3839-9b6f-054a59601c7e",
-   "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
-   "publisher": "Zacks",
-   "link": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html",
-   "time": "2026-12-04T06:14:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/20EAC3A5D730C1019FA016718EAC3076F532C3FD8D811DEE98803B35B22EE7CA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Faffdd39d2cfb5dfef2e1f5541ff50f90.jpg_up.jpg"
   },
   {
    "id": "da0a6fed-ccde-306b-ab97-aabd6903bd47",
@@ -469,30 +733,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/BF4CA13581DFB13CCBC21538F309438FAEBC8F7EC54C798CFE8C04F72FE5BA6F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fbce2830334618f1c2f40a4efa58f1696"
   },
   {
-   "id": "ced427dd-111a-3bbb-aa30-def177a1521f",
-   "title": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust",
-   "publisher": "Stocktwits",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-week-brings-nvidia-orbital-052320911.html",
-   "time": "2026-12-04T05:23:20Z",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C372D17B3A015B52A6775ED135EF6B44125FD9D638DC7DF8625EC47C9A7AAF5F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fcb9541249037e553ba8876bbbce76187.jpg"
-  },
-  {
-   "id": "b037e7b8-757e-3421-83c6-56e8e30e5eb6",
-   "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/1-projection-could-why-micron-052002118.html",
-   "time": "2026-12-04T05:20:02Z",
-   "tickers": [
-    "MU",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2812DD6175B2A3AB0DAC5A70B5BE1329FD98EAE763D2F354F19A1F96817331BA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F8f096e75b2f35ba108bca4ac1ef8b463.jpg"
-  },
-  {
    "id": "380c1ea3-d549-35b6-b07c-f0f06b878beb",
    "title": "3 AI Stocks With Revenue Growth Over 14%",
    "publisher": "Simply Wall St.",
@@ -534,22 +774,22 @@
    "tickers": [
     "AAPL",
     "AMZN",
-    "GOOGL",
     "MSFT",
     "ORCL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/C94E9E9039DCE4B7EDC1E389D941AFD93CA87BD68084D7FA392F654CBBA4FE05/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2F9b1c327987a08e7225872e0e6799db2a.jpg_up.jpg"
   },
   {
-   "id": "4ad2ce48-47de-3af3-879a-2cbb0fca5234",
-   "title": "SpaceX is at the center of Wall Street's wildest deal talk",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-center-wall-streets-wildest-043300812.html",
-   "time": "2026-12-04T04:33:00Z",
+   "id": "8a62e7bf-3593-3aab-8e98-a2da144bb6f4",
+   "title": "3 US Industrial Stocks Built for the AI Infrastructure Shift",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-us-industrial-stocks-built-043502532.html",
+   "time": "2026-12-04T04:35:02Z",
    "tickers": [
-    "TSLA"
+    "CRM",
+    "NVDA"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C68CDA62BE99F2461166F64D3B0416A6F4F8D59968B8C91818E32ADB6DEF66D5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F44d99a9dfccae32252544aeabee2ddde.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C9BAB375F2FE3CE316C06BFE82B87490F00700A5034678EB0B5369327701176F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fcd32ab31697fe6e7db94eae788c011fc.jpg"
   },
   {
    "id": "128b7be6-ad6b-3a30-8f3d-099cdb000571",
@@ -637,29 +877,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/23291B3AF5DD7100C66E6C44CEF16F02FE05C6FC2B48729DDEFB9A198E81459D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F2fcea16b3ae624a34a13182644465c52.jpg_up.jpg"
   },
   {
-   "id": "4a0c3c20-fb03-312f-b5ae-6b3fe5bc037a",
-   "title": "Jeff Bezos Says People Are \u2018Sleeping\u2019 On Amazon\u2019s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
-   "publisher": "Benzinga",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html",
-   "time": "2026-12-04T03:30:06Z",
-   "tickers": [
-    "AMZN",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/981B7284F65B703942D2A80630108F2A9F9533DEB8805756FE7B99E2A2A18B49/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F57205fb59d4c1f2b53f79cdd550cede6.jpg"
-  },
-  {
-   "id": "0f9ef36d-7660-31f4-ad4d-b4dad0dca13f",
-   "title": "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
-   "publisher": "PR Newswire",
-   "link": "https://finance.yahoo.com/technology/ai/articles/lumiq-launches-claimscone-360-built-033000007.html",
-   "time": "2026-12-04T03:30:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/616131573F281DADDF6CAF7F93C404DB4B5EC5C90DF4AB293F492D3C7BED57F9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F4742d500afa14a79545b67db1b15a2f3.jpg"
-  },
-  {
    "id": "01b07443-6b8b-3c8e-8ca6-02909b3fc306",
    "title": "US administration officials met with signers of AI accord on Thursday",
    "publisher": "Reuters",
@@ -671,19 +888,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/31A120F36DB3ADE2D127417A53E5288032DD70A6B42C33197CED2BDC7E3EB143/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F9b9f02cfd4f81fba60e77b75cfab83a9.jpg_up.jpg"
-  },
-  {
-   "id": "97187c8d-86da-3312-b604-22926320f551",
-   "title": "Crypto ETFs Crushed as AI Encryption Fears Hit Bitcoin",
-   "publisher": "etf.com",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-crushed-ai-encryption-025032009.html",
-   "time": "2026-12-04T02:50:32Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "MSFT"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/EE65FC3A6F1181DEA29AE79708516115CD1497712A7EE93AF5C6659B6C69E31D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Findexuniverse.com%2F588824d11fa1080335ab3bb7b16462ff.png"
   },
   {
    "id": "c163116c-7a07-33a5-bff3-2379aac8e27b",
@@ -709,19 +913,6 @@
     "META"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/CE6ADED7BC1AB9D68527F38B1293E5F461503D083AF84681EAC802C6ECA87970/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F1584c97a850ccd4481b49f5a303a9025.jpg"
-  },
-  {
-   "id": "8494e711-ae39-380a-8cbc-ed5b74759d3e",
-   "title": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-   "publisher": "Stocktwits",
-   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-silver-prices-rebound-amid-021614798.html",
-   "time": "2026-12-04T02:16:14Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "MSFT"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/B5324180E9273DDABB0DF7A87200B6E75F1D728FCA9CCF2A5013F506C7F412A0/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F3b8516f92f4375f0c4130e5b716c6ecb"
   },
   {
    "id": "91ae5101-13fb-3512-873f-678dd1c3cff2",
@@ -757,18 +948,15 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/D8807DC01D2D01958D9A6E275A70C5CB3A4019E6B69B5F26729C05C0593DC6E8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F4845dc56426f91a1650af93816d7d781.jpg"
   },
   {
-   "id": "9cce08bc-70f8-37d0-9eec-1cb154ac3c83",
-   "title": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nsa-just-issued-most-dire-020612907.html",
-   "time": "2026-12-04T02:06:12Z",
+   "id": "d997e070-7443-3793-aee4-307196669b1b",
+   "title": "Salesforce Just Dropped 11% After Earnings. Is It Time to Sell, or Load Up?",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-just-dropped-11-earnings-014259731.html",
+   "time": "2026-12-04T01:42:59Z",
    "tickers": [
-    "AAPL",
-    "AMZN",
-    "MSFT",
-    "ORCL"
+    "CRM"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/47DF3088BA7C36FC4AAD011D156C4D5D1E8B913860DA320F17A894EA39281FB8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7f9ba0bfd2c250ce8605b6eac93330d3.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/5DCA217103432F8181477E75C7A1B2E8FB2C4883F3114116E2437E4B5DAE99DA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F874ad3fa904582f9e4129b3149d4141f"
   },
   {
    "id": "46066605-1f83-3043-8b3b-5da74ec0cd51",
@@ -782,16 +970,15 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/560808F84775BB3B6D4CFC11F4771D3C7ABB36C58AA5E0CE0771270C4D67F694/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fd052e3346438a57b1e084dc3e6d05eac.jpg"
   },
   {
-   "id": "3cefa63c-3a84-3202-b22d-3731220218dc",
-   "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-   "publisher": "Reuters",
-   "link": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-   "time": "2026-12-04T01:16:15Z",
+   "id": "8994e545-6bbf-3c53-9d9c-e9cc35a2699e",
+   "title": "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?",
+   "publisher": "Zacks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-slides-q3-235900262.html",
+   "time": "2026-12-03T23:59:00Z",
    "tickers": [
-    "AAPL",
-    "ORCL"
+    "CRM"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DAD3C26EA57C293379DC64AC492548379E604BD8B51E0DBC1877028030317487/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe5ec9bfc11b09ae96bab2d062256d808.jpg_up.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4D58EC76A092490D8BE7AA7918023DD233E8DEEA46AF78ABB2DC3D2E33704AE2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Ff54fcfd422290dde2dfa687922e6b6e5.jpg_up.jpg"
   },
   {
    "id": "5a9ae00a-dc65-39a6-95bc-659dac4f3174",
@@ -805,16 +992,15 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/C86BFBE8B771CB8B2ACF5B7B96A003FEE8344E416183897789828C6A654C3711/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F94368ee084618cfadaf14205a271e7ca.jpg"
   },
   {
-   "id": "2ed0128c-aa17-32d4-8633-0b0234c83637",
-   "title": "Elon Musk\u2019s Tesla chip cut sends major signal on Micron stock",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-chip-cut-231700071.html",
-   "time": "2026-12-03T23:17:00Z",
+   "id": "943fc36d-aab4-3cf7-997c-ddca1ed5afa5",
+   "title": "Why Salesforce Stock Fell Today",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-stock-fell-today-232502605.html",
+   "time": "2026-12-03T23:25:02Z",
    "tickers": [
-    "MU",
-    "TSLA"
+    "CRM"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/72667611C54B00DF2D3E609D72306FF501A20FA506068892EF9B37B191864C57/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F68d7c6d066409a1020fa05f75845ac32.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C3C3820758BF40022B9B8EE2F60F241020A99B9D2DD2F7DEB93B7783B0405F60/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7e82d5e84128bf6e52b09da2d82035ed.png"
   },
   {
    "id": "697e27b9-9813-33d6-9d5d-a486c3105ca0",
@@ -844,17 +1030,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/48381792F11AF898DD965C1F14B733DA96C2890CBD18E6802F66EAA0E957AA94/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F0a23a5ec07523a337a5deaf5ac2ef45d.jpg_up.jpg"
   },
   {
-   "id": "6c5955dc-b315-3ab1-b0fc-193d8f7fde72",
-   "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
-   "publisher": "Insider Monkey",
-   "link": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html",
-   "time": "2026-12-03T23:08:22Z",
-   "tickers": [
-    "MU"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F0D4BD00133C866978F4EF1B35BD6F87ABE27A7CF817264A6D7588A44953945F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fc2c07d29dd5f33604c6d09b563d78d57.jpg"
-  },
-  {
    "id": "0747688e-49db-35c6-8e6d-ef09c79e0ce7",
    "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
    "publisher": "TIKR",
@@ -867,17 +1042,6 @@
     "NOW"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/9467786BA3DBA6BA28281381D4FCFC057F29E88D0578B1340F86F9DD65EEEC81/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F03199a84b2adcf5f3b8f2708fb89d936"
-  },
-  {
-   "id": "330a8425-ffd2-3c81-a557-2e304bedd1ac",
-   "title": "AI Threatens to Swallow the Crypto Trade",
-   "publisher": "The Wall Street Journal",
-   "link": "https://finance.yahoo.com/m/330a8425-ffd2-3c81-a557-2e304bedd1ac/ai-threatens-to-swallow-the.html",
-   "time": "2026-12-03T22:45:43Z",
-   "tickers": [
-    "AMD"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/E198484BDC24F7282964267CBA252A1A6734D1DEA9F0E18D1902F6710676343D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2F7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg"
   },
   {
    "id": "f0d05f4d-995c-32f0-b7c6-e4f564346c1e",
@@ -925,31 +1089,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/01637C0CC83052DD11FA026423C8DC5361C5AC5459D49CCB3EC23F47FD65D38C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F43ef39adaa15b6235cdf06c81bbbe758.jpg"
   },
   {
-   "id": "9ca47b7e-3e35-3249-9992-bedb38ef1cb2",
-   "title": "U.S. Stocks Mixed After Nvidia CEO\u2019s Senate Testimony",
-   "publisher": "The Wall Street Journal",
-   "link": "https://finance.yahoo.com/m/9ca47b7e-3e35-3249-9992-bedb38ef1cb2/u.s.-stocks-mixed-after.html",
-   "time": "2026-12-03T21:54:00Z",
-   "tickers": [
-    "AMD",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/5108BABBEFCCE86DEB40AB1E762B261522FA70AEEB442AA54788E585A06DC08A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2F7eaba3fd9dd64e617b62aec1e3c4274e.jpg_up.jpg"
-  },
-  {
-   "id": "ff5a79e3-4a4a-3fb7-b2f4-6a2d93d21dda",
-   "title": "Jensen Huang\u2019s Senate Hearing Shows Nvidia\u2019s Woes Are Far From Over",
-   "publisher": "Barrons.com",
-   "link": "https://finance.yahoo.com/m/ff5a79e3-4a4a-3fb7-b2f4-6a2d93d21dda/jensen-huang%E2%80%99s-senate-hearing.html",
-   "time": "2026-12-03T21:49:00Z",
-   "tickers": [
-    "AMD",
-    "AVGO",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9E00C6DED0FF9D63712C1E7C4FF334FE9BFEE962373EE254EB8D85795C627A2A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F34583645bded45cf68fab6723551736f.jpg_up.jpg"
-  },
-  {
    "id": "fe9debfe-3004-3e2b-b76c-84f4cf2068b2",
    "title": "ServiceNow (NOW) Stock Dips While Market Gains: Key Facts",
    "publisher": "Zacks",
@@ -959,19 +1098,6 @@
     "NOW"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/10E13939B925B7B07455EB60D0A0D2AFECDB279BFFB6859B1C8C59123F53B65E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Face7df31c7fcb10255abe7c990ea373a.jpg_up.jpg"
-  },
-  {
-   "id": "152d2241-4d33-3fef-ad7a-78740759747a",
-   "title": "Broadcom\u2019s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
-   "publisher": "TipRanks",
-   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
-   "time": "2026-12-03T21:42:00Z",
-   "tickers": [
-    "AMD",
-    "AVGO",
-    "META"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A96966F64BF8CC8DBCDE47196AEBE651110086ACBF3B82DFD98376D09ACC1F58/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2F5fa4a18ea621db46f99da0504262a3f7.png_up.jpg"
   },
   {
    "id": "4290f47f-bbe1-3806-b242-2d86cbdd474c",
@@ -1149,17 +1275,6 @@
    "thumbnail": null
   },
   {
-   "id": "e349784e-c453-35dd-80c6-a039571c9eb6",
-   "title": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/c3-ai-stock-plunges-19-183829654.html",
-   "time": "2026-12-03T18:38:29Z",
-   "tickers": [
-    "PLTR"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/FA8607754B5D4FCE0AEA45D188B853C51ACD6D8247614041681330918B8D2207/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fd3cc413f16b856b681eaaf95077c948b.jpg"
-  },
-  {
    "id": "89ca6380-a394-32e1-b344-6eaeb83f938e",
    "title": "Adobe Needs to Show Product Adoption Can Drive Revenue Acceleration, Oppenheimer Says",
    "publisher": "MT Newswires",
@@ -1219,32 +1334,6 @@
     "QQQ"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/44DC90669D73CB5B12380ACB29C68CC8091DADB398CB07041890F5613AE219E6/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fe6c8d9024df18e2827d553ab716cec39.jpg"
-  },
-  {
-   "id": "6efc5a64-ea9a-3026-bcc6-fcbb2be73461",
-   "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ondas-gains-5-unveils-palantir-175102889.html",
-   "time": "2026-12-03T17:51:02Z",
-   "tickers": [
-    "PLTR"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/392A52CF19DDB8D2983ABE4676CB8DDDC63B234D8EFC3C072DA8E9FCCDDA3CBB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fa9fe22a93864496b884bf5cf4e98e869.jpg"
-  },
-  {
-   "id": "ec31fbda-bafe-4e63-8c83-2721d393b892",
-   "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
-   "publisher": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
-   "time": "2026-12-03T17:04:49Z",
-   "tickers": [
-    "AMD",
-    "AVGO",
-    "INTC",
-    "MU",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/35ACAC18E49971755B1E741232BC9DD69C5F7C8C6F2EA243B576FE03033F96E9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1fbf5b95-31fc-4d64-a5de-f83443476071"
   },
   {
    "id": "f5ade679-290b-36d4-8cfc-3501af25c41d",
@@ -1400,18 +1489,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/4CA6238F9237628469719AC32E125614A82000992801F2358E48218E38881C74/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F008e1f10e447293e42cb8bb345910f31.jpg_up.jpg"
   },
   {
-   "id": "bcf5a6b1-d877-3224-ae47-5f204d7a0476",
-   "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-150135750.html",
-   "time": "2026-12-03T15:01:35Z",
-   "tickers": [
-    "NVDA",
-    "SPY"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F87967F2254B657946DF143505D6EA32FBA4D436B095C1EDFFFE720442533994/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F7f7c1838403d31509fb589fa0e926f9a"
-  },
-  {
    "id": "0264c106-2f7b-3b28-ad1d-6e16dd188aee",
    "title": "Salesforce Sinks 10% on Soft Fourth-Quarter Guidance: Analyst Calls It \u201cA Good House in a Bad Neighborhood\u201d",
    "publisher": "TIKR",
@@ -1422,17 +1499,6 @@
     "CRM"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/E68367FEA16984A1AE7E18A8F8D1C51B407DFF0258D11D02BDF0149CC69D30F9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Faaad83e643b73aa3d8fc7708ec2f2f26"
-  },
-  {
-   "id": "1679f518-159c-3186-8c4e-91218708f272",
-   "title": "Are Bonds The Real Fed Hike Risk For 60/40?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bonds-real-fed-hike-risk-144344562.html",
-   "time": "2026-12-03T14:43:44Z",
-   "tickers": [
-    "SPY"
-   ],
-   "thumbnail": null
   },
   {
    "id": "0222a7e7-08f7-3a68-aaf4-2ec26a22e036",
@@ -1446,20 +1512,6 @@
     "QCOM"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/DF3405CF1BEA9B121D18E4662CAF5AB04A3CD8B93C88B92D7E7F0F5BDFA07258/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7bcadcccf5b3e5ff8b641ab9e79571d0.jpg"
-  },
-  {
-   "id": "3bfa23a2-a8b6-3069-9d47-e458b97ae467",
-   "title": "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/qqq-isn-t-nasdaq-actually-143107831.html",
-   "time": "2026-12-03T14:31:07Z",
-   "tickers": [
-    "AAPL",
-    "NVDA",
-    "QQQ",
-    "SPY"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6B92819CE247F40FC70A599B2F2898943B86D76819DBCB5BDF6E96A79C93EBCA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F50236dcc243100b96f33995bf0fbfa83.jpg"
   },
   {
    "id": "514d4ae9-ca8c-30ed-9fad-13304522a2ed",
@@ -1484,18 +1536,6 @@
     "META",
     "MSFT",
     "XLK"
-   ],
-   "thumbnail": null
-  },
-  {
-   "id": "60f66397-36cb-39b7-8b39-f10e7fae66ce",
-   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html",
-   "time": "2026-12-03T14:04:53Z",
-   "tickers": [
-    "QQQ",
-    "SPY"
    ],
    "thumbnail": null
   },
@@ -1558,17 +1598,6 @@
     "NFLX"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/676E94B9A66955EEFB18AA9B2EB20919260B428B295B98FFAF05903D22ECB67E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F89836a020dea18198b9a6ea3ff71325d"
-  },
-  {
-   "id": "5e2c1cfc-836f-3a70-8358-74f1dfd63c74",
-   "title": "RBC Lowers Price Target on Adobe to $280 From $315, Keeps Outperform Rating",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/rbc-lowers-price-target-adobe-112945764.html",
-   "time": "2026-12-03T11:29:45Z",
-   "tickers": [
-    "ADBE"
-   ],
-   "thumbnail": null
   },
   {
    "id": "05e08b0c-fd2c-3cea-9165-cc97c7f63038",
