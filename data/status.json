@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-12-03T22:15:12Z",
-  "latest_date": "2026-12-03",
-  "previous_date": "2026-12-02",
+  "run_time": "2026-12-04T10:50:03Z",
+  "latest_date": "2026-12-04",
+  "previous_date": "2026-12-03",
   "first_run_date": "2026-11-29",
-  "days_with_success": 5,
+  "days_with_success": 6,
   "items": 25,
   "new_today": [],
   "gone_today": [],
