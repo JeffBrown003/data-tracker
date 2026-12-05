@@ -2,6 +2,51 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "824712f2-d204-3ce3-9c62-38e5be6c4d2d",
+   "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-buy-openai-reportedly-040102581.html",
+   "time": "2026-12-05T04:01:02Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9AC4BEF36A872310C96B8CB68BBE18CE45BEAAFBEBDA9CEB183178E370C5BF8F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd047372d79d63f6fa02807c34152d09d.jpg"
+  },
+  {
+   "id": "7f77cdd0-bd4f-3096-9d79-2a60af864d88",
+   "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks \u2014 But Loads Up On This Biotech Company Working On CRISPR Tech",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-led-ark-invest-035912848.html",
+   "time": "2026-12-05T03:59:12Z",
+   "tickers": [
+    "AMZN",
+    "PLTR"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DBAE9247D928BF3F77BE17C04723D13521ACCFAC3A5AF5829D67668CBBC42408/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F8bd5d79a9c1203ee7e64d92cc496986e"
+  },
+  {
+   "id": "a4da323a-4c05-31db-ad83-ffb24ac915f7",
+   "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html",
+   "time": "2026-12-05T03:14:35Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/86FEA36B2D70C23388218773B856CAE9AD63DC8ADFB4D4EFA42BABE0C6CC6D3C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F0f9606c11fab5873fe681760ed38df34.jpg"
+  },
+  {
+   "id": "2a4af5f2-5e3e-3b8f-a403-909c0670157a",
+   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+   "publisher": "Investor's Business Daily",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html",
+   "time": "2026-12-05T02:58:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/692D3844BCE53D5C0A170C6A5BA70100F5CFC488C6884099928B8BEF544A9210/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F5337bcdd0fdaacd8ecab5ebc130a43bb.jpg_up.jpg"
+  },
+  {
    "id": "404dee68-7d0d-3532-9d1e-0a05469d79ab",
    "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
    "publisher": "TheStreet",
@@ -14,17 +59,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/596F662C55A074C335EDC6307CB536E0D7EEE360C566C1A19D0EE9E2F716C90C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fd4af5c64f7241d01849b8e4514c7eda8.jpg"
   },
   {
-   "id": "2a4af5f2-5e3e-3b8f-a403-909c0670157a",
-   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html",
-   "time": "2026-12-05T02:27:47Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/692D3844BCE53D5C0A170C6A5BA70100F5CFC488C6884099928B8BEF544A9210/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F5337bcdd0fdaacd8ecab5ebc130a43bb.jpg_up.jpg"
-  },
-  {
    "id": "79527406-43e4-38e6-9e51-093f2e761ba3",
    "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
    "publisher": "The Wall Street Journal",
@@ -33,7 +67,7 @@
    "tickers": [
     "NVDA"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/AA39DBA5D56D0895FA7FB35117663167D4019EA8622203660ED7E282D76F8309/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2F6aef749b2580ed0eae68e7593d113ee8.jpg_up.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/B7CA8BA8D183C640F74C59C4B624171AE628BE08992C84966D4E0A508F415B56/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2Fd667e0cb87e4cf8bb476b222873c5e59.jpg_up.jpg"
   },
   {
    "id": "1fc9e7e2-710b-3e7b-9698-bafa2c6be4fe",
@@ -111,17 +145,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/386AFFF4EE5CA69DD396BA52F9FAB7A903019663B9E4224375BD6AD18E845069/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F0e6ac281d4cd8d1134c657e60c2b9eaf.jpg"
-  },
-  {
-   "id": "5a3a93ae-e9f3-3856-9541-c043f93aa4b2",
-   "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-   "publisher": "CBS News",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-delays-sec-quarterly-report-013431954.html",
-   "time": "2026-12-05T01:34:31Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0ED0B6B66D204AA0DABE87664E7DA94B30A9E0F5625AA960DD3080826AC96A8F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2F15fed0736ce7e29afc7dd580cf3405a8.jpg"
   },
   {
    "id": "1d69e740-b8cb-3b2c-bb27-bc2ae92d65cc",
@@ -594,6 +617,17 @@
     "TSLA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/5CD04383496563DF29EC1508F7EE009D359E33B62B237E2ED79EA4934C762C78/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F586bfcf887370bc891d83149d135602a.jpg"
+  },
+  {
+   "id": "ff8db74f-d24d-362c-b4e9-99051aa08cb7",
+   "title": "How to Play AMZN Stock as Amazon Rolls Out Project C2",
+   "publisher": "Barchart",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/play-amzn-stock-amazon-rolls-215519823.html",
+   "time": "2026-12-04T21:55:19Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/448F56DCBAB09E575C416464044D348E1D4FE135F05887C49358E95B72626E58/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2F53921926b0ea4c196011ac50e860a881.jpg"
   },
   {
    "id": "b31cd187-503b-3094-ba86-f22fdd487475",
@@ -1183,18 +1217,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/3763E92FA202270D91A3788983F321BF8197DF3954763606CE888B3A32E5CF57/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fee099569b84a7f8d7292fd3902840ad4.jpg"
   },
   {
-   "id": "a9a7cde9-3d82-3521-9a99-346fbab56bce",
-   "title": "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-1-7-million-paid-173539966.html",
-   "time": "2026-12-04T17:35:39Z",
-   "tickers": [
-    "QCOM",
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9303F23F588915DF57AE4709EB9A5F0EBD36D0B9EC63807C6FDF78BD0B5A161C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F1eeda05a60ca9142d376b5dd73bc422c"
-  },
-  {
    "id": "99cfa800-9321-3171-bbe6-57cf63fbd21e",
    "title": "10 large-cap stocks poised to rebound after tax-loss selling",
    "publisher": "Investing.com",
@@ -1263,19 +1285,6 @@
     "ADBE"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/BA3A70B6A2BE755C1BC9A6762FA54A84A35D3C1F6128517E2A4B77EDBB6F2DA5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F0c13229c146404a19f2947c78d13a2e1.jpg_up.jpg"
-  },
-  {
-   "id": "4f1951fe-7747-3bae-b58d-d5f5e324457f",
-   "title": "Microsoft Raised Its Dividend Nearly 8%. These 3 Tech Stocks Keep Paying More",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-raised-dividend-nearly-8-161734791.html",
-   "time": "2026-12-04T16:17:34Z",
-   "tickers": [
-    "AAPL",
-    "MSFT",
-    "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7967CDF9DFC1D201A3DF0B8C8F9A2A3FD70746271ADA8A1679F22BDD18BC8B4D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fd041577f96bbb3ccf0994c4d50f2811f.jpg"
   },
   {
    "id": "13cad8a3-173e-373d-8745-8375947ca96f",
@@ -1359,17 +1368,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/9EC68B23600477FD51394500649C5483B7A1B0D8051F044F4865C655F6DD1495/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F8442d24e11d454aa89061259a9714d43.jpg_up.jpg"
   },
   {
-   "id": "05fdddc5-92b5-370d-bfa1-7bca628b2829",
-   "title": "Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report?",
-   "publisher": "Zacks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-qualcomm-qcom-7-8-153011801.html",
-   "time": "2026-12-04T15:30:11Z",
-   "tickers": [
-    "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/65217B9C75C0A0324327F85420C363CB7FC4BAC21DB91FE20C46E04C9258AA65/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fac90b3d74679f6d01a122aa033d8a9a4.jpg_up.jpg"
-  },
-  {
    "id": "aa64b9f1-e2fa-392e-9411-199db7e83350",
    "title": "Netflix Stock Is Down 45%. Is It Time to Press Play?",
    "publisher": "Motley Fool",
@@ -1379,30 +1377,6 @@
     "NFLX"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/67156A2BA1D2381CC848F4746500E8F95311CACB974C5096646C3003DE5468A6/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fb5604431d2a9e69191515828da591bf6.jpg"
-  },
-  {
-   "id": "a0f6bb27-2ea1-3d62-b47f-099558ff5ac7",
-   "title": "Can Intel's Latest GPU Portfolio Expansion Boost Its Competitive Edge?",
-   "publisher": "Zacks",
-   "link": "https://finance.yahoo.com/technology/articles/intels-latest-gpu-portfolio-expansion-152400415.html",
-   "time": "2026-12-04T15:24:00Z",
-   "tickers": [
-    "AMD",
-    "INTC",
-    "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/01FB7E9B74909CB04E2827D7F82CA66BDD51B3CE01E9DC302B97902DE26FB184/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Ffbf2b6303b3e14c818fc711f8e83ba7a.jpg_up.jpg"
-  },
-  {
-   "id": "6ef0323c-d84f-3de8-be31-163be584d0f2",
-   "title": "Can Qualcomm Stock Jump 40% From Here?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-jump-40-152204954.html",
-   "time": "2026-12-04T15:22:04Z",
-   "tickers": [
-    "QCOM"
-   ],
-   "thumbnail": null
   },
   {
    "id": "77e8ff80-8919-3845-a517-d443bc156f91",
@@ -1447,30 +1421,6 @@
     "ADBE"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/5F08C7378FB4CF75FCFB3825C6AA76FDB1F90C1812DD041E15EC4F0D0535B925/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fa31d6193e4070e6d02ee17db7b69fcf3"
-  },
-  {
-   "id": "69918405-4a8f-3dce-9104-81ea68e4f51c",
-   "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html",
-   "time": "2026-12-04T15:03:00Z",
-   "tickers": [
-    "MSFT",
-    "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/BB9B58157D9D52FE5136EB09C714B2275F8906CDA5F9FF04CECC4362D75E9038/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg"
-  },
-  {
-   "id": "2bd1fbfe-35d0-3764-9989-906ed2557bb4",
-   "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
-   "publisher": "Zacks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html",
-   "time": "2026-12-04T15:03:00Z",
-   "tickers": [
-    "AVGO",
-    "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C3A5A8887ED932AF3F8BB3249460C0E19FA1009B9195304D3AD6ECEDD846A0B0/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fddf3924b1ec6dc1f7af2495f083fa70e.jpg_up.jpg"
   },
   {
    "id": "d45bb4d9-6f15-34e2-bc0e-ac04ed13a3cf",
@@ -1534,17 +1484,6 @@
     "PLTR"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/AE7BF992026A4D0D11CF67F3220B692A373A2F9AF082691E8943F87D8721016B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F17a4db66bb13bdabcbf848550a6ea15a.jpg_up.jpg"
-  },
-  {
-   "id": "3129f0b0-d099-3ad6-8581-ca3256078b3b",
-   "title": "Management Raised The Bar For Palantir Stock; Does The Chart Agree?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/management-raised-bar-palantir-stock-132145539.html",
-   "time": "2026-12-04T13:21:45Z",
-   "tickers": [
-    "PLTR"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/E071AD861B989BDCE42A0227DD52FA417A5A723C375CE4503EE9BB80636B9ADF/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F023b1e4ae3d76e9ee7db8b3cc10f6629.jpg"
   },
   {
    "id": "443f3438-1efe-3d26-acca-0be3b784fc8d",
