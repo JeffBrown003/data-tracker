@@ -20,3 +20,4 @@
 {"run_time": "2026-12-05T21:52:22Z", "date": "2026-12-05", "sources": {"yahoo": {"ok": true, "count": 25}, "nasdaq": {"ok": true, "count": 25}, "yahoo_news": {"ok": true, "count": 25}}}
 {"run_time": "2026-12-06T02:44:34Z", "date": "2026-12-06", "sources": {"yahoo": {"ok": true, "count": 25}, "nasdaq": {"ok": true, "count": 25}, "yahoo_news": {"ok": true, "count": 25}}}
 {"run_time": "2026-12-06T04:10:29Z", "date": "2026-12-06", "sources": {"yahoo": {"ok": true, "count": 25}, "nasdaq": {"ok": false, "count": 0, "error": "RuntimeError: every Nasdaq request failed"}, "yahoo_news": {"ok": true, "count": 25}}}
+{"run_time": "2026-12-06T21:48:25Z", "date": "2026-12-06", "sources": {"yahoo": {"ok": true, "count": 25}, "nasdaq": {"ok": true, "count": 25}, "yahoo_news": {"ok": true, "count": 25}}}
