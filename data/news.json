@@ -3,14 +3,103 @@
  "items": [
   {
    "id": "db885002-ca0c-3dfc-8375-11669dd74397",
-   "title": "Asian stocks mostly rise after two-day drop but AI worries linger",
+   "title": "Stocks mostly rise after two-day drop but AI worries linger",
    "publisher": "AFP",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
-   "time": "2026-12-08T07:12:24Z",
+   "time": "2026-12-08T08:23:36Z",
    "tickers": [
     "NVDA"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/1A0F8804CDB8F864D807665C6407D4AAF89235D92AB601F6749E94E99BAE1998/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2Fad882c960d4768c0dcedb702f7e3d1cf.jpg_up.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6D657A62C0B6A962F7CA540BECF2BFA6AB0C9990A33599B9062EC39F9E542397/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F33b06bd01b974c5909adcd860655d00a.jpg_up.jpg"
+  },
+  {
+   "id": "2dd7eb4f-5b4e-3904-8718-8fdaf089d3ff",
+   "title": "RBI urges safeguards as AI reshapes financial services",
+   "publisher": "Retail Banker International",
+   "link": "https://finance.yahoo.com/news/rbi-urges-safeguards-ai-reshapes-082122967.html",
+   "time": "2026-12-08T08:21:22Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/103B4A814233EF805F7649C44514565B40158C50309F96374769585EF307CE00/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fretail_banker_international_407%2F28709a0c300c0601c2a6fc1a1fc835d8.jpg"
+  },
+  {
+   "id": "1ff617a2-7d13-3368-b520-2fbd71b81de8",
+   "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit \u2014 But Will The Stock Shake Off AI Industry Weakness?",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-q4-preview-analysts-expect-081223688.html",
+   "time": "2026-12-08T08:12:23Z",
+   "tickers": [
+    "AVGO",
+    "GOOGL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/B1E01F7F07EA370016A2BFF26B0D873126D8AC5090F9C53A6E378E98E2D3C499/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Ffa28f1db62032ca63e3c64a5071835ca"
+  },
+  {
+   "id": "16e37916-a568-3bbc-9fc7-251835b229d3",
+   "title": "RayNeo Completes Series C Funding, Surpasses One Million Smart Glasses Shipped Worldwide",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/technology/ai/articles/rayneo-completes-series-c-funding-080000955.html",
+   "time": "2026-12-08T08:00:00Z",
+   "tickers": [
+    "META"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/80C88A84D849632D5208849D8892B9FDD1A3312406CC8447046EF0BAE06FF714/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F3a337016a738e8dcd519c305c093a34f.jpg"
+  },
+  {
+   "id": "1c920a8e-9524-391c-874c-28e10718d8a5",
+   "title": "Taiwan weighs tighter export controls on advanced chips",
+   "publisher": "IntelliNews",
+   "link": "https://finance.yahoo.com/technology/ai/articles/taiwan-weighs-tighter-export-controls-073618309.html",
+   "time": "2026-12-08T07:36:18Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "c8dd690c-7514-397c-8c5a-55ad03077382",
+   "title": "China Controls About 90% of Rare-Earth Magnets. 2 American Stocks Trying to Break That Grip Have Been Cut in Half or Worse.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/china-controls-90-rare-earth-073604474.html",
+   "time": "2026-12-08T07:36:04Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A365C6A2A78E2569FC113655B3AB72481D72BBFD634018DE9908601D9F061649/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ff9528fbb198fa719da9c68cc9740d231.jpg"
+  },
+  {
+   "id": "eb3791cd-e711-32fa-a7c3-3826dd9bda27",
+   "title": "Reflexivity Raises $52 Million Series C Led by LSEG",
+   "publisher": "GlobeNewswire",
+   "link": "https://finance.yahoo.com/technology/ai/articles/reflexivity-raises-52-million-series-073000167.html",
+   "time": "2026-12-08T07:30:00Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2677606137D5FAD03CB01C168502AD0B228BA0C88BD6CEAA2C49CC86D8B9807A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F2b048e1a11c05efb8e5653895ce6692b.png_up.jpg"
+  },
+  {
+   "id": "7cefbb3d-982f-382d-b94b-698967a87297",
+   "title": "The Zacks Analyst Blog Highlights SpaceX, Salesforce, Eaton and Koil Energy",
+   "publisher": "Zacks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-spacex-070700359.html",
+   "time": "2026-12-08T07:07:00Z",
+   "tickers": [
+    "CRM"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2F210EDFE3A1AE19FDFEF232548AF7C1B3ABE63C70AB00DD7689903F64E525C9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa93223749b9366fe082c80e40b692962.jpg_up.jpg"
+  },
+  {
+   "id": "6ef8d3b3-c4e7-3f39-b009-98908e6f0c41",
+   "title": "CelcomDigi brings AWS Quick to its 20 million customers, with applications for both consumers and businesses",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/technology/ai/articles/celcomdigi-brings-aws-quick-20-070000801.html",
+   "time": "2026-12-08T07:00:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/22E2FE53208C3D0560226226208020EA4434DE6F17B81E88E1D73D949B6AEF73/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F66ed920edc00b1b47ed53d58a890572a.jpg"
   },
   {
    "id": "5c5cbfc5-d500-370a-9975-d008b98658d2",
@@ -159,17 +248,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/9EBD56C523C11883EBCADB07B9FA2F0C1A9BDB00DF1ED0B1F1572A4D7BFE0FDA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fee3754862b7bd4c680e1fe0440ef2d49.png"
   },
   {
-   "id": "89d91353-1c4c-34f4-802e-433fcdc98823",
-   "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
-   "publisher": "Stocktwits",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html",
-   "time": "2026-12-08T05:26:03Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/94CB51D2E9A9D2C1D70DE874B3B6ED3DBF21409ACAAFC994EC67483EE8C28814/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F4f21fea11d4eb167b9f15924c55f25fa.jpg"
-  },
-  {
    "id": "23caebf6-4eef-3410-b36d-fe867ffb9ace",
    "title": "3 Undervalued Stocks To Watch In December 2026",
    "publisher": "Simply Wall St.",
@@ -179,17 +257,6 @@
     "NFLX"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/324F83AE397E7B7060C2E62865273B1F7F2346C95BDC44F72DD31F159AF2AD7F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F4250591356f60b2aab07fe4c1e6f57b5.jpg"
-  },
-  {
-   "id": "6d26efec-21c5-3093-aea6-83ee118d3670",
-   "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
-   "publisher": "Associated Press",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
-   "time": "2026-12-08T05:10:09Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/91A8C45B7105DD6D3494F12E8880B315D3411AC5BEACF4D599B6B5E5A6685B8C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fe66330cd2aca9006a79c623e309c1d16.jpg"
   },
   {
    "id": "00ef0ae9-db4f-3180-bcfd-5846af0d9fb0",
@@ -769,30 +836,6 @@
     "QCOM"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/3D92A064803DC3762C4CB0B67718A4ED9D1EBC9DDE20FEF94B79D339339C7581/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F6a1fa9b6b644615622b412a26ba7f34d.jpg"
-  },
-  {
-   "id": "ec0238db-6c07-3d74-9894-13692508a066",
-   "title": "Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/amazons-profit-got-anthropic-boost-214624326.html",
-   "time": "2026-12-07T21:46:24Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "thumbnail": null
-  },
-  {
-   "id": "090cd144-8c47-3db5-9ba5-d9ee03843c8f",
-   "title": "Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html",
-   "time": "2026-12-07T21:44:08Z",
-   "tickers": [
-    "META",
-    "NVDA",
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7C574601DE504D84061E8E0FFBB68173B557117894D78F4AB384F0357284DE57/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F0c624220542cc75df71258d81ee8671b.jpg_up.jpg"
   },
   {
    "id": "4a1cadff-e15d-33ec-9d1f-c316b2c8906e",
@@ -1687,17 +1730,6 @@
     "PLTR"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2315F75EE1805B650E01CD7F1E5148084A8F065AC13C9F828BB3CFA25EE77853/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F9feba0adf57639c52d35fd3aff5111fb"
-  },
-  {
-   "id": "765b15d8-a958-3c0f-888f-994cc40dde80",
-   "title": "Down 15.6% in 4 Weeks, Here's Why You Should You Buy the Dip in Salesforce (CRM)",
-   "publisher": "Zacks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/down-15-6-4-weeks-133502160.html",
-   "time": "2026-12-07T13:35:02Z",
-   "tickers": [
-    "CRM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/52AAD12CFDF1317C239E02E37AF4892A3ABF8E59507EF584B5D5B59773F28695/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F7853de8d69faeccb7d1ad6ebba40b8a2.jpg_up.jpg"
   },
   {
    "id": "834eea5f-d5d9-3a41-9d99-cc4b557aac2b",
