@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-15T11:24:05Z",
+  "run_time": "2026-12-15T15:43:26Z",
   "latest_date": "2026-12-15",
   "previous_date": "2026-12-14",
   "first_run_date": "2026-11-29",
@@ -19,7 +19,7 @@
     {
       "name": "nasdaq",
       "ok": true,
-      "count": 25,
+      "count": 24,
       "format": "json",
       "kind": "quotes",
       "used_for": 0
