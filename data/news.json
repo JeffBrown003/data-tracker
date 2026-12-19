@@ -2,6 +2,120 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "e05f918e-6f31-3d15-aec1-305c4d80d518",
+   "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-nvidia-020602152.html",
+   "time": "2026-12-19T02:06:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/5C345E5E562E0295600F3DAAA2CC746E9A28FF04454953A03F37267CA9BBAC05/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F08c250875ed2e46f389ddaf4adbb9005.jpg"
+  },
+  {
+   "id": "45cfba83-ca9c-3e4b-a4f2-62d840b9e3f4",
+   "title": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
+   "publisher": "The Wall Street Journal",
+   "link": "https://finance.yahoo.com/m/45cfba83-ca9c-3e4b-a4f2-62d840b9e3f4/will-these-glasses-help.html",
+   "time": "2026-12-19T02:00:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/1A641E07E3BE8528FDF2C923A640418FD8EDD9DFD0BD3E018DFC6FC58F3ABC2B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2F03426510f11e7691e4e96ce42a4ed8f8.jpg_up.jpg"
+  },
+  {
+   "id": "648c3266-dc2f-34f6-b51b-562b10826121",
+   "title": "Court Rejects Meta\u2019s Attempt to Dismiss Consumer Fraud Case",
+   "publisher": "Business Wire",
+   "link": "https://finance.yahoo.com/media-advertising/articles/court-rejects-meta-attempt-dismiss-014100025.html",
+   "time": "2026-12-19T01:41:00Z",
+   "tickers": [
+    "META"
+   ],
+   "thumbnail": null
+  },
+  {
+   "id": "72d84e59-c610-3a2d-90ab-9d50b255ffb7",
+   "title": "Morgan Stanley just picked a side in software's budget war",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/technology/articles/morgan-stanley-just-picked-side-013700487.html",
+   "time": "2026-12-19T01:37:00Z",
+   "tickers": [
+    "CRM",
+    "NOW"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/D55889727855D526E4DE1150F8692CBE0070F8774D647E8957E4BD27B9313EC1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F7d0e0c060fdcf303d3737ddc37d29d3f.jpg"
+  },
+  {
+   "id": "9a7e544d-e1d1-3ef3-b21b-48b599172835",
+   "title": "SYLD Yields Just 1.9% in Dividends. The Cambria ETF Picks Its 100 Stocks for Buybacks and Debt Paydown Too",
+   "publisher": "24/7 Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/syld-yields-just-1-9-013330677.html",
+   "time": "2026-12-19T01:33:30Z",
+   "tickers": [
+    "MU"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/01A79D6DD454B027FB9B9A0B1B22F610274C1766DF2B09C2D6FE41563A17ACEE/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F9317bf38188a5c328098e57eb896e5c9.jpg"
+  },
+  {
+   "id": "e9201d04-f27d-3776-a56b-a7369efbf434",
+   "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html",
+   "time": "2026-12-19T01:15:55Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/619DA3C7C298FC40AF64EFEFD77C4279829AFD28153F87790CEDDAEBB2DE7EDD/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F469c3bd184f0e63e1a342b17de1569a4.jpg"
+  },
+  {
+   "id": "5ad1fa57-1a8a-3a6a-b594-ec66ec4b876c",
+   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-indices-end-week-010235220.html",
+   "time": "2026-12-19T01:02:35Z",
+   "tickers": [
+    "MSFT",
+    "QQQ",
+    "SPY"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/822EE8276E7A231A352C5D3EAACB60A0F0D10F5B31DC325313C5A183CB5E87E1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F45f02278a6f50c48d82a9afbb1bade1f.jpg"
+  },
+  {
+   "id": "2bd009ee-73b0-3b05-835b-6989fa211baf",
+   "title": "Review & Preview: Santa\u2019s Coming!",
+   "publisher": "Barrons.com",
+   "link": "https://finance.yahoo.com/m/2bd009ee-73b0-3b05-835b-6989fa211baf/review-%26-preview%3A-santa%E2%80%99s.html",
+   "time": "2026-12-19T00:55:00Z",
+   "tickers": [
+    "MU",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A61DB0D21C441898D8CB18C6380DF9F52A0B6BB72E0CE53D0ED3B5DFB91EF0F4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F12ea0f43d8f8307249a68d1cb2e0587e.png"
+  },
+  {
+   "id": "cfc76e92-3145-364b-ba7c-69e8448c67fc",
+   "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/had-invested-10-000-nvidia-005301764.html",
+   "time": "2026-12-19T00:53:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/36E74B6D33049B89F60235768B9AFB00306628FCD9C6906730807D7218E7261A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9473b51cfbc97684ee110f08e5224b79.jpg"
+  },
+  {
+   "id": "f0ca9ce8-911a-3723-9cb0-06b52d9f23c4",
+   "title": "Nvidia Stock\u2019s Recovery Is an Uphill Battle",
+   "publisher": "Barrons.com",
+   "link": "https://finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html",
+   "time": "2026-12-19T00:49:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0F61CD792B80C174139FFB01835C9AA7387B8C1A5FD3EB6CB4403081B75656A2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F4144578a16bea89a255f7265eb61e0a7.jpg_up.jpg"
+  },
+  {
    "id": "03c70833-c318-36c0-b86d-eabfc97ec1b7",
    "title": "Tim Cook Calls It \u2018A Proud Milestone\u2019 as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
    "publisher": "24/7 Wall St.",
@@ -214,28 +328,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/CD8544C98354FD94954D9C82603B6A43428D2BEEBEA72BA72067F76F6E4298E8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fa464a18027ea13f494a4ed3cb685d648.jpg"
   },
   {
-   "id": "ee82787a-2cc9-31bb-a650-f0e52735cf1b",
-   "title": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/solana-ahead-quantum-race-co-225502347.html",
-   "time": "2026-12-18T22:55:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/93F11C9FFF79C098D6DEC01A444959A6FA3EB316ACD92F1D597D4344D91DE3CF/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fcb697fd3155ded98186d386ff47e8b2c.jpg"
-  },
-  {
-   "id": "43dd751b-8107-3d52-ac82-73d061ae5e7b",
-   "title": "Forget Nvidia: SpaceX Has More to Lose From Anthropic\u2019s Possible $17 Billion Chip Borrowing",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-spacex-more-lose-224836659.html",
-   "time": "2026-12-18T22:48:36Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6AE18D8AC7B1F68B56AEF6BB056D8BE702FEC73FD79607596A69E2863A81140B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fef9cf5182fd13eaeab2795d6ddc12351"
-  },
-  {
    "id": "9df59b68-1857-33c0-a7cf-ec0da86570ac",
    "title": "Hedge Funds\u2019 5 Favorite Stocks Right Now",
    "publisher": "Insider Monkey",
@@ -269,17 +361,6 @@
    "time": "2026-12-18T22:37:34Z",
    "tickers": [
     "INTC"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C277066A1EE02798E83935C107DF1683E80E03AA4DA8E9E5FB92D04C7C6C428A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fe3382bce766b30a2dfad95dd204d3016.jpg"
-  },
-  {
-   "id": "6f8495ad-19b1-3d3f-aa9b-92b8644b4ddd",
-   "title": "Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target",
-   "publisher": "Insider Monkey",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-goldman-sachs-upgraded-micron-223733229.html",
-   "time": "2026-12-18T22:37:33Z",
-   "tickers": [
-    "MU"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/C277066A1EE02798E83935C107DF1683E80E03AA4DA8E9E5FB92D04C7C6C428A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fe3382bce766b30a2dfad95dd204d3016.jpg"
   },
@@ -460,6 +541,7 @@
    "time": "2026-12-18T21:49:00Z",
    "tickers": [
     "MU",
+    "NVDA",
     "ORCL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/EFFFD3F4FB64AD8EF2B8507D4884AB4E7A5431F02BCC31D9B79AEF45E4D0A5DE/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F23c9e261306f0f37f6d8882e67f7c9e5.jpg_up.jpg"
@@ -593,17 +675,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/B03EBBE14F1E94B753A649C47D4CD6E991B8787E1A39B919CA17BFE98AA75496/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F191c139f7929105f9188f594126e7bb9.jpg"
   },
   {
-   "id": "3f2d542d-bbee-384b-8bb0-b45df1e3ac51",
-   "title": "Anthropic is helping pay a Bitcoin miner's interest bill",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/anthropic-helping-pay-bitcoin-miners-213000217.html",
-   "time": "2026-12-18T21:30:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2006196F455925C21F769BADD59BB002121D4D0899EE474F72213AE4FBFACE1B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fb5e300bc033727766cfb48a48d7b92e5.jpg"
-  },
-  {
    "id": "0c61384e-c597-3a62-be35-6c337b64607f",
    "title": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
    "publisher": "GlobeNewswire",
@@ -719,17 +790,6 @@
     "ORCL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/BB9B58157D9D52FE5136EB09C714B2275F8906CDA5F9FF04CECC4362D75E9038/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg"
-  },
-  {
-   "id": "3a2ee229-c268-38fb-ae7e-cec688b138bf",
-   "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
-   "publisher": "Investor's Business Daily",
-   "link": "https://finance.yahoo.com/m/3a2ee229-c268-38fb-ae7e-cec688b138bf/microsoft-stock-named-top.html",
-   "time": "2026-12-18T21:08:41Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DB5F06EBC827CC420FB764C6763A9F58DBEFF8C9A56B3C36E36BC56B1904EBB3/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F3997d3896a670b2405c28529e6baf919.jpg_up.jpg"
   },
   {
    "id": "17f53f90-7d04-3e29-a629-6042df340b94",
@@ -986,6 +1046,17 @@
     "AMZN"
    ],
    "thumbnail": null
+  },
+  {
+   "id": "a4c14319-8564-3a06-9ce5-a88865dc5dc3",
+   "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
+   "publisher": "Barchart",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-alert-play-shares-193120179.html",
+   "time": "2026-12-18T19:31:20Z",
+   "tickers": [
+    "QCOM"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7EFAF3D5AC2E41F36B2E1936568015B9E0F052C7FC92844412DEE31683622005/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2F5b248407b52bb8b1864e5ac051ae36db.jpg"
   },
   {
    "id": "d7479c04-8396-370e-98df-9057529a7e1f",
@@ -1310,19 +1381,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/4E1F3EFDB9CC17DB7AC9D21DFB5204C913D3A701C32BEC98715237A353AB016B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F74863914a686706ab49b9838f8900a8e"
   },
   {
-   "id": "eb7ec047-7d2e-3c13-8387-d1ec081cca66",
-   "title": "CoreWeave Stock Is Down More Than 50% Since Joining the Nasdaq-100. Index Funds Must Sell It by December 21, But Demand Could Be 10x Supply.",
-   "publisher": "Barchart",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stock-down-more-50-161611710.html",
-   "time": "2026-12-18T16:16:11Z",
-   "tickers": [
-    "MSFT",
-    "NVDA",
-    "QQQ"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/868F74ECB4BB5A5E909AAF1B0CF5F629F966C935B88BE5205697603E9F56BDF4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2Fe16f16e4ebde8d2d9bbaa3616d2c00ee.jpg"
-  },
-  {
    "id": "39c13964-4a73-3d94-8cf4-cf0aebc7f2a9",
    "title": "Salesforce\u2019s \u201cMost Popular Beta Ever\u201d Runs Inside Anthropic\u2019s Claude. So Where Does That Leave Salesforce?",
    "publisher": "TIKR",
@@ -1480,19 +1538,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/27F8E185889341DF78098E4445DD32DADAEBFF27943A19FA6D60AC08BA4220E7/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fac02e01c2ce8cf9bf7f746b6c0cccd8b"
   },
   {
-   "id": "af0dab32-1429-3063-b7f5-d1822a11ca14",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150807900.html",
-   "time": "2026-12-18T15:08:07Z",
-   "tickers": [
-    "MU",
-    "QQQ",
-    "SPY"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/27EA7214B12A52B21D19675F95820FDE3FCB723BBE14B6062A510FA745F4E630/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F8df37ca298d80708d42e6ab56d00eebe.jpg"
-  },
-  {
    "id": "24a73a68-9c5c-3b64-9706-bda21065271b",
    "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
    "publisher": "GlobeNewswire",
@@ -1503,17 +1548,6 @@
     "INTC",
     "NVDA",
     "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/BB9B58157D9D52FE5136EB09C714B2275F8906CDA5F9FF04CECC4362D75E9038/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg"
-  },
-  {
-   "id": "241fe1fe-c928-311a-8c3d-92191a759308",
-   "title": "Business Continuity Planning Software Market Forecast to Grow from $1.52 Billion (2026) to $2.45 Billion by 2030, Profiling ServiceNow, IBM, Fusion Risk Management & 15 Other Key Players",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/technology/articles/business-continuity-planning-software-market-142800792.html",
-   "time": "2026-12-18T14:28:00Z",
-   "tickers": [
-    "NOW"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/BB9B58157D9D52FE5136EB09C714B2275F8906CDA5F9FF04CECC4362D75E9038/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg"
   },
@@ -1541,17 +1575,6 @@
     "XLK"
    ],
    "thumbnail": null
-  },
-  {
-   "id": "d376b348-cb93-3d17-b215-c35eed94c4ad",
-   "title": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
-   "publisher": "Simply Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-trades-below-140805181.html",
-   "time": "2026-12-18T14:08:05Z",
-   "tickers": [
-    "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/3D92A064803DC3762C4CB0B67718A4ED9D1EBC9DDE20FEF94B79D339339C7581/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F6a1fa9b6b644615622b412a26ba7f34d.jpg"
   },
   {
    "id": "115d13d9-0b41-3ab2-acfb-3e470f07a369",
