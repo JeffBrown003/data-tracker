@@ -2,6 +2,72 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "90f083f2-5d2f-3021-82d1-beb6a2c01bc1",
+   "title": "Netflix \u2018paywalled\u2019 World Cup is no different than sports airing on cable",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-paywalled-world-cup-no-021700713.html",
+   "time": "2026-12-21T02:17:00Z",
+   "tickers": [
+    "NFLX"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/60FF68A98E88F7E5FFE085CA391058BDA0DA3028BABE4B72A47BEF11401C2CDB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fd70b52acb40c1073f7770eb391096eca.jpg"
+  },
+  {
+   "id": "600b3096-c0b2-39a7-b207-ba76da727f0d",
+   "title": "5 Blue-Chip Dividend Stocks I Think Are Worth Holding for 2027 and Beyond",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-blue-chip-dividend-stocks-021301325.html",
+   "time": "2026-12-21T02:13:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4482C8DD52300C1F26B754BACE358A7E1A97D0C43215F374B6752A130D495139/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ff22feac844d501d48637815176f7dd60.png"
+  },
+  {
+   "id": "efec6922-0a03-34d6-88bb-0bbc000dca55",
+   "title": "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
+   "publisher": "24/7 Wall St.",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/moves-300-000-401-k-020535445.html",
+   "time": "2026-12-21T02:05:35Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/EA3A2F631D5211446C1897DEB297741A93C48E2003125A8BA6E2A3F247962CE2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F3cfb5b20945b51398a089b27427cd87d.jpg"
+  },
+  {
+   "id": "b1f7e9d3-1ee8-3d50-8139-3bc86754d606",
+   "title": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/teslas-end-delivery-report-expected-011201718.html",
+   "time": "2026-12-21T01:12:01Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/181C80250B093EBAFECCE0EE644BB3E19E15F03F846B1ED0461B52A8AA8E2E60/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd3118b8cdfe0060ce263d8bfa8eb470f.png"
+  },
+  {
+   "id": "89083b13-8d46-3e93-b708-e5d86a2c29a3",
+   "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-track-something-never-010922243.html",
+   "time": "2026-12-21T01:09:22Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/43F7BBDB731EC4E01305C4ADAE497D0C01B0BBEA4C65C8B3D7FBE57B0FF0FEC2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd204bdaf2b6b3a4d0a694ea4917ffee7.jpg"
+  },
+  {
+   "id": "d4c1a530-728c-3b2e-8d8c-c0216889ba59",
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "publisher": "Reuters",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
+   "time": "2026-12-21T00:51:07Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6F6A49818CB73C68F6C202EC1C82B88FADE93DE14ED6D19B274C3DC3942D5998/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fc5df76697845f1e47ece2892500402b4.jpg_up.jpg"
+  },
+  {
    "id": "a48fa2c5-033b-3d5c-ae1a-a878cf14523a",
    "title": "Sandisk (SNDK) Stock Falls As Weak NAND Outlook Hits Chip Sector",
    "publisher": "Simply Wall St.",
@@ -122,50 +188,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/9176ACC3F2AF516276B5A35490BBB800A799192C1A7B031B57C3432F87A3C4F5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F440a2ffa6304f3572da42095971fde14.jpg"
-  },
-  {
-   "id": "c01fa474-5ff3-349f-9deb-75dd9e449333",
-   "title": "Unresolved questions orbit Kazakhstan\u2019s Data Center Valley megaproject",
-   "publisher": "IntelliNews",
-   "link": "https://finance.yahoo.com/technology/articles/unresolved-questions-orbit-kazakhstan-data-202115971.html",
-   "time": "2026-12-20T20:21:15Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7F3513D39B4D83E92AB9700B2531F54AAB9EE7AD5455C88DC68C3D7B1A1D6055/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2F6dcf16c7124a85a2db33d628cbd384ce"
-  },
-  {
-   "id": "0e9ed9dd-39ca-30b6-8efe-5be02413d5a0",
-   "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/magnificent-seven-ranked-stocks-buy-200501328.html",
-   "time": "2026-12-20T20:05:01Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F3EA45A400D815AA6A071F416AC371375D963C9271889E3EDF83457C7579B879/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fa0ca3b00acfae3bed4777133b177b427.jpg"
-  },
-  {
-   "id": "42c01f7d-6114-3c79-a182-2a6682758ae2",
-   "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/2-space-stocks-lost-more-194301298.html",
-   "time": "2026-12-20T19:43:01Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7008F34260ADD30F5A109CC001B9766B950CCA70B2AD900DDFBF5D5431139F84/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F0b3cb8d343ba0af41b245bb804a1d0d1.png"
-  },
-  {
-   "id": "d80b7387-a0d1-414d-8aa7-34feffd3a3f8",
-   "title": "Senate passes chip export control legislation, sends package to House",
-   "publisher": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-   "time": "2026-12-20T19:21:44Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9F73F2199AA54F9631F147F705EE874065E92F907B54A17570BB1ACEA8F42899/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F76ace88c-2cbc-4f47-bf50-f957aa33f42f_39d2a952e68f86891e22833f9fc83d857363b6c00ab14413677cdb0f3f432321.jpg"
   },
   {
    "id": "63f87ea8-8bc8-3fab-b47e-e3a64480360e",
@@ -594,17 +616,6 @@
     "ORCL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/5BC49C433F91F349686FD5777D7BF54983584CB01B9729CAF693219F53A1A01A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fdf23671f67fa9d3ece6d6a4829c8170c"
-  },
-  {
-   "id": "a8f9eacd-99f2-3402-af9a-6247c06c5bea",
-   "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/moats-lame-musks-1-8-143802658.html",
-   "time": "2026-12-20T14:38:02Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/1C1AB819EED6D5C7D9C9579F38DF4528B8EF5509B51CE32856DDE920462F6041/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F720a874967d60298e2c80151e91712d0.jpg"
   },
   {
    "id": "220246d4-5237-3683-84e6-c0372404fec2",
@@ -1611,17 +1622,6 @@
     "NFLX"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/48DE853D0C91CDFEBE3503240989D749299E7A6C65EF04F8D470C644B965F7D4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Fd92c3e0c7b22f9135cfbbab9bc91786c.jpg"
-  },
-  {
-   "id": "1d8847f7-86e6-3b9b-acc6-cd3faa6a2bb6",
-   "title": "Netflix Keeps Sliding: Why Argus Sees 53% Upside",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-keeps-sliding-why-argus-162137750.html",
-   "time": "2026-12-18T16:21:37Z",
-   "tickers": [
-    "NFLX"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C55447F0B2B83B0F1F1D946FEA9DFE7A41D53092448EE02DCEAAB30756AA6547/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F8260f496882315468734c8d0e49f6c73"
   },
   {
    "id": "5c36451e-2607-3584-8313-9fe84d910de0",
