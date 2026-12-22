@@ -2,6 +2,51 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "666e4dd1-16b2-3dcc-9fc3-d9950e1212cb",
+   "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally \u2014 SPCX, PLTR, GLD, SKHY In Focus",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html",
+   "time": "2026-12-22T03:39:42Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/01C39DC8F308E5AE83F151C8532150A332D2142DE4522200C920A5B75B64A285/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F56bc12731e9d3543f017d0d7dd95be15.jpg"
+  },
+  {
+   "id": "370623b6-61f8-3064-9e75-53a78adae7d3",
+   "title": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/technology/articles/3-unstoppable-semiconductor-stocks-buy-032002539.html",
+   "time": "2026-12-22T03:20:02Z",
+   "tickers": [
+    "TSM"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/55AF7881BFCA1187FFF16BD947669C19CAF4B98B8B1FBE22A54706C89DC0D9C1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F30f7e0dbe6fa7b73624b0dfbc9db7211.jpg"
+  },
+  {
+   "id": "5ed16dff-0d70-349d-aaaa-f9f960bc2f71",
+   "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-bounce-back-2027-hollywood-025002193.html",
+   "time": "2026-12-22T02:50:02Z",
+   "tickers": [
+    "NFLX",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/CDC24AE816BC91E23D285C6B6084AB1A61107AB5E279618D11C9DA2475A8F05D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F5d79aadd0760a7d4e7fb7337202266cd.png"
+  },
+  {
+   "id": "00af4bd9-4fae-32b3-acc9-2d15fce94010",
+   "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
+   "publisher": "Bloomberg",
+   "link": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html",
+   "time": "2026-12-22T02:21:30Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0144732C682280F8961F2E4997F457ED4D15BA22E11A6002A66B318B3E2189B8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F799cfe5525b25875aa866b76a52e02ad.jpg"
+  },
+  {
    "id": "f5c23c6b-6ba3-36c9-8893-255b79e9d774",
    "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar \u2014 Here Are 4 Other Stock Picks For 2027",
    "publisher": "Stocktwits",
@@ -23,6 +68,17 @@
     "MSFT"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/7E9970430EEB669FFBEEA78C2D980607B14F5C343F015863698279B03BDF26CB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2fb89ed01f3911d46e18d848163ce4ef.jpg"
+  },
+  {
+   "id": "1eeda7f2-1f22-3124-bced-df25013e963d",
+   "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe\u2019s Ire: \u2018Unnecessary And Ill-Advised\u2019",
+   "publisher": "Benzinga",
+   "link": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+   "time": "2026-12-22T02:07:42Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/EECBDF5341155C080FFB1FEC9BFA2688DE0FE09BE09903E8E1EB9E822D4CD619/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2F9001181c0d32494d41d07f80bac41dfc.jpg"
   },
   {
    "id": "939a27f5-d515-32a0-909f-b906be28bb0b",
@@ -106,17 +162,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/CC6B8EE8523F727D3E2AA514E4875A60D654682DC9B5BB99C8999FA0B73412B6/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fc6099aceb59e651db245f03e80408a40.jpg"
   },
   {
-   "id": "a022655c-4b1b-3cee-8fc9-96599e98fce3",
-   "title": "Why Beyond Meat Stock Skyrocketed by Almost 10% Today",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-beyond-meat-stock-skyrocketed-011440059.html",
-   "time": "2026-12-22T01:14:40Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/E51929C83CED87D9939CEA9294C649849B025E1E8AAE19E4ADC54A39577D3B04/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F6134c98153ad34e6c109fc3df27f67d6.jpg"
-  },
-  {
    "id": "29f70191-d36e-3082-b568-32c22cce76b3",
    "title": "How World Cup Rights Will Impact Netflix (NFLX) Investors",
    "publisher": "Simply Wall St.",
@@ -159,28 +204,6 @@
     "MU"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/6B3FFF49AA6963BF3334329133332A23533AF4B062C2FAA093A91CB1C5B96A39/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fca4683c4ca53d4731b24a13d1909011a"
-  },
-  {
-   "id": "db8d36b5-b732-3711-a9ca-b937586eafdd",
-   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/biggest-risk-nvidia-stock-2027-005002685.html",
-   "time": "2026-12-22T00:50:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/65B5BDE7296A3C4CAA59D8CCFE98BC3EC961DDE02ED90532A2DF067BB38D741B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fa0c173786eb6d515859825d8d75b0ecc.jpg"
-  },
-  {
-   "id": "9fe8c151-f013-3e41-89c5-07c721c5a8b0",
-   "title": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-sofi-005002840.html",
-   "time": "2026-12-22T00:50:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4B9182C341E7F291C367796AD6C1C6A5FA33605238A2BC14A758E8E12F094379/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F40e880292b9faba0dbd82d99ad441f99.jpg"
   },
   {
    "id": "41149376-3e7e-3110-85d4-e084313b9472",
@@ -588,7 +611,6 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
    "time": "2026-12-21T21:24:36Z",
    "tickers": [
-    "GOOGL",
     "META",
     "MSFT"
    ],
@@ -668,6 +690,17 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2C27E7E9AA71E64D92D337C417470D9A78BED2A75FDBFBEC7ADC06BBC132015D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F05b2f4551ab73ea67b15e17c10719313.jpg"
   },
   {
+   "id": "e3ddb5ea-63ac-3472-ba6b-37136d61bd9d",
+   "title": "A $40 Million Reason to Buy Tesla Stock Today",
+   "publisher": "Barchart",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/40-million-reason-buy-tesla-210719389.html",
+   "time": "2026-12-21T21:07:19Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4617C8C4EF92818DF3D59735DAA00BE2EFB881FCE4BB434A0C2F4E077B679464/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2Fd359d8594ff0023d477e0873b4f785ef.jpg"
+  },
+  {
    "id": "de0f1938-074d-30ee-a8fd-cba1c19d7583",
    "title": "\u201cNot Yet a Leading Model\u201d: Musk Pours Cold Water on Grok 4.8 Before It Even Releases",
    "publisher": "TIKR",
@@ -702,17 +735,6 @@
     "UBER"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/59E0A3060086C4B6580611C0F0A6CFD61907B7D31AEEAAAE036F5134F0226CE8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F58942677032fef098ef04b7a77f97fe7.jpg"
-  },
-  {
-   "id": "cb93a27a-44a1-3ee4-b9d3-2f2e884e5ff7",
-   "title": "Tesla lands $40M state grant for $8B chipmaking expansion at Austin Gigafactory",
-   "publisher": "The Real Deal",
-   "link": "https://finance.yahoo.com/technology/articles/tesla-lands-40m-state-grant-210000783.html",
-   "time": "2026-12-21T21:00:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0EFA811713266131CB26B64012AEEBA0BB195900962C954B697E2E346C1489AC/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthe_real_deal_435%2Fe027817d10bd8d093b24dc8d5131c949.jpg"
   },
   {
    "id": "df695399-d77e-33d0-b562-b9d07155d7d1",
@@ -1505,20 +1527,6 @@
     "NFLX"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/09B89B6714FA7C0286D9334F8CF0FD018EA3E165566C49251262E56DCEB61188/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmarketing_dive_116%2Fe4872f8fd1fc96dd0aed5b8c84ed6548"
-  },
-  {
-   "id": "c35c21dc-4fe6-3089-baea-93dac1393d0e",
-   "title": "Bill Ackman Is Headed for His Worst Year in a Decade",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-headed-worst-decade-145256374.html",
-   "time": "2026-12-21T14:52:56Z",
-   "tickers": [
-    "AMZN",
-    "MSFT",
-    "NFLX",
-    "UBER"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6C2B54F9C8434AA606A95B8E158BF042C1BFD46FC83C5783A1B3E7C77117B9F1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F4fc283e0f60633ecb058372d03bbcf26.jpg"
   },
   {
    "id": "af03db32-a4fa-39d0-9543-eca9d046b8f0",
