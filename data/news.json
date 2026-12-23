@@ -2,6 +2,130 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "ec42e731-5cab-34ee-92f5-2d917ce8ddc8",
+   "title": "Michael Burry calls this stock's price tag 'laughable'",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-stocks-price-031700608.html",
+   "time": "2026-12-23T03:17:00Z",
+   "tickers": [
+    "PLTR"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0AA58E985011D4786E0222FB44B1B82EF5582AC106532E8685912C629102259E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fa118f87bc7c6786a20dd95285989407b.jpg"
+  },
+  {
+   "id": "f48a4b0a-05fd-3132-9696-2a2830ab8351",
+   "title": "Asian markets split as Trump weighs chip bill veto",
+   "publisher": "AFP",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html",
+   "time": "2026-12-23T03:01:49Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/FCA0EE13B7DEEE7351F9459C49018F4BCD0A5E29F881C43B4D7CCD246D120FF5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2Ff23a4bb069bb7df422fbd0945dd76631.jpg_up.jpg"
+  },
+  {
+   "id": "8572c31b-acc4-3cc1-8ac9-4baa5c32a8c7",
+   "title": "5 Stocks I'm Most Excited to Own in 2027",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-im-most-excited-025002943.html",
+   "time": "2026-12-23T02:50:02Z",
+   "tickers": [
+    "AMZN",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/591B26DB7E1F2CBDE607EBA7DB9549C3CBF341BB538FE1766628622807882D9C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd160e81540e402cd96d9328bd4efc5b5.jpg"
+  },
+  {
+   "id": "726b05e1-6093-3171-a80d-eee59df55d44",
+   "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategys-michael-saylor-opposes-mandatory-025002932.html",
+   "time": "2026-12-23T02:50:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/BE869B276C7A5707CE092126EFC30CDE341F366BEB749F977DCAA842CDBEBDD1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F64cc6a1d126ec4b90e7489e400970896.jpg"
+  },
+  {
+   "id": "a78bdb76-9bd3-3d59-b161-ee3d0f5d521d",
+   "title": "Cathie Wood\u2019s ARK Invest Buys This Fintech Stock, Adds ACHR For Third Straight Day \u2014 Here Are The Two Stocks It Sold Near Their Highs",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-022004941.html",
+   "time": "2026-12-23T02:20:04Z",
+   "tickers": [
+    "PLTR",
+    "SHOP"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/942B37B45C449ECEECCE73AD1CFB6E2B2F6D0C983A215C39A294DF754D360694/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F6e622079619c72607dcbeef9f7614d7a"
+  },
+  {
+   "id": "f7da9548-9a17-3bb9-b2db-e77541da8e17",
+   "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/intel-vs-qualcomm-stock-better-022002895.html",
+   "time": "2026-12-23T02:20:02Z",
+   "tickers": [
+    "INTC",
+    "QCOM"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/CC947EA897306F304F88BF36BBCD757CAC86B272207487DCE6AC9E89B2D41526/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F54f93818ff1f47ea6d4bbf8e269c9e71.png_up.jpg"
+  },
+  {
+   "id": "0ac0ab5a-15ac-3514-8193-cf420ecb9f1f",
+   "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html",
+   "time": "2026-12-23T02:09:27Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/BE8649FA8D2874D9D8533D5F981893FF6DF5329782C94A09017F06DBBD29F83B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F3730f7340ade4524431170038c298305.jpg"
+  },
+  {
+   "id": "f89f758d-e1d7-3259-be3c-24a2e77cb617",
+   "title": "How Sovereign Service Platform Deal At BT (LSE:BT.A) Has Changed Its Investment Story",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sovereign-platform-deal-bt-lse-020852487.html",
+   "time": "2026-12-23T02:08:52Z",
+   "tickers": [
+    "NOW"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/5299EDC7E7743028A552C999AA8775CC61F0A55CB6ECEF036BE0B3E79A954ED2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fad995c15eb2f835bbd332bb6c952b894.jpg"
+  },
+  {
+   "id": "8b133f0c-469c-34b9-b370-ed2e8f0f2b79",
+   "title": "Tech giant files plans for massive LA development in bold expansion",
+   "publisher": "NY Post",
+   "link": "https://finance.yahoo.com/real-estate/articles/tech-giant-files-plans-massive-020410057.html",
+   "time": "2026-12-23T02:04:10Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9C9325535288A48FC38040D0FB85D1991D9A8BC45E56F1D3BF84EE2F6EB06D13/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_business_491%2Fe3c871e30c6d5100503cb8a35487f59e.jpg"
+  },
+  {
+   "id": "94fc1340-b196-301c-9367-25830c1f3535",
+   "title": "Should You Buy Astera Labs Stock Now Or Wait?",
+   "publisher": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
+   "time": "2026-12-23T01:43:09Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/3AA26CB06B43BBA56E17BD5C4CE266305BEA579C1AB59F6BF83C0B2C40E18508/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Fbf3e79e52bbb2a2356b39b65c88d4597.jpg"
+  },
+  {
+   "id": "5a62548d-fc72-3779-97f5-810d459962cf",
+   "title": "Talk Went From \u201cAI Infrastructure Shortages Through 2031\u201d to Falling Spot Prices, per Dan Niles. Micron\u2019s Floors Matter Now",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/technology/ai/articles/talk-went-ai-infrastructure-shortages-013058175.html",
+   "time": "2026-12-23T01:30:58Z",
+   "tickers": [
+    "MU"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/16595EC9686DEA2ECFDE603F579C800434ADD2C1946415FF6667A7EBEBC88E6C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F99be6f71c1d05e7e43811c9a7d204871"
+  },
+  {
    "id": "06de5cff-b908-3397-a20f-06f90d264610",
    "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
    "publisher": "Stocktwits",
@@ -92,17 +216,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2CEAF74BE171D5AB02A8D47FCABAECA4F1AB4A0B3DD712692DE6E13DBC3F602C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fc72ed957fd39140d266e1fb932c1c69d.jpg"
   },
   {
-   "id": "4c0ce5f3-b56a-3912-b995-e3d88c6ee767",
-   "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
-   "publisher": "Investing.com",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html",
-   "time": "2026-12-23T00:58:01Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": null
-  },
-  {
    "id": "ce04b569-5873-3a91-b36f-aadbca36569a",
    "title": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks",
    "publisher": "Insider Monkey",
@@ -125,39 +238,6 @@
     "UBER"
    ],
    "thumbnail": null
-  },
-  {
-   "id": "498980cf-13d5-3527-a834-c70adc172c77",
-   "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
-   "publisher": "Insider Monkey",
-   "link": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html",
-   "time": "2026-12-23T00:44:49Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/13F2DCF925FA4107E39F010CABF3007BE04E454945B9079C00E8196DAD77B760/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F0872f8b35522c2f658f52ef6621fca26.jpg"
-  },
-  {
-   "id": "3cd7f7bc-2b75-38dc-afd5-bcafe86639a9",
-   "title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia\u2019s Rebound",
-   "publisher": "Insider Monkey",
-   "link": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html",
-   "time": "2026-12-23T00:43:38Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/CBCFC30BFA42A1DD49321569E9B810853503610FB5DC7EF7A8FC0D8B526A74B2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F55fd9ddb000dc24035fde8a81ee30a0b.jpg"
-  },
-  {
-   "id": "1bcc837d-2600-3ef8-a698-d8f94a8fdc5d",
-   "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
-   "publisher": "Insider Monkey",
-   "link": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html",
-   "time": "2026-12-23T00:41:29Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/326A59C2549F28D6CDBF5591675F0DDC11F8157D2E18911FECBF9935C4810596/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F43fb7a3cc803e4b72c713e3ce6039cb5.jpg"
   },
   {
    "id": "245a823b-4efd-3af8-a2ae-3557f0b67af9",
@@ -693,17 +773,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/38FCA869A201272F9D773C1B8E3799821B7AE0970ECC41F249B8E6906156E811/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2Fabaa07869255c7e7865c4946dec51851.png_up.jpg"
   },
   {
-   "id": "2137b8b2-15e3-3029-af48-9748213b326b",
-   "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-   "publisher": "Bloomberg",
-   "link": "https://finance.yahoo.com/energy/articles/brookfield-sells-google-tied-hydropower-210121011.html",
-   "time": "2026-12-22T21:01:21Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "thumbnail": null
-  },
-  {
    "id": "4902f9ad-e05c-3d16-a91d-e70901e4b657",
    "title": "What Next For Avis Budget Stock After The Jump?",
    "publisher": "Trefis",
@@ -887,18 +956,6 @@
    "time": "2026-12-22T20:18:53Z",
    "tickers": [
     "XLK"
-   ],
-   "thumbnail": null
-  },
-  {
-   "id": "a8850d1f-3a4b-3ade-bca3-e51214cd6f18",
-   "title": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
-   "publisher": "GuruFocus.com",
-   "link": "https://finance.yahoo.com/technology/ai/articles/intel-wins-22-billion-china-201709296.html",
-   "time": "2026-12-22T20:17:09Z",
-   "tickers": [
-    "INTC",
-    "NVDA"
    ],
    "thumbnail": null
   },
@@ -1321,20 +1378,7 @@
     "NVDA",
     "TSM"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/76F70998D58809F2F34774C8CC3F64D9E1B232B9EDE00A91057CDE69AE268C48/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F5973ec2fa0942b8b4f7c5273c0779628"
-  },
-  {
-   "id": "752fd63e-ecdd-3ed7-9a7d-748fa4b190f5",
-   "title": "Qualcomm\u2019s Next Growth Story Could Have Very Little to Do With Smartphones",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-next-growth-story-could-163352757.html",
-   "time": "2026-12-22T16:33:52Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "QCOM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/EEB88D3F598082C020830B2E2D76571ED98B72CAE4A26BB5DB5BFB33BDDEF518/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fc50a9b47afc33f1d45db71cdce83a0b5.jpg"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F9AA8B3E6D530EC84FF6EC3D3AA34C03C178811B7A611660803C28E5C6844AA2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F091c2252a1d12d66d581736fa199a623"
   },
   {
    "id": "2b170cb4-1850-33e1-b826-bd297d3cd042",
@@ -1444,19 +1488,6 @@
     "TSM"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/3DCFDB914238C78AD59A63074395EEF82EA730EE775F15ADF0933FB4111EF263/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fd43752c93d73f07fa4c9e5722ef5b13f.jpg"
-  },
-  {
-   "id": "796e926d-814a-3e13-998b-8bfc47dabe46",
-   "title": "What Just Happened To PLTR Stock?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/just-happened-pltr-stock-155016062.html",
-   "time": "2026-12-22T15:50:16Z",
-   "tickers": [
-    "AMZN",
-    "MSFT",
-    "PLTR"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/EA7704078C1443CF956C85E920B2AE94B9FE923BCF0F5D83D411586AB5352EB7/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F3905d1200ad535834587d6e681b2aa76.jpg"
   },
   {
    "id": "903bfb40-6c47-30b4-bb30-5f693dc7e62f",
@@ -1825,30 +1856,6 @@
     "TSLA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/5857B0E3A3081B2EDC652F58087905A7327ECD630FE88A8765AF95D7CA42B98D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F2c81af8bc2d430ed17002fae56bc474d"
-  },
-  {
-   "id": "af03db32-a4fa-39d0-9543-eca9d046b8f0",
-   "title": "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
-   "publisher": "GlobeNewswire",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html",
-   "time": "2026-12-21T14:50:00Z",
-   "tickers": [
-    "MSFT",
-    "NOW"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/BB9B58157D9D52FE5136EB09C714B2275F8906CDA5F9FF04CECC4362D75E9038/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg"
-  },
-  {
-   "id": "35657838-1531-333a-b42c-f88be666d4bf",
-   "title": "OpenAI to give select clients access to unreleased AI models",
-   "publisher": "Investing.com",
-   "link": "https://finance.yahoo.com/technology/ai/articles/openai-select-clients-access-unreleased-144728735.html",
-   "time": "2026-12-21T14:47:28Z",
-   "tickers": [
-    "AMD",
-    "SHOP"
-   ],
-   "thumbnail": null
   },
   {
    "id": "de4878ec-fc9b-3a4b-be97-947c6b22fbeb",
