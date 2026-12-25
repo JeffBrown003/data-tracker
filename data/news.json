@@ -2,6 +2,98 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "d1e09569-b134-39c3-aa98-ef21c4adcb08",
+   "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-tesla-deliver-030501512.html",
+   "time": "2026-12-25T03:05:01Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/49815ECFAA274280086CF90C7838261AE1E6CC96FEF3A6A711246729ABBAB3B4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1cf4fb49de8ebc1f9aa1745faf962674.png"
+  },
+  {
+   "id": "db32835c-bcf6-3384-8370-1284335bcaa4",
+   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+   "publisher": "AFP",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html",
+   "time": "2026-12-25T03:02:33Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7AE28374E837F119C68E2B0BFA7AC21D1B6D12E9B959ACB558BFA5D92686889E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F15df8cb2925cee7de772e12cb4bb6326.jpg_up.jpg"
+  },
+  {
+   "id": "ebd88111-ad19-3d24-975b-da18d059b5e1",
+   "title": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-just-said-nvidias-023701089.html",
+   "time": "2026-12-25T02:37:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2BFDA090943984837B73ABF9477EB008F7A1BF30C3BCC497A7D1537BD91CB21C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F6ea4a643d131fa23510f00d646214124.jpg"
+  },
+  {
+   "id": "129dd302-9f4c-353b-9e39-be79524d3cd0",
+   "title": "Uber founder sends Elon Musk a rare message",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/technology/articles/uber-founder-sends-elon-musk-023700088.html",
+   "time": "2026-12-25T02:37:00Z",
+   "tickers": [
+    "TSLA",
+    "UBER"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/E241B403D00D9F5AA9CCCA94ED92FE5C0B8E81F78B9F2FDF0B754AA5EEFE9BD3/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F6fc65d795141b366680cdc8a99a61941.jpg"
+  },
+  {
+   "id": "8a793a49-2257-3507-ac55-bb3bd0780c64",
+   "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-fell-33-2026-021102724.html",
+   "time": "2026-12-25T02:11:02Z",
+   "tickers": [
+    "NFLX",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/19512EA3C9FFA1AA4AACF81A72E5BEC11E71D6FF0B2A12D07A943BCD793E48A8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9968a7bf04067b52a83d4220c7c247c2.jpg"
+  },
+  {
+   "id": "f593761f-72f6-3fd0-91fb-48ac16768d1f",
+   "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+   "publisher": "Insider Monkey",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
+   "time": "2026-12-25T02:10:21Z",
+   "tickers": [
+    "AMZN",
+    "NVDA",
+    "TSM"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0E560DA6AA590CF3855E2732FA60A46BC6CB6F98B5B5AF23C2636CC17AB07F3B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F289d41d86e81450b2b856b3f7f602a77.jpg"
+  },
+  {
+   "id": "444a12b5-9c0d-34d9-9016-cb28c2eaab80",
+   "title": "\u2018I\u2019ll Sign It\u2019: Trump Says US Will \u2018Guard\u2019 Elite Chips, as China Vows \u2018Resolute Countermeasures\u2019 Against Export Control Bill",
+   "publisher": "Benzinga",
+   "link": "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html",
+   "time": "2026-12-25T01:49:03Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/D44FFD5FDD7CA71C5AA6F72D3B82A68E5A81104E7DCBF55C902E51CFAE1A768F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2Ff62225bbed142245e4532b5972d6e018.jpg"
+  },
+  {
+   "id": "5b67b785-ae1b-3457-ad96-c6cdeb5651d8",
+   "title": "Tesla Plans Thousands of New Jobs in Germany\u2019s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+   "publisher": "Benzinga",
+   "link": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html",
+   "time": "2026-12-25T01:30:04Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7594E419986F7E5E46622506E7813B11F0B2EFA01F613099BA0FF282053C405A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Ff66c46e157f60499a63c0efe205ced10.jpg"
+  },
+  {
    "id": "1fcd4942-ef5d-39f8-91e8-95f8dcc82c7f",
    "title": "Uber Technologies (UBER) Is Entering Germany With Autonomous Ride Hailing",
    "publisher": "Simply Wall St.",
@@ -85,17 +177,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/C9BA751629F82E092CB59F6E31896B40CA3D314D06BAD6855F8BB550A081FC25/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F14f91acea08c78ecbccdac607d607934.jpg"
   },
   {
-   "id": "ec11f565-8df8-3e2d-9c58-8cf17146473d",
-   "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-just-flagged-risk-ai-222002725.html",
-   "time": "2026-12-24T22:20:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/07CF70BE64411DA1425822D55EE7E2CC3A47B72D8737EC4A8AF75189E5C98122/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F788a042f80753075f78bdf36e1c21962.jpg"
-  },
-  {
    "id": "3abb4475-701a-32f3-96fc-92e612c1c766",
    "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
    "publisher": "TheStreet",
@@ -106,17 +187,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/3971F6D783228B82AF10303DBE26D047CA4DAE8122A104686092800D17CB6DD7/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fd048eed7bb31eaabd23a118906950602.jpg"
-  },
-  {
-   "id": "ad7cf2be-a550-30ed-aa38-2cd503aefa6f",
-   "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
-   "publisher": "Simply Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-221126055.html",
-   "time": "2026-12-24T22:11:26Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/E20C862B7BF52641949F9915F9C5C6B42E85510541EF46A1CE6CA47710B53380/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F5f0d8463130286b40a1fe0606bc25ae3.jpg"
   },
   {
    "id": "50060188-4439-3630-9da9-0774f972f06d",
@@ -141,17 +211,6 @@
     "MSFT"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/646C7FB763E65152814544F8B40529C8C740C27FF074DF222D00E1AC751E262C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F84a35c4e8e3229316cc7c73b1553bdf6.jpg"
-  },
-  {
-   "id": "8e926a52-0ecc-361e-8584-b4142543cb31",
-   "title": "The 1 Number I'm Watching to See if Enterprise Products Can Keep Raising Its Payout in 2027",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/1-number-im-watching-see-220502409.html",
-   "time": "2026-12-24T22:05:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/70EF086321DF2936E4EEF48E1C3C8AA1C5CC5167D92FC2DEF7AC04EF2B0039FD/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F23b546401aff6dce95d4a1b3dd37b66d.jpg"
   },
   {
    "id": "ab064d96-c538-37ea-9511-0a713add5e6c",
@@ -759,17 +818,6 @@
    "thumbnail": null
   },
   {
-   "id": "153b2d8e-9ca5-3d1d-b46a-afcbc4389547",
-   "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-   "publisher": "GuruFocus.com",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html",
-   "time": "2026-12-24T17:27:55Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": null
-  },
-  {
    "id": "2046ae88-1419-3835-a6ce-228eabd8d4f9",
    "title": "Nvidia Can \u201cDo 20 Bucks a Share in Earnings in 2028\u201d Without China, per Brad Gerstner. Time to Buy?",
    "publisher": "TIKR",
@@ -827,17 +875,6 @@
     "QCOM"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/3D92A064803DC3762C4CB0B67718A4ED9D1EBC9DDE20FEF94B79D339339C7581/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F6a1fa9b6b644615622b412a26ba7f34d.jpg"
-  },
-  {
-   "id": "d4a1be03-e459-3810-aa26-f8789b2d8fa0",
-   "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/value-etf-iusv-nearly-tripled-170006264.html",
-   "time": "2026-12-24T17:00:06Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/FF04964C1E6447457B9F252095511B5517ADA96866C50F23144DDDDB96EF4DC9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Fd6e8434762899e30fb356e094769272d.jpg"
   },
   {
    "id": "432f43e3-f138-3bff-a950-20aeb22f4600",
@@ -1114,18 +1151,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/E0125B1FF9FAA14500BFCD54EBDCFCF0B2059BB6924F146DFAFDDF2020E50D19/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fe2cebdccf82bd8bc766d22fc56cf4dcc.jpg"
   },
   {
-   "id": "5d759abe-d74f-3719-a0b8-6722a602d8cd",
-   "title": "A Major Breakthrough Could Change the Future of Tesla Stock",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/major-breakthrough-could-change-future-150405613.html",
-   "time": "2026-12-24T15:04:05Z",
-   "tickers": [
-    "TSLA",
-    "UBER"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4BA5F3D97547709A83A61ABC811081CB98F16450338F9DF6AC0CD5153028B4DD/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F0b3563d603f7b915a121d3d4afcb5712.jpg"
-  },
-  {
    "id": "0343b7a2-3e26-3cb1-9010-df687eadb4f6",
    "title": "\u2018Obsolete in 15 Minutes,\u2019 Says Donald Trump of NVIDIA\u2019s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
    "publisher": "24/7 Wall St.",
@@ -1251,17 +1276,6 @@
     "XLK"
    ],
    "thumbnail": null
-  },
-  {
-   "id": "e2de254c-c703-3ad6-b446-1a8e4a929228",
-   "title": "TSMC Is 28% Below Its High. A Vice President and Another Executive\u2019s Spouse Just Bought $171,000 of Stock",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-28-below-high-vice-134412744.html",
-   "time": "2026-12-24T13:44:12Z",
-   "tickers": [
-    "TSM"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/32DCBFA388F2375F4CDD9CB551F58590F2D939B964702222C5211A05D62D4112/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc1a3144e48931f540426a8ef6d86dc60"
   },
   {
    "id": "dc9e7dc0-183d-3f65-ba36-2f45a652b612",
@@ -1445,17 +1459,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/C16B2D1130C581EC9D4FF4DBDE76698BB6A6BEE1E885BCF948E7F605D586DABD/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fbb716016ab04deace1b2e714037ee568.jpg"
-  },
-  {
-   "id": "e0aca682-0d1c-346c-ab9b-475dc84d2bc9",
-   "title": "What Is The Biggest Threat To DIS Stock?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/biggest-threat-dis-stock-122004289.html",
-   "time": "2026-12-24T12:20:04Z",
-   "tickers": [
-    "NFLX"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/FE18D91F52A699FF040930959BBD560A40D2681C6EC86F9421C3E119668A6922/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F6c26ed98b7cdac0f2f776a3692796371.jpg"
   },
   {
    "id": "2de49629-af97-322b-b4c8-952515221033",
