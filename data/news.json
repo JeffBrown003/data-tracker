@@ -2,6 +2,68 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "29fe53f2-a508-387a-983f-50ef4d383d42",
+   "title": "Lucid sends Elon Musk a 35,000-car message",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/technology/articles/lucid-sends-elon-musk-35-030300170.html",
+   "time": "2026-12-26T03:03:00Z",
+   "tickers": [
+    "TSLA",
+    "UBER"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6F2635825024DAE3BEFE155849AAB859D1461C168D3E313A6867A103A4E208A5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F927c3fabe83c56e8663ee9de59ae18d7.jpg"
+  },
+  {
+   "id": "1d3e8b5e-17aa-3209-9951-79b5c5adc7a4",
+   "title": "Apple shoppers face a surprising deadline after Christmas",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-shoppers-face-surprising-deadline-023700220.html",
+   "time": "2026-12-26T02:37:00Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7D259F9BA68BE9B86E5FB576C195A02760F94C570D9B36F2A9CA8EC2610E5580/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F58b1831321e27b4cf9a25adadc365ca3.jpg"
+  },
+  {
+   "id": "b49dbc2f-5929-38ea-b0d1-fa74fa087fb5",
+   "title": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/technology/articles/micron-technology-mu-commits-3-020605029.html",
+   "time": "2026-12-26T02:06:05Z",
+   "tickers": [
+    "MU"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4BE974171C959E68117A2FDB15E179522C1ABEB3F88A0B04E13C16B39FA0DD68/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fd6d2d43438f13fc51b28cb603c52830e.jpg"
+  },
+  {
+   "id": "09b65e8f-adb3-3a63-be17-ba14a58c5d1f",
+   "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html",
+   "time": "2026-12-26T02:05:39Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/619DA3C7C298FC40AF64EFEFD77C4279829AFD28153F87790CEDDAEBB2DE7EDD/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F469c3bd184f0e63e1a342b17de1569a4.jpg"
+  },
+  {
+   "id": "a58e0495-f087-35d5-9f31-a5d7f3d84a1d",
+   "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/vanguards-tech-etf-leaves-4-015102981.html",
+   "time": "2026-12-26T01:51:02Z",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4AB270FA133C852B642C0B7357C1A344D47A4B3BA557F6A4BBAA4C14D21DE729/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9896dd4478b99dede0eac6f2bb88b44a.png"
+  },
+  {
    "id": "0e7a2b08-00e1-35dd-bc8b-6b3530fd81aa",
    "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
    "publisher": "Motley Fool",
@@ -170,17 +232,6 @@
     "SPY"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/ACA50F6EF7ABDDECF980196CF1E2DBAF38FA1A6FD8C4387005896AB1BA5183D2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fe54f8d9b7ee064bf0f70767e74005f4d.jpg"
-  },
-  {
-   "id": "78d88b79-1757-3124-bb74-00d391ff043a",
-   "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-move-next-202802282.html",
-   "time": "2026-12-25T20:28:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/541917A4791A4E3492EA0A9549F00027AC30B1905ABE294AAFE8E79360FB2C96/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd2bb3b6fbf956403dc194415f578d57d.jpg"
   },
   {
    "id": "bc2b7657-c558-398a-bf5a-785fa4aa4bea",
@@ -624,17 +675,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2027BC868BCB83B4229A47E8AF4FCD5C31E3AAFD22470776C779D786BB03DBFB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fceb1f66a83690be7094208cad7bd61a0.jpg"
   },
   {
-   "id": "6c8608cb-8073-3b6b-8f8a-1e61cb246254",
-   "title": "Lam Research Is Down 10% in a Week. What Will It Take to Get LRCX Stock Back to $195?",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/lam-research-down-10-week-152056476.html",
-   "time": "2026-12-25T15:20:56Z",
-   "tickers": [
-    "MU"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/AE20C834A6117A32F2D8FCC59B59B755243438553C1EC7B819D8CB68D0E38243/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ff680b819a54c9d9753f72872c93e45e9"
-  },
-  {
    "id": "9c378776-ab88-3dc5-bece-e31f7d466ae8",
    "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
    "publisher": "24/7 Wall St.",
@@ -690,28 +730,6 @@
     "PLTR"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/3B0D7AF07B55E04355741400B41D14081C669C23BC66DDA49DDF4EA006B242A0/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fd45ca15935ce98913b1e90d74ef7ac3c.jpg_up.jpg"
-  },
-  {
-   "id": "e95971a6-cff5-3ffb-9063-698ce8407389",
-   "title": "NIQ Q3: Google Partnership and a New Buyback",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/niq-q3-google-partnership-buyback-144249153.html",
-   "time": "2026-12-25T14:42:49Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/347665CABAB79D0F0AD24B293E89DD462DD1E49ABB2615E3D3CF6BB4788A8292/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9aebe8b3f3ef8536f5b464018cf1038a.jpg"
-  },
-  {
-   "id": "1ff5afc4-13fc-39f2-af62-86bca0d2eb14",
-   "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-hits-2-1-trillion-143719212.html",
-   "time": "2026-12-25T14:37:19Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/86F5FD58E7B12B179944D62E20746885DBB376EB28BA835A112910752D34A893/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ff7d5a961a36c522e2d1a49b002de59ae"
   },
   {
    "id": "e3bd0bc5-c029-33e2-901a-0f27ec616baa",
@@ -930,19 +948,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/C2B1F7B8B54F84AA0A8C8DF47797DBD881679A33049BA00C72C4CA0D03C007F1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb8ab0ab5e66ce98a6bd5051f35687776"
   },
   {
-   "id": "bd66eef3-e6ff-3fcf-aa8e-d23553dd0ccd",
-   "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-   "publisher": "International Business Times",
-   "link": "https://finance.yahoo.com/technology/ai/articles/big-tech-nearly-doubled-capital-123201813.html",
-   "time": "2026-12-25T12:32:01Z",
-   "tickers": [
-    "AMZN",
-    "META",
-    "MSFT"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2F5D3BC28876F8D4AB2521DE2E12BE7C1C6817E6F5D8380356C00E3F34FA3F6D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2F3cf02dc7066e005c65a9cdc262cf3ae0.jpg"
-  },
-  {
    "id": "78a9c6a3-0aa0-3d44-ac03-415ef1056452",
    "title": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
    "publisher": "24/7 Wall St.",
@@ -967,17 +972,6 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/E17C7C00F278ED8376F980BA1004EDB67D06492B79F7B6D7F1976CB51C33B2DB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F4349e34a43faca6579cb5f2b8f100afc"
-  },
-  {
-   "id": "d29e08d9-7821-3c1f-906d-540b68f2c8af",
-   "title": "Apple Could \u201cBecome the Kings of Local AI,\u201d Says Hugging Face\u2019s CEO. That\u2019s Why It Can Skip the Capex Race",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/technology/ai/articles/apple-could-become-kings-local-120618831.html",
-   "time": "2026-12-25T12:06:18Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/50703F959B20E07AC848F0AAEB2CC3B8891A4FEC4B1A222440B46886FB81471A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F37f79c95e2447b67635ec287e7c9d9bc"
   },
   {
    "id": "494a6275-e699-3332-a36c-45b99b49ccf6",
@@ -1018,22 +1012,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/D9E85908902B65B37C6E7A647EDEA8724C223E4361F2237B1AAA32BC4B9376E5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fa64453bbc0158cded48264dfdd23715e"
   },
   {
-   "id": "ff842e37-f6df-37fe-8a08-1dfa6ed19b02",
-   "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/1-magnificent-seven-stock-buy-093002922.html",
-   "time": "2026-12-25T09:30:02Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "META",
-    "MSFT",
-    "NVDA",
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/88F2E2C0EADB40C582AA9996B3537F817482A8E0B32CC599FF7A7C2BCFD159AB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F0a2e596ffb4ffe69f58e62bed419d962.jpg"
-  },
-  {
    "id": "0f6ef2a8-c4b0-3460-a484-f2e6f9cd5205",
    "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
    "publisher": "Simply Wall St.",
@@ -1054,17 +1032,6 @@
     "TSM"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/D2D4BC93529095D2D07E067BEAABE6A1C4338C21E8FD8F7F57D6CCC66E0C0273/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2ecaf7f4d4cc0e1d59ae541195d3e665.jpg_up.jpg"
-  },
-  {
-   "id": "d1e09569-b134-39c3-aa98-ef21c4adcb08",
-   "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-tesla-deliver-030501512.html",
-   "time": "2026-12-25T03:05:01Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/49815ECFAA274280086CF90C7838261AE1E6CC96FEF3A6A711246729ABBAB3B4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1cf4fb49de8ebc1f9aa1745faf962674.png"
   },
   {
    "id": "129dd302-9f4c-353b-9e39-be79524d3cd0",
@@ -1186,17 +1153,6 @@
     "SHOP"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/18130DC49A919F421D10A5901EC244FD4736D844F37908AAAED3E5295A0DF117/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F99f6e8179cd91743c561efc1dd474bcc.jpg"
-  },
-  {
-   "id": "85a25790-ed15-3567-8de1-a3d069061f29",
-   "title": "Uber\u2019s driverless push comes with a catch for passengers",
-   "publisher": "TheStreet",
-   "link": "https://finance.yahoo.com/technology/articles/uber-driverless-push-comes-catch-204700745.html",
-   "time": "2026-12-24T20:47:00Z",
-   "tickers": [
-    "UBER"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4839B03C2801ECFFE52AAD2D07D7AE972BEEC4D6BE2382F0821FB925B18D9B42/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F172cb72f87fd2e9fac3b47fda0dba5e5.jpg"
   },
   {
    "id": "dfde1af9-61aa-394e-90da-32a93276432f",
