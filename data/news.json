@@ -2,6 +2,29 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "fafd5658-d0ea-3412-9c6f-6dc1f790780d",
+   "title": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/buy-vanguards-p-500-etf-015401157.html",
+   "time": "2026-12-27T01:54:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/C5E7A1419B857FD543C3D031E95574C25EEC456713CF3B58027CF05B658A1A7D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F5a1758312f0c913c63a4cfe5ab4f0a56.jpg"
+  },
+  {
+   "id": "5f2bc411-9849-3cae-b513-7d8877cd063a",
+   "title": "Micron\u2019s \u201cGreat Earnings\u201d Went Unrewarded Under AI Spending \u201cScrutiny.\u201d Oracle\u2019s 24% Week Says Memory Is the Real Worry",
+   "publisher": "TIKR",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/micron-great-earnings-went-unrewarded-015220314.html",
+   "time": "2026-12-27T01:52:20Z",
+   "tickers": [
+    "MU",
+    "ORCL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4F3A19D9112F010B7A1639F62792F9992D030B699FFEC149C90E348F939571A2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F995abe0e56756626af3f6900c55b9167"
+  },
+  {
    "id": "4dd4ae85-9202-3ad7-9f75-79890c07bdb3",
    "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
    "publisher": "Motley Fool",
@@ -505,17 +528,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/E79DD9BDF38ACBC7C985BC1E5575CE2F2308E6C210BE0F24FA976D2126B5F8FF/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fca9625cb96b829bd341faee34adc1f9b.jpg"
   },
   {
-   "id": "0f72a8fe-0349-3dbd-b17c-65a117c24886",
-   "title": "Is This the Most Undervalued Stock Heading Into 2027?",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/most-undervalued-stock-heading-2027-160423078.html",
-   "time": "2026-12-26T16:04:23Z",
-   "tickers": [
-    "MU"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/E43FCC166DF4769F9D83F436C9D54C6EC4CEB1BB976230D5BE472AA1F9F783E5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fe720cec4f396809b2f9b93f89003203d"
-  },
-  {
    "id": "a984c47f-baef-3006-9ba1-cc4e81836b0c",
    "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
    "publisher": "24/7 Wall St.",
@@ -799,7 +811,7 @@
     "MU",
     "ORCL"
    ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/ADEEEC6E5A7B75C572924A9672ED6A7576A456759F68835AF76ABD4DD77D7359/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F9b8d1670686110bf09ddc65138940f7e"
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4DE24676049F9E51D1822E067BD3985406FEEAE091A274B4BD8D252960D6B397/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F712c52de128d46e84314a6835d3b14ff"
   },
   {
    "id": "eea8572f-2a6e-3e47-b7eb-d2b723bc8030",
@@ -1080,17 +1092,6 @@
     "ORCL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2EE59BBB54CF3107CFB1716E470E841C0950B8E7D02ACD26EACDDE24F1993850/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F31906370a742b7a1e1868a772e6df33e.jpg"
-  },
-  {
-   "id": "8db24432-a6c8-3f50-b875-e06434e7481a",
-   "title": "Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would It Take to Get ORCL Stock Back to $150?",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-down-38-while-michael-170918722.html",
-   "time": "2026-12-25T17:09:18Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/FEBD0823F31B3356B4E5E17DF380878E7D119B4F0F0A635943D7353AE19C1FAA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fc0d13184165fc94f66648cfaefc06e20"
   },
   {
    "id": "9e22a9d4-5ac4-3f0d-9448-ad4c0ef52bcb",
