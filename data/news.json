@@ -2,6 +2,88 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "5557fee0-bdcb-3c51-9494-2377ee3f0667",
+   "title": "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/could-spacex-stock-repeat-facebooks-025002423.html",
+   "time": "2026-12-28T02:50:02Z",
+   "tickers": [
+    "META"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/FFECC40606EA744C390FE58ADF326165A07686ACF4F197DFE1A5DE60A916A5DE/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4c709482790c0b0d04945bcdbe7d9aaa.png"
+  },
+  {
+   "id": "698c5031-569c-3c2b-bd68-1c0a1af99cc2",
+   "title": "Microsoft's $360 AI proposition faces an uncomfortable test",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/technology/ai/articles/microsofts-360-ai-proposition-faces-024700210.html",
+   "time": "2026-12-28T02:47:00Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/67A6389705D080617A0E44E701500248FA9958F541F590DCF16BA7C51F80C197/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F9691fe805d0737b842b8fadb23d623b4.jpg"
+  },
+  {
+   "id": "b47740b1-3961-332b-9f7d-987ec711355f",
+   "title": "Asian stocks sink as Trump to allow US chip bill to become law",
+   "publisher": "AFP",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+   "time": "2026-12-28T02:45:53Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DFC06170D4C04131D1B241C563B9377430116951A14339E2C0D5A938DEC0A3B9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F08237e7b359306ec5122e461598b9144.jpg_up.jpg"
+  },
+  {
+   "id": "8d25f6b6-95b9-385e-af43-2a4a70a59103",
+   "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/not-ionq-not-rigetti-quantum-022002643.html",
+   "time": "2026-12-28T02:20:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/2758A1DD5DA07F5654612298BD6199233BA492F6ABF1E45D4ABD9F328FA9F672/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F29011791d056b8da899a7b4fb0cef1e7.png"
+  },
+  {
+   "id": "a8a20599-df76-3540-87ee-7682bfaf8159",
+   "title": "SPCX, GOOGL, AMZN, META, INTC\u2014 Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html",
+   "time": "2026-12-28T02:13:45Z",
+   "tickers": [
+    "AMZN",
+    "GOOGL",
+    "INTC",
+    "META"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0C9CFF69FBB54291A999304329A19C8FDB9F570E108EF8854656C719294256B3/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F27bc809775e613f40da19c7bcdf50881.jpg"
+  },
+  {
+   "id": "0769013e-1bf7-3f8a-b1ae-0355401adf34",
+   "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/technology/articles/skhy-stock-focus-south-korean-020509004.html",
+   "time": "2026-12-28T02:05:09Z",
+   "tickers": [
+    "MU"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/833BF9F6F86F92D2C02707A8D4BF51355404D679A69793B0ED1BBFE19C70B528/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F4794533b3de5891253ff0432a4f372e6.jpg"
+  },
+  {
+   "id": "fa654d6f-b4e9-3518-a278-a0da1ef85a26",
+   "title": "Trump Says China Chip Bill Is \u2018Bad And Dangerous\u2019 But Will Let It Pass \u2013 NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+   "time": "2026-12-28T01:52:20Z",
+   "tickers": [
+    "AMD",
+    "INTC",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6590D3EA89A63655F54460305CA64E5DD5B7CB668278125F6B60958C41B55D33/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F2757e483da13871f681784199ab548b0.jpg"
+  },
+  {
    "id": "011c2563-7976-3506-ad38-2556fe539e38",
    "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
    "publisher": "Simply Wall St.",
@@ -123,28 +205,6 @@
     "TSLA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/26B1EB8073A5A046867DAA36ABEF6071EEE6AFADD46C7E3826ACC58955101E31/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fc9b9bdcc925a582cfd85df51adef32c4.jpg"
-  },
-  {
-   "id": "f1ac9450-480a-3b38-b9aa-1b32d1371080",
-   "title": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/healthcare/articles/vertex-building-5-potential-billion-223602208.html",
-   "time": "2026-12-27T22:36:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/52899B693013B96FB4826E393C4D9AA28556A49DAA6506F0DC1BB9C1AABA9EC7/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F561fbf0d7e7c9c0e0a0647e0c2c78f33.jpg"
-  },
-  {
-   "id": "887acafd-1284-31f8-9b8c-565c8041ea65",
-   "title": "Fantastic News for SpaceX Stock Investors",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fantastic-news-spacex-stock-investors-223202781.html",
-   "time": "2026-12-27T22:32:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/FFECC40606EA744C390FE58ADF326165A07686ACF4F197DFE1A5DE60A916A5DE/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4c709482790c0b0d04945bcdbe7d9aaa.png"
   },
   {
    "id": "6726b50f-589f-355e-94de-ad1e2af907ac",
@@ -276,28 +336,6 @@
     "AAPL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/1ECE291289C0184F5EF32119814B1257DDEC4F8E21024D6C466EBD3F66010D8C/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F686a164d50e11c0d4e1c2a13fc6ca153.png"
-  },
-  {
-   "id": "c99b83d9-3789-3c4e-b750-2297fc4eeb11",
-   "title": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/forget-anthropic-spacex-1-25-203717929.html",
-   "time": "2026-12-27T20:37:17Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A6094EE9D81E408F47BC9E8941774CCE633FD0D9D6EECE069447405F8A8C65A8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ff113adc64446d70168dc286958e7abb4"
-  },
-  {
-   "id": "9f207871-5dfb-3dac-aee8-c2d1fd270d8c",
-   "title": "Anthropic\u2019s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-growth-set-slow-14-202039820.html",
-   "time": "2026-12-27T20:20:39Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/AD01EE561A27DC22AA7B5EB1706E14EB353202585E4650571D8E67C679C73F3A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc9878a7c61d7725e90732a4f0476e4a5"
   },
   {
    "id": "0065960f-db96-373a-ba33-07bf0549faaa",
@@ -603,17 +641,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/950A619379000F75277D27E3D56E2E0023A822A48A143B81C8DBCCD009AF6802/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fc6098baf-b9de-4f4b-9669-751e8f000b5b"
   },
   {
-   "id": "0d9f23e1-ad7a-3268-8824-4f8ec8e9959d",
-   "title": "Pixelworks Signs TrueCut Licensing Deal With Meta",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/pixelworks-signs-truecut-licensing-deal-165859573.html",
-   "time": "2026-12-27T16:58:59Z",
-   "tickers": [
-    "META"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/06B0227DABAB6F7D8525A2EDD212D84587BDFB385425D3EB9F75D5570AE2C6E9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F95d491b19d51d343659b6a4de62d98b9.png"
-  },
-  {
    "id": "cf4ea0d5-40e0-38ae-bc8e-f788347457e5",
    "title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
    "publisher": "TIKR",
@@ -624,18 +651,6 @@
     "MU"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/89CC2A25F5F0E636C857B0A34E54FF9E97C86CF80DD4571925000D38E22D83FE/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fbafcfadd9f55e1cbd4f6e150849c4252"
-  },
-  {
-   "id": "982f0858-8bfc-32ed-9e39-1dcfb860865a",
-   "title": "Will Anthropic Stock Be Worth More Than Amazon?",
-   "publisher": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-worth-more-amazon-165003338.html",
-   "time": "2026-12-27T16:50:03Z",
-   "tickers": [
-    "AMZN",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DD214060754DE777598D4A24F2699EB850A213809791F8C0415D6B125B5C3FF9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F22d0e822ea140de79d916e3000fbf927.jpg"
   },
   {
    "id": "cf86672e-1d0f-3efd-95c9-d6d08b662cf3",
@@ -701,17 +716,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/AC38773C51AD0F689DAA4403E55D7CEC574120F27B853635775EE0BF16AE26BC/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fc6fe543cc0a5215a798dcc2fc21fadfe.jpg"
   },
   {
-   "id": "10578963-2687-31a0-80de-4bec36c6d21d",
-   "title": "\u201c90% of Chip Materials Come From China,\u201d per Dan Ives. How Much of That Does Micron\u2019s $3 Billion Plan Cover?",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/technology/articles/90-chip-materials-come-china-162022653.html",
-   "time": "2026-12-27T16:20:22Z",
-   "tickers": [
-    "MU"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DCBA09EF348756B3B3A3DC145A33A7E23D85C77E4B6FA9FFC8A54F7DD122AA53/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F36f17344711ee9aec679aea5128c7e4c"
-  },
-  {
    "id": "58c64bb0-5705-3993-8326-2fcd2c281d88",
    "title": "Netflix customers want answers after NFL Christmas mess",
    "publisher": "TheStreet",
@@ -747,19 +751,6 @@
     "SHOP"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/42BF67AE5DF2A21434D2CF155CEBA64CD8F7E362FB24E302466E4F555ADEFEDD/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ff811f44f8e50beef96e372c35228ff92"
-  },
-  {
-   "id": "c2d23c68-4ab1-37fb-83a3-8be076a9c25e",
-   "title": "Jim Cramer: \u201cThe Domestic Users of Semiconductors Are the Winners.\u201d That\u2019s Good News for Meta and Microsoft",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/technology/articles/jim-cramer-domestic-users-semiconductors-160723542.html",
-   "time": "2026-12-27T16:07:23Z",
-   "tickers": [
-    "META",
-    "MSFT",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7BAA9397BF17FB6263495328686B4F19F3A3E48F3E81E5CF58FC417D0F1181F4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc50227083abc41220ab7ae3971c23c48"
   },
   {
    "id": "5dc431d9-b51a-3eb9-932c-cd217a2c28f6",
@@ -1045,18 +1036,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/F9918ED94800E63FA3FEDD35206228A8EE9E5B8D5EAB9622484D6F8CCEFF8CE3/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F64efcaeb3bcce936226349a5ccff8339.jpg"
   },
   {
-   "id": "83e96d46-c7d3-37f3-ab5e-1ad844309a67",
-   "title": "\u201cAnother 100x\u201d in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/technology/ai/articles/another-100x-ai-compute-over-091025111.html",
-   "time": "2026-12-27T09:10:25Z",
-   "tickers": [
-    "AMD",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/D8BAA79D29CD3898351CDF39546FA73307BB8262E43AD8E2D6D26AD13FDA448D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F508d830d055105ecaf1a4fb43963f125"
-  },
-  {
    "id": "bc169b8f-f24d-3cb5-8b6d-9105240a1f15",
    "title": "What Does ServiceNow (NOW) Gain From Its Largest EmployeeWorks Rollout Yet?",
    "publisher": "Simply Wall St.",
@@ -1313,20 +1292,6 @@
     "TSM"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/ACDD44A5B8DD4116BF1C47016AEB19894724EDEBEB2852F3AC804205DA5A3A09/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fabdac3212bea4e3d7de3478567ffa2bc"
-  },
-  {
-   "id": "1bd78388-52cf-3f5b-83ae-eb01879e89e3",
-   "title": "Amazon's Chip Business Is Becoming a Moat of Its Own",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/technology/ai/articles/amazons-chip-business-becoming-moat-152002475.html",
-   "time": "2026-12-26T15:20:02Z",
-   "tickers": [
-    "AMD",
-    "AMZN",
-    "INTC",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7FC6155ACCEA477F2AEA4D439294330938AC89D60F77AE6081A65080940E3B63/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd91c32ae1723adb83c089f5c429892ad.png"
   },
   {
    "id": "a6ec8855-27b9-3e0a-8268-cefaba1971d3",
