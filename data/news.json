@@ -2,6 +2,112 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "cc04af8f-d4b4-3077-91f3-f8b0f86d15b0",
+   "title": "NVDA Vs. AVGO \u2014 Strategist Picks Nvidia Over Broadcom Even As The Stocks \u2018Work Well As A Pair\u2019",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-avgo-strategist-picks-032407216.html",
+   "time": "2026-12-30T03:24:07Z",
+   "tickers": [
+    "AMD",
+    "AVGO",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/878D1068C22CF21723824907034CF977BCFE784BB399FFB2C22B75F41E878472/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F89393688f034f11db9c310e17ceab131.jpg"
+  },
+  {
+   "id": "922b532d-4392-3059-9808-33e2a47dea5c",
+   "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html",
+   "time": "2026-12-30T03:08:48Z",
+   "tickers": [
+    "GOOGL",
+    "META",
+    "ORCL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/8B70E22E5F5F596FD4DB7B238054ACD4E417823DD5939A46DA0D4C553765E0D8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe70faf69adb58a11417039c474d60f34.jpg"
+  },
+  {
+   "id": "d176b3e8-b178-35ed-8cca-a9ee997d40a7",
+   "title": "Micron (MU) Stock Sees Fair Value Cut As Analysts Weigh AI Demand And Margin Risks",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-sees-fair-030826183.html",
+   "time": "2026-12-30T03:08:26Z",
+   "tickers": [
+    "MU"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/4BE974171C959E68117A2FDB15E179522C1ABEB3F88A0B04E13C16B39FA0DD68/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fd6d2d43438f13fc51b28cb603c52830e.jpg"
+  },
+  {
+   "id": "a0429b21-6c09-34f8-b778-f772c14cbd21",
+   "title": "Micron Technology (MU) Keeps Declining. Here\u2019s What\u2019s Happening",
+   "publisher": "Insider Monkey",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html",
+   "time": "2026-12-30T02:38:37Z",
+   "tickers": [
+    "MU"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/8D691BFBFF9186F681BF35F0108B8131ECBA33D03BB8AFC922F9C5D89D3D47FB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F13d499748198ed5d343d0866ddaa97ac.jpg"
+  },
+  {
+   "id": "0d0c5eaa-c987-3345-84fa-8e7a8fe04387",
+   "title": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023400375.html",
+   "time": "2026-12-30T02:34:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0FD86FF2B2C02CDE8904E877D6B8825604D60F13B12922BFC79A18D1728B0AB4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F6fe0373419f8a0e49985e63adfb36ff5.png"
+  },
+  {
+   "id": "ac926400-c4f0-3662-9b3c-b74a59e92d40",
+   "title": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
+   "publisher": "PR Newswire",
+   "link": "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023300904.html",
+   "time": "2026-12-30T02:33:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0FD86FF2B2C02CDE8904E877D6B8825604D60F13B12922BFC79A18D1728B0AB4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F6fe0373419f8a0e49985e63adfb36ff5.png"
+  },
+  {
+   "id": "f66bd141-de8a-3c1a-9d49-250426354c9e",
+   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-ousts-tesla-tom-lee-022627614.html",
+   "time": "2026-12-30T02:26:27Z",
+   "tickers": [
+    "AMZN",
+    "GOOGL",
+    "TSLA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/55AD23540693B0154D8AA88C5B416246A72BD7C520BCCCCDEA4C5D7E8669569A/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F715a910a3f59f1155b2d2bcb98653c79.jpg"
+  },
+  {
+   "id": "daa4f6c4-1d4e-35ba-a9e4-bacad380de6c",
+   "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+   "publisher": "Simply Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
+   "time": "2026-12-30T02:11:09Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/072DB9F2446313C655EE521B7C149DF0EEA563153BF480D05BD4FC8332816DF8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F635c45e47b5fcaf3e73667b1bbb826a4.jpg"
+  },
+  {
+   "id": "f6a9a681-1019-334a-b4bf-ce964bd6432a",
+   "title": "AWS Raises Nvidia B200 Rental Rates By 10% \u2014 What's Driving The Hikes",
+   "publisher": "Stocktwits",
+   "link": "https://finance.yahoo.com/technology/ai/articles/aws-raises-nvidia-b200-rental-020534426.html",
+   "time": "2026-12-30T02:05:34Z",
+   "tickers": [
+    "AMZN",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/71E3A18ED801CCB50DBA1CE8193747714A7E1F0D5ED06DAB84687266B288C733/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F4b9a2f7d1d36e772d612fa5eb162ad26"
+  },
+  {
    "id": "b6fb03ce-b7b1-3a0d-96fe-dd7a7b0c2284",
    "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
    "publisher": "Reuters",
@@ -128,17 +234,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/47DF3088BA7C36FC4AAD011D156C4D5D1E8B913860DA320F17A894EA39281FB8/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7f9ba0bfd2c250ce8605b6eac93330d3.jpg"
   },
   {
-   "id": "88eb9945-30d4-34d8-8d16-5e439cae0564",
-   "title": "Scott Bessent: America\u2019s \u201cInvestment Supercycle Is in Full Swing.\u201d Dell and Nvidia Are Cashing the Checks",
-   "publisher": "TIKR",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/scott-bessent-america-investment-supercycle-234847300.html",
-   "time": "2026-12-29T23:48:47Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6DAEDEBB4F68D00006255EEA8FD614F081087807600B1E031A79BEC0CF6DB403/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F781f5459f6ecade866dd3dcc1acc16c3"
-  },
-  {
    "id": "8d0cdcb4-2357-30b3-8082-eadca7cd2ddb",
    "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
    "publisher": "Motley Fool",
@@ -148,28 +243,6 @@
     "MU"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/37353074F9C91F1CEB34066879E555F71F7F6B0A9CB65B2F538948A2F60C9D46/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F4ff03e4080fabea5a54ea1f0d4bb8970.jpg"
-  },
-  {
-   "id": "a711452b-3746-3540-915d-8a586df3cefd",
-   "title": "Why NGL Energy Partners Stock Soared 12% Higher Today",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-ngl-energy-partners-stock-233117733.html",
-   "time": "2026-12-29T23:31:17Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/05EEDA946310045CC073B1E134D4DB99C143A951BB7736451056D673A1452640/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F172c1851f1a1276c01dce1779c49bfe3.jpg"
-  },
-  {
-   "id": "9a7ab116-597a-33c9-8ebb-2122c6177270",
-   "title": "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/invest-1-000-voo-today-232502056.html",
-   "time": "2026-12-29T23:25:02Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/86D905E5057DFD767431E9CBC9273090C9A0C6DF79B30D7228581063CE37E5E2/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F8d7845c6de150aa3da076bb568580cf6.jpg"
   },
   {
    "id": "35fa03c1-24fd-3e42-8c1b-17f346c56021",
@@ -323,17 +396,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/879D3E295C760D557ECBB1959AE44D57F3F9886CBFDD668AE6ECBF3B3C2442B4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F37ea9529e7df0c31ce434552baf23d90.jpg"
   },
   {
-   "id": "00b8777e-9443-3edb-9e46-1db4a5e23ebb",
-   "title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
-   "publisher": "MT Newswires",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html",
-   "time": "2026-12-29T21:55:06Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/73A8B9B8B6E635814B75AC4F21D5D7FFC7C75DC6D7AD868875FA62C0FFC530A1/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmt_newswires_premium_news_706%2F2475a8618428bf41d7b045240805a142.jpg_up.jpg"
-  },
-  {
    "id": "3aa48db6-8f95-39d6-aa57-af25349229fc",
    "title": "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company",
    "publisher": "TipRanks",
@@ -352,8 +414,7 @@
    "time": "2026-12-29T21:50:02Z",
    "tickers": [
     "AMZN",
-    "AVGO",
-    "GOOGL"
+    "AVGO"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/46B3E417DBF503EF3AE0DED8C2E738818976F1A588C0E7A88B2BA12A7C1CC3EA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F315baa385731c87555a58efad140dead.jpg"
   },
@@ -631,6 +692,17 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/11C2D7ADF443C21866B8837AF6956529C2BA44CC9E354336F2A1F7971A49B4CE/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2Ffbb64d1b300cfe5a4c42599bf1455dc9.png"
   },
   {
+   "id": "dbbd8276-1931-390f-933c-bffbadca3631",
+   "title": "Why Yorkville Ives Is Still Bullish on Apple Stock for 2027",
+   "publisher": "Barchart",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-yorkville-ives-still-bullish-211408929.html",
+   "time": "2026-12-29T21:14:08Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/A95CE56A717EBAE619726414417FA8017C6F064074B6F61FCB45E919B5090E6D/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2F5c73a52b7903649f6e8fae3cb550b52f.jpg_up.jpg"
+  },
+  {
    "id": "58c5a7b6-393e-3eed-8ed4-07728631851d",
    "title": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
    "publisher": "GuruFocus.com",
@@ -662,17 +734,6 @@
    "time": "2026-12-29T21:04:47Z",
    "tickers": [
     "PLTR"
-   ],
-   "thumbnail": null
-  },
-  {
-   "id": "8d6cf7a2-4b91-3aaa-9954-97b3af546dcd",
-   "title": "Ford Bets on $28,350 Electric Pickup to Drive Growth in 2027",
-   "publisher": "GuruFocus.com",
-   "link": "https://finance.yahoo.com/technology/articles/ford-bets-28-350-electric-210320181.html",
-   "time": "2026-12-29T21:03:20Z",
-   "tickers": [
-    "TSLA"
    ],
    "thumbnail": null
   },
@@ -767,17 +828,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/48DE853D0C91CDFEBE3503240989D749299E7A6C65EF04F8D470C644B965F7D4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Fd92c3e0c7b22f9135cfbbab9bc91786c.jpg"
   },
   {
-   "id": "837de34b-baee-3fdd-a668-d932b02b1dc8",
-   "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
-   "publisher": "GuruFocus.com",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html",
-   "time": "2026-12-29T20:06:16Z",
-   "tickers": [
-    "META"
-   ],
-   "thumbnail": null
-  },
-  {
    "id": "a3cbead2-19de-38ad-a505-cb358968ccd4",
    "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
    "publisher": "Motley Fool",
@@ -789,19 +839,6 @@
     "UBER"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/0EC072643BBD8420C12EADAABAF7D9852A52CB5B3AEC691B9F6E0AF161DDE55E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ffe87b05eca0470fcf0de7adc9e9b44da.jpg"
-  },
-  {
-   "id": "5e304659-c802-37f5-b0e0-de391a38df02",
-   "title": "\u2018NVIDIA Is Rigorous About Consistent Pricing,\u2019 Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html",
-   "time": "2026-12-29T19:55:44Z",
-   "tickers": [
-    "AMD",
-    "AVGO",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/7F0EB0CD8851861FDD41D67F0B1D29D8A9A9614FC0AC442F7D6E11C2E565B0A9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F8da4835bbbd4abc67c1e3cab7908def0.jpg"
   },
   {
    "id": "865daab2-b4b0-3eda-a8a3-ba6aadd81a26",
@@ -997,17 +1034,6 @@
    "thumbnail": null
   },
   {
-   "id": "8942e3ba-7442-3eb2-851f-6a8c5cc08f96",
-   "title": "Oracle Will Be Hit By Tax Loss Selling",
-   "publisher": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-hit-tax-loss-selling-181208350.html",
-   "time": "2026-12-29T18:12:08Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/97680FDAA962E6AD467FEEA0390509B51B121BA718CA00D05C6FB11B009BBA71/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fd336685c4131c0ba8c7ded167d787f6e.jpg"
-  },
-  {
    "id": "f8da607f-e021-373b-8e49-dbb9e3a4b816",
    "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
    "publisher": "MT Newswires",
@@ -1040,18 +1066,6 @@
     "XLK"
    ],
    "thumbnail": null
-  },
-  {
-   "id": "6896bbb0-03bb-3b01-ab61-6c9599402814",
-   "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-vs-apple-ai-stock-175002404.html",
-   "time": "2026-12-29T17:50:02Z",
-   "tickers": [
-    "AAPL",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/63F3D710090BB0A252D2048E24248D3BD91070F595B00609AA37D92E2BBF86F7/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7d0431986e948b3a5cc5133181377fb3.jpg"
   },
   {
    "id": "77aecd26-5b6e-3147-80f9-4c6919eb5081",
