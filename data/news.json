@@ -2,6 +2,41 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "e90a383e-ef87-3a62-8739-b288bcbb4807",
+   "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
+   "publisher": "Benzinga",
+   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
+   "time": "2027-01-01T02:30:05Z",
+   "tickers": [
+    "AVGO",
+    "GOOGL",
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9756E13C53A2CB02B29AFD6830C7C06ED24E96478DADE354A23269E6D89715F9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F34363c92f6049b053806ed00e78e2473.jpg"
+  },
+  {
+   "id": "e1074ba3-096e-39d0-afac-08e9ab3ee5fd",
+   "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sell-semiconductor-etf-one-worst-015701757.html",
+   "time": "2027-01-01T01:57:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/0AA585DD3188D1598647826CDABAF53E7BE21E166767024ACEC5FFEB8260797E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9ceadb9e803052e5f2509f8017ec83e8.jpg"
+  },
+  {
+   "id": "b32964a9-a4f0-30f2-81d0-0f06b4b6b1da",
+   "title": "Quanta Services' $63.7 Billion Backlog, Explained",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/quanta-services-63-7-billion-015701898.html",
+   "time": "2027-01-01T01:57:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/6583B694F8C139D1E415BC499D39558EC565463FE276E29DD20535B3EA43ACB9/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F096b56bab9aadd00b40aade94093e802.jpg"
+  },
+  {
    "id": "d33be53b-84d1-3345-ad65-9b0289f8cb4c",
    "title": "Why JetBlue Stock Dived by Almost 14% Today",
    "publisher": "Motley Fool",
@@ -11,6 +46,17 @@
     "NVDA"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/11A92E2753D7C7CB67A5AC2086BCA88D958941CB7027F9EB1D7B44D1B651F8B4/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F5f0113c5108a81b794501196d6d356cc.jpg"
+  },
+  {
+   "id": "b76ebac1-f580-337e-9a18-b5dde088638b",
+   "title": "Michael Burry Thinks AI\u2019s Biggest Boom Is Already Over \u2014 Nvidia Is at the Center of His Warning",
+   "publisher": "Benzinga",
+   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
+   "time": "2027-01-01T01:30:04Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/9416F4B1B99297F2F24E23C8B8D1300895F02255DEA48C5AACE6537AE0800F1E/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fc0d4e1bbc2883f2bb8d2b3aabf0233e2.jpg"
   },
   {
    "id": "7581148e-0368-3f95-899a-689cb6cc4a00",
@@ -124,17 +170,6 @@
     "GOOGL"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/726E285F293044F3E34F0281EE6361A6BBDC127E01102EF018C66BAD3F997EBB/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F174cf998e1147b5bc9d89eb8300f3957"
-  },
-  {
-   "id": "456d5e00-71a4-3f76-9f88-3fa74d5b9f72",
-   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-trade-price-225301026.html",
-   "time": "2026-12-31T22:53:01Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/87D5AF8331FE902C3A8EAECB482FEE928FC8C7B7708B3671E2250FFBCF18FF4F/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F0cc8171fb025b91fc1444e1e0655a150.jpg"
   },
   {
    "id": "240813e9-8bc6-3ebc-9713-b408722736a6",
@@ -324,18 +359,6 @@
     "AMD"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/2F9B33D04404B0F79053EF8C288EFE75DFDB5ACB4E6A419752662281D4E6144B/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff1716bae095cc56d6b753ec29493a67a.jpg"
-  },
-  {
-   "id": "db243181-4df8-3477-85b5-667543af11cc",
-   "title": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
-   "publisher": "Simply Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html",
-   "time": "2026-12-31T21:07:45Z",
-   "tickers": [
-    "GOOGL",
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F368369A0705A997F930F9CFF81A8E0394BFA55E2C78114C9FD73A2FBC436EA5/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F5652e003ce20650c0d1df3161dc4c3c0.jpg"
   },
   {
    "id": "71d875d0-7c81-3a63-a853-202a7dfeca9f",
