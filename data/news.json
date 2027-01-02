@@ -2,6 +2,28 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "c93b47ec-293c-3d28-bdbf-22044c18d5aa",
+   "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "publisher": "Motley Fool",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-28-2026-heres-032002570.html",
+   "time": "2027-01-02T03:20:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/1DF1310145720BDFC523586031FF17EB7AB1BEDEF14632D1ECAF5D31E527C206/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fc1b3dff24eefdb21fd65c2924a86ff11.jpg"
+  },
+  {
+   "id": "c0f89c1e-25fd-39f2-9576-88cab3dd106a",
+   "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+   "publisher": "TheStreet",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumped-nvidia-stock-021700842.html",
+   "time": "2027-01-02T02:17:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "thumbnail": "https://s.yimg.com/lo/mysterio/api/313B21F587957C519F7AA512211EB30380E8008A7032A3078D6CA5EA4C4B92CA/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F8c2ff2c5fe461d83cf00ebbf4d0f4a8c.jpg"
+  },
+  {
    "id": "ad047d39-031a-38ad-9544-b8b28ba3d947",
    "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
    "publisher": "Motley Fool",
@@ -120,17 +142,6 @@
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/391310FFFA4E43A790FB34ABA21E7778995E08BB67982B4F6D44E879453AC7F7/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F04d6a1811d925a77430db7e0fecbab1e"
   },
   {
-   "id": "7b8c76bb-01c2-320d-add7-5640e7d74b51",
-   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "publisher": "Reuters",
-   "link": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
-   "time": "2027-01-01T22:32:56Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/DAE136E089B4AA294E072BF01154A070E2FA3CC3E36E5CB86240C7A8112E19F3/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fdc8a79427434e9740fa69b7c697ef655.jpg_up.jpg"
-  },
-  {
    "id": "e12aa4b2-8270-33b7-a373-7f2a16820275",
    "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
    "publisher": "24/7 Wall St.",
@@ -151,17 +162,6 @@
     "SPY"
    ],
    "thumbnail": "https://s.yimg.com/lo/mysterio/api/687667B6E31155592827145BCC35B65DBFB45FC84C977E16EA69C6766B78DAE0/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F8fe80f619680863ddf6247c2dea4c484.jpg"
-  },
-  {
-   "id": "5e0b7fe8-51a3-3283-98ad-1d2ccff99e70",
-   "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
-   "publisher": "Motley Fool",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-investing-philosophy-teach-213501928.html",
-   "time": "2027-01-01T21:35:01Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "thumbnail": "https://s.yimg.com/lo/mysterio/api/F5B71A0BFD46BE8E49CE21578B47C0583815DD3AC9A1EB18865C1DDFFBA94708/subgraphmysterio/resizefill_w140_h140/https:%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ff50c0a667f90ad240801d8fbc498655f.jpg"
   },
   {
    "id": "48eb4b8a-32e8-3202-a082-7d6bfa4f70c5",
